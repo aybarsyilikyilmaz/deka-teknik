@@ -49,10 +49,9 @@ export default async function ProjectsGallerySection({
             >
               <div className="relative aspect-[16/9] bg-industrial-900 overflow-hidden border-b border-gray-200/80">
                 <Image
-                  src={`/images/projects/${item.slotName}.webp`}
+                  src={`/images/projects/${item.slotName}.jpg`}
                   alt={item.title}
                   fill
-                  unoptimized
                   priority={hideHeader && index < 3}
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"

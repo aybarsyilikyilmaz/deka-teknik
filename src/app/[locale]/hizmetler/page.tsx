@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { preload } from 'react-dom'
 import { unstable_setRequestLocale } from 'next-intl/server'
 import ServicesSection from '@/components/sections/ServicesSection'
 import CTASection from '@/components/sections/CTASection'
@@ -340,7 +339,6 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
 
 export default async function ServicesPage({ params: { locale: rawLocale } }: Props) {
   unstable_setRequestLocale(rawLocale)
-  preload('/images/services/services-hero.webp', { as: 'image', fetchPriority: 'high' })
   const locale = normalizeLocale(rawLocale)
   const c = CONTENT[locale]
   const companyInfo = getCompanyInfo(locale)
@@ -382,10 +380,9 @@ export default async function ServicesPage({ params: { locale: rawLocale } }: Pr
       {/* Full-Bleed Photographic Hero */}
       <section className="relative min-h-[420px] sm:min-h-[460px] lg:min-h-[520px] flex items-end pt-28 sm:pt-32 pb-12 sm:pb-16 md:pb-20 overflow-hidden bg-industrial-950 text-white">
         <Image
-          src="/images/services/services-hero.webp"
+          src="/images/services/services-hero.jpg"
           alt={c.heroImgAlt}
           fill
-          unoptimized
           priority
           fetchPriority="high"
           sizes="100vw"
@@ -468,10 +465,9 @@ export default async function ServicesPage({ params: { locale: rawLocale } }: Pr
                     <div className="group relative rounded-3xl overflow-hidden bg-industrial-100 shadow-xl shadow-industrial-950/8 border border-gray-200/80">
                       <div className="relative aspect-[3/2] w-full overflow-hidden">
                         <Image
-                          src={pillar.image.split('?')[0].replace(/\.jpg$/, '.webp')}
+                          src={pillar.image}
                           alt={pillar.imageAlt}
                           fill
-                          unoptimized
                           sizes="(max-width: 1024px) 100vw, 50vw"
                           className="object-cover transition-transform duration-700 group-hover:scale-105"
                         />

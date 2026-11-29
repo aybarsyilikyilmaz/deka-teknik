@@ -203,7 +203,7 @@ export default function Header() {
                 width={900}
                 height={391}
                 priority
-                unoptimized
+                sizes="120px"
                 className={clsx(
                   'w-auto object-contain transition-[height] duration-300',
                   isSolid ? 'h-9 sm:h-10 lg:h-[44px]' : 'h-10 sm:h-11 lg:h-[52px]'

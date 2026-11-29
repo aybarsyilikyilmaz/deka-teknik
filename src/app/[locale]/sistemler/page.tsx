@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { preload } from 'react-dom'
 import { unstable_setRequestLocale } from 'next-intl/server'
 import CTASection from '@/components/sections/CTASection'
 import { Link } from '@/i18n/routing'
@@ -483,7 +482,6 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
 
 export default async function SystemsPage({ params: { locale: rawLocale } }: Props) {
   unstable_setRequestLocale(rawLocale)
-  preload('/images/systems/systems-hero.webp', { as: 'image', fetchPriority: 'high' })
   const locale = normalizeLocale(rawLocale)
   const c = CONTENT[locale]
   const companyInfo = getCompanyInfo(locale)
@@ -526,10 +524,9 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
       {/* Photographic Hero */}
       <section className="relative min-h-[420px] sm:min-h-[460px] lg:min-h-[520px] flex items-end pt-28 sm:pt-32 pb-12 sm:pb-16 md:pb-20 overflow-hidden bg-industrial-950 text-white">
         <Image
-          src="/images/systems/systems-hero.webp"
+          src="/images/systems/systems-hero.jpg"
           alt={c.heroImgAlt}
           fill
-          unoptimized
           priority
           fetchPriority="high"
           sizes="100vw"
@@ -598,10 +595,9 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
                 className="group relative block aspect-[16/10] sm:aspect-[4/5] rounded-2xl overflow-hidden bg-industrial-100 shadow-sm hover:shadow-xl transition-shadow duration-300"
               >
                 <Image
-                  src={sys.image.split('?')[0].replace(/\.jpg$/, '.webp')}
+                  src={sys.image}
                   alt={sys.imageAlt}
                   fill
-                  unoptimized
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -638,10 +634,9 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
                   <div className="group rounded-3xl overflow-hidden bg-industrial-100 shadow-xl shadow-industrial-950/10 border border-gray-200/80">
                     <div className="relative aspect-[3/2] w-full overflow-hidden">
                       <Image
-                        src={sys.image.split('?')[0].replace(/\.jpg$/, '.webp')}
+                        src={sys.image}
                         alt={sys.imageAlt}
                         fill
-                        unoptimized
                         sizes="(max-width: 1024px) 100vw, 50vw"
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
                       />

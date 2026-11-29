@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server'
-import { preload } from 'react-dom'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle2, Clock } from 'lucide-react'
@@ -50,8 +49,6 @@ export default async function BlogDetailPage({ params }: Props) {
     notFound()
   }
 
-  preload(post.image, { as: 'image', fetchPriority: 'high' })
-
   const companyInfo = getCompanyInfo(params.locale)
   const breadcrumbSchema = buildBreadcrumbSchema(loc, [
     { name: t('breadcrumb'), path: ROUTE_PATHS.blog[loc] },
@@ -94,7 +91,6 @@ export default async function BlogDetailPage({ params }: Props) {
           src={post.image}
           alt={post.title}
           fill
-          unoptimized
           priority
           fetchPriority="high"
           sizes="100vw"

@@ -65,7 +65,6 @@ export default async function BlogSection({ hideHeader = false }: BlogSectionPro
                   src={post.image}
                   alt={post.title}
                   fill
-                  unoptimized
                   priority={hideHeader && index < 3}
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"

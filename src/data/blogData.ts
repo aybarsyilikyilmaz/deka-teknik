@@ -37,7 +37,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-11-15',
       dateLabel: '15 Kasım 2026',
       readTime: '5 dk okuma',
-      image: '/images/blog/kotika-vs-tuplu-co2.webp',
+      image: '/images/blog/kotika-vs-tuplu-co2.jpg',
       iconKey: 'flame',
       keyTakeaways: [
         '2.000 kg ve üzeri CO2 ihtiyacında düşük basınçlı KOTIKA® tankları ciddi yer ve yeniden dolum maliyeti avantajı sağlar.',
@@ -81,7 +81,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-11-08',
       dateLabel: '8 Kasım 2026',
       readTime: '6 dk okuma',
-      image: '/images/blog/micro-drop-inergen.webp',
+      image: '/images/blog/micro-drop-inergen.jpg',
       iconKey: 'droplets',
       keyTakeaways: [
         'INERGEN® (%52 Azot, %40 Argon, %8 CO2), ozon tüketme (ODP=0) ve küresel ısınma (GWP=0) potansiyeli sıfır olan, insan bulunan hacimlerde güvenle kullanılabilen doğal gaz karışımıdır.',
@@ -125,7 +125,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-10-27',
       dateLabel: '27 Ekim 2026',
       readTime: '4 dk okuma',
-      image: '/images/blog/risk-analizi-bakim.webp',
+      image: '/images/blog/risk-analizi-bakim.jpg',
       iconKey: 'shield',
       keyTakeaways: [
         'Rotogravür, flekso baskı ve boya hatlarında solvent buharı ile yüksek hızdaki merdaneler arası statik elektrik parlama riski oluşturur.',
@@ -171,7 +171,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-11-15',
       dateLabel: 'November 15, 2026',
       readTime: '5 min read',
-      image: '/images/blog/kotika-vs-tuplu-co2.webp',
+      image: '/images/blog/kotika-vs-tuplu-co2.jpg',
       iconKey: 'flame',
       keyTakeaways: [
         'For CO2 capacities of 2,000 kg and above, low-pressure KOTIKA® tanks offer major floor-space and refilling cost savings.',
@@ -215,7 +215,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-11-08',
       dateLabel: 'November 8, 2026',
       readTime: '6 min read',
-      image: '/images/blog/micro-drop-inergen.webp',
+      image: '/images/blog/micro-drop-inergen.jpg',
       iconKey: 'droplets',
       keyTakeaways: [
         'INERGEN® (52% Nitrogen, 40% Argon, 8% CO2) has zero ozone depletion (ODP=0) and zero global warming potential (GWP=0), making it safe for occupied rooms.',
@@ -259,7 +259,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-10-27',
       dateLabel: 'October 27, 2026',
       readTime: '4 min read',
-      image: '/images/blog/risk-analizi-bakim.webp',
+      image: '/images/blog/risk-analizi-bakim.jpg',
       iconKey: 'shield',
       keyTakeaways: [
         'Solvent vapors combined with static electricity across high-speed rollers create severe flash-fire hazards on rotogravure, flexo, and paint lines.',
@@ -305,7 +305,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-11-15',
       dateLabel: '15. November 2026',
       readTime: '5 Min. Lesezeit',
-      image: '/images/blog/kotika-vs-tuplu-co2.webp',
+      image: '/images/blog/kotika-vs-tuplu-co2.jpg',
       iconKey: 'flame',
       keyTakeaways: [
         'Ab ca. 2.000 kg CO2-Bedarf bieten Niederdruck-KOTIKA®-Tanklöschanlagen erhebliche Platz- und Wiederbefüllungsvorteile.',
@@ -349,7 +349,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-11-08',
       dateLabel: '8. November 2026',
       readTime: '6 Min. Lesezeit',
-      image: '/images/blog/micro-drop-inergen.webp',
+      image: '/images/blog/micro-drop-inergen.jpg',
       iconKey: 'droplets',
       keyTakeaways: [
         'INERGEN® (52 % Stickstoff, 40 % Argon, 8 % CO2) besitzt kein Ozonabbau- (ODP=0) oder Treibhauspotenzial (GWP=0) und eignet sich ideal für besetzte Technikräume.',
@@ -393,7 +393,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       publishedAt: '2026-10-27',
       dateLabel: '27. Oktober 2026',
       readTime: '4 Min. Lesezeit',
-      image: '/images/blog/risk-analizi-bakim.webp',
+      image: '/images/blog/risk-analizi-bakim.jpg',
       iconKey: 'shield',
       keyTakeaways: [
         'Lösemitteldämpfe und elektrostatische Aufladung an schnelllaufenden Walzen erzeugen an Tiefdruck-, Flexodruck- und Lackierlinien höchste Entzündungsgefahr.',

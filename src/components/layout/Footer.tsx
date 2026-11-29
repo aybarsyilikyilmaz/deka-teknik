@@ -41,7 +41,7 @@ export default async function Footer() {
                 alt="DEKA Teknik"
                 width={900}
                 height={391}
-                unoptimized
+                sizes="150px"
                 className="h-16 w-auto object-contain"
               />
             </Link>
