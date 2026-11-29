@@ -93,7 +93,10 @@ export default function Header() {
   useEffect(() => {
     let ticking = false
     const updateScroll = () => {
-      const next = (window.scrollY || document.documentElement.scrollTop || 0) > 40
+      const y = window.scrollY || document.documentElement.scrollTop || 0
+      // Different thresholds going down and up, so the header cannot
+      // flip back and forth around a single scroll position.
+      const next = scrolledRef.current ? y > 24 : y > 56
       if (next !== scrolledRef.current) {
         scrolledRef.current = next
         setIsScrolled(next)
@@ -156,6 +159,7 @@ export default function Header() {
     normalizedRaw.startsWith('/blog/')
 
   const isSolid = isScrolled || isMenuOpen || !hasDarkHero
+  const logoSize = isSolid ? 'h-9 sm:h-10 lg:h-[44px]' : 'h-10 sm:h-11 lg:h-[52px]'
 
   return (
     <>
@@ -170,43 +174,56 @@ export default function Header() {
       <header
         style={{ paddingTop: 'env(safe-area-inset-top, 0px)' }}
         className={clsx(
-          'fixed left-0 right-0 z-[100] transition-[top,padding] duration-300',
-          isSolid ? 'top-2.5 sm:top-4 px-3 sm:px-6' : 'top-0 px-0'
+          'fixed left-0 right-0 z-[100] px-3 sm:px-6 transition-[top] duration-300 ease-in-out',
+          isSolid ? 'top-2.5 sm:top-4' : 'top-0'
         )}
       >
         <div
           className={clsx(
-            'mx-auto transition-[background-color,box-shadow,border-color,max-width,padding] duration-300',
+            'mx-auto max-w-[1360px] border px-4 sm:px-5 lg:pl-5 lg:pr-6 transition-[background-color,box-shadow,border-color,border-radius,backdrop-filter] duration-300 ease-in-out',
             isSolid
-              ? 'max-w-[1360px] bg-white/95 backdrop-blur-md shadow-lg border border-gray-200/80 rounded-full px-4 sm:px-5 lg:pl-5 lg:pr-6'
-              : 'max-w-[1380px] bg-transparent px-4 sm:px-6 lg:px-6'
+              ? 'bg-white/95 backdrop-blur-md shadow-lg border-gray-200/80 rounded-full'
+              : 'bg-transparent backdrop-blur-none shadow-none border-transparent rounded-none'
           )}
         >
           <div
             className={clsx(
-              'flex items-center justify-between gap-2.5 transition-[height] duration-300',
+              'flex items-center justify-between gap-2.5 transition-[height] duration-300 ease-in-out',
               isSolid ? 'h-16 lg:h-[68px]' : 'h-[72px] lg:h-[86px]'
             )}
           >
-            {/* Logo */}
+            {/* Logo. Both versions stay mounted and cross-fade, so swapping
+                the file never flashes while the bar turns into a pill. */}
             <Link
               href="/"
               onClick={(e) => e.currentTarget.blur()}
-              className={clsx(
-                'flex items-center flex-shrink-0 outline-none focus:outline-none focus-visible:outline-none',
-                !isSolid && 'lg:-ml-2 xl:-ml-4'
-              )}
+              className="relative flex items-center flex-shrink-0 outline-none focus:outline-none focus-visible:outline-none"
             >
               <Image
-                src={isSolid ? '/images/logo-web.png?v=3' : '/images/logo-web-white.png?v=3'}
+                src="/images/logo-web-white.png?v=3"
                 alt="DEKA Teknik"
                 width={900}
                 height={391}
                 priority
                 sizes="120px"
                 className={clsx(
-                  'w-auto object-contain transition-[height] duration-300',
-                  isSolid ? 'h-9 sm:h-10 lg:h-[44px]' : 'h-10 sm:h-11 lg:h-[52px]'
+                  logoSize,
+                  'w-auto object-contain transition-[height,opacity] duration-300 ease-in-out',
+                  isSolid && 'opacity-0'
+                )}
+              />
+              <Image
+                src="/images/logo-web.png?v=3"
+                alt=""
+                aria-hidden="true"
+                width={900}
+                height={391}
+                priority
+                sizes="120px"
+                className={clsx(
+                  logoSize,
+                  'absolute left-0 top-1/2 -translate-y-1/2 w-auto object-contain transition-[height,opacity] duration-300 ease-in-out',
+                  !isSolid && 'opacity-0'
                 )}
               />
             </Link>
@@ -224,7 +241,7 @@ export default function Header() {
                     href={link.href}
                     onClick={(e) => e.currentTarget.blur()}
                     className={clsx(
-                      'px-2.5 2xl:px-3.5 py-2 rounded-full text-[13.5px] 2xl:text-sm font-medium transition-colors whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none',
+                      'px-2.5 2xl:px-3.5 py-2 rounded-full text-[13.5px] 2xl:text-sm font-medium transition-colors duration-300 ease-in-out whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none',
                       active
                         ? isSolid
                           ? 'bg-industrial-100 text-industrial-950 font-semibold'
@@ -247,7 +264,7 @@ export default function Header() {
                   type="button"
                   onClick={() => setIsLangOpen(!isLangOpen)}
                   className={clsx(
-                    'pl-2 pr-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-2 border transition-colors outline-none',
+                    'pl-2 pr-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-2 border transition-colors duration-300 ease-in-out outline-none',
                     isSolid
                       ? 'bg-white text-industrial-950 border-gray-200 hover:border-gray-300 shadow-sm'
                       : 'bg-white/10 text-white border-white/25 hover:bg-white/20'
@@ -298,7 +315,7 @@ export default function Header() {
                 href="/iletisim"
                 onClick={(e) => e.currentTarget.blur()}
                 className={clsx(
-                  'inline-flex items-center gap-2 text-[13.5px] 2xl:text-sm font-semibold pl-4 pr-2 py-1.5 rounded-full shadow-md transition-colors whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none',
+                  'inline-flex items-center gap-2 text-[13.5px] 2xl:text-sm font-semibold pl-4 pr-2 py-1.5 rounded-full shadow-md transition-colors duration-300 ease-in-out whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none',
                   isSolid
                     ? 'bg-industrial-950 hover:bg-brand-600 text-white'
                     : 'bg-white hover:bg-gray-100 text-industrial-950'
@@ -307,7 +324,7 @@ export default function Header() {
                 <span>{t('getQuote')}</span>
                 <span
                   className={clsx(
-                    'w-7 h-7 rounded-full flex items-center justify-center transition-colors',
+                    'w-7 h-7 rounded-full flex items-center justify-center transition-colors duration-300 ease-in-out',
                     isSolid ? 'bg-white text-industrial-950' : 'bg-industrial-950 text-white'
                   )}
                 >
@@ -320,7 +337,7 @@ export default function Header() {
             <button
               type="button"
               className={clsx(
-                'xl:hidden w-11 h-11 inline-flex items-center justify-center rounded-full transition-colors outline-none',
+                'xl:hidden w-11 h-11 inline-flex items-center justify-center rounded-full transition-colors duration-300 ease-in-out outline-none',
                 isSolid ? 'text-industrial-950 hover:bg-gray-100' : 'text-white hover:bg-white/10'
               )}
               onClick={() => setIsMenuOpen(!isMenuOpen)}
