@@ -63,6 +63,54 @@ const LANGUAGES: { code: 'tr' | 'en' | 'de'; label: string; short: string }[] = 
   { code: 'de', label: 'Deutsch', short: 'DE' },
 ]
 
+type NavHref =
+  | '/'
+  | '/hakkimizda'
+  | '/sistemler'
+  | '/hizmetler'
+  | '/referanslar'
+  | '/projeler'
+  | '/blog'
+  | '/iletisim'
+
+type NavLink = { href: NavHref; label: string }
+type NavGroup = { id: string; label: string; links: NavLink[] }
+
+// Shared look for every top level nav item, link or dropdown trigger.
+const NAV_ITEM_CLASS =
+  'px-2.5 2xl:px-3.5 py-2 rounded-full text-[13.5px] 2xl:text-sm font-medium transition-colors duration-300 ease-in-out whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none'
+
+function navItemTone(active: boolean, isSolid: boolean) {
+  if (active) {
+    return isSolid
+      ? 'bg-industrial-100 text-industrial-950 font-semibold'
+      : 'bg-white/15 text-white font-semibold'
+  }
+  return isSolid
+    ? 'text-industrial-800 hover:text-industrial-950 hover:bg-gray-100'
+    : 'text-gray-200 hover:text-white hover:bg-white/10'
+}
+
+function DesktopNavLink({
+  link,
+  active,
+  isSolid,
+}: {
+  link: NavLink
+  active: boolean
+  isSolid: boolean
+}) {
+  return (
+    <Link
+      href={link.href}
+      onClick={(e) => e.currentTarget.blur()}
+      className={clsx(NAV_ITEM_CLASS, navItemTone(active, isSolid))}
+    >
+      {link.label}
+    </Link>
+  )
+}
+
 export default function Header() {
   const t = useTranslations('nav')
   const locale = useLocale() as 'tr' | 'en' | 'de'
@@ -79,12 +127,15 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
   const [isLangOpen, setIsLangOpen] = useState(false)
+  const [openGroup, setOpenGroup] = useState<string | null>(null)
   const langRef = useRef<HTMLDivElement>(null)
+  const navRef = useRef<HTMLElement>(null)
   const scrolledRef = useRef(false)
 
   useEffect(() => {
     setIsMenuOpen(false)
     setIsLangOpen(false)
+    setOpenGroup(null)
     if (typeof document !== 'undefined') {
       document.documentElement.lang = locale
     }
@@ -116,14 +167,19 @@ export default function Header() {
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
-      if (langRef.current && !langRef.current.contains(e.target as Node)) {
+      const target = e.target as Node
+      if (langRef.current && !langRef.current.contains(target)) {
         setIsLangOpen(false)
+      }
+      if (navRef.current && !navRef.current.contains(target)) {
+        setOpenGroup(null)
       }
     }
     const handleEscape = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setIsMenuOpen(false)
         setIsLangOpen(false)
+        setOpenGroup(null)
       }
     }
     document.addEventListener('mousedown', handleClickOutside)
@@ -134,15 +190,32 @@ export default function Header() {
     }
   }, [])
 
-  const navLinks = [
-    { href: '/' as const, label: t('home') },
-    { href: '/hakkimizda' as const, label: t('about') },
-    { href: '/sistemler' as const, label: t('systems') },
-    { href: '/hizmetler' as const, label: t('services') },
-    { href: '/referanslar' as const, label: t('references') },
-    { href: '/projeler' as const, label: t('projects') },
-    { href: '/iletisim' as const, label: t('contact') },
+  const homeLink: NavLink = { href: '/', label: t('home') }
+  const contactLink: NavLink = { href: '/iletisim', label: t('contact') }
+
+  const navGroups: NavGroup[] = [
+    {
+      id: 'solutions',
+      label: t('solutions'),
+      links: [
+        { href: '/sistemler', label: t('systems') },
+        { href: '/hizmetler', label: t('services') },
+      ],
+    },
+    {
+      id: 'company',
+      label: t('company'),
+      links: [
+        { href: '/hakkimizda', label: t('about') },
+        { href: '/referanslar', label: t('references') },
+        { href: '/projeler', label: t('projects') },
+        { href: '/blog', label: t('blog') },
+      ],
+    },
   ]
+
+  // The mobile panel keeps one flat list; only the desktop nav groups them.
+  const navLinks: NavLink[] = [homeLink, ...navGroups.flatMap((g) => g.links), contactLink]
 
   const normalizedRaw = rawPathname.replace(/^\/(tr|en|de)(?=\/|$)/, '') || '/'
   const hasDarkHero =
@@ -230,32 +303,69 @@ export default function Header() {
 
             {/* Desktop Nav */}
             <nav
+              ref={navRef}
               className="hidden xl:flex items-center gap-0.5 2xl:gap-1"
               aria-label={t('mainMenuAria')}
             >
-              {navLinks.map((link) => {
-                const active = pathname === link.href
+              <DesktopNavLink link={homeLink} active={pathname === homeLink.href} isSolid={isSolid} />
+
+              {navGroups.map((group) => {
+                const isOpen = openGroup === group.id
+                const active = group.links.some((l) => l.href === pathname)
                 return (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    onClick={(e) => e.currentTarget.blur()}
-                    className={clsx(
-                      'px-2.5 2xl:px-3.5 py-2 rounded-full text-[13.5px] 2xl:text-sm font-medium transition-colors duration-300 ease-in-out whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none',
-                      active
-                        ? isSolid
-                          ? 'bg-industrial-100 text-industrial-950 font-semibold'
-                          : 'bg-white/15 text-white font-semibold'
-                        : isSolid
-                          ? 'text-industrial-800 hover:text-industrial-950 hover:bg-gray-100'
-                          : 'text-gray-200 hover:text-white hover:bg-white/10'
+                  <div key={group.id} className="relative">
+                    <button
+                      type="button"
+                      id={`nav-${group.id}-button`}
+                      aria-haspopup="true"
+                      aria-expanded={isOpen}
+                      aria-controls={`nav-${group.id}-menu`}
+                      onClick={() => {
+                        setOpenGroup(isOpen ? null : group.id)
+                        setIsLangOpen(false)
+                      }}
+                      className={clsx(NAV_ITEM_CLASS, 'flex items-center gap-1.5', navItemTone(active || isOpen, isSolid))}
+                    >
+                      <span>{group.label}</span>
+                      <ChevronDown
+                        className={clsx('w-3.5 h-3.5 transition-transform duration-200', isOpen && 'rotate-180')}
+                        aria-hidden="true"
+                      />
+                    </button>
+
+                    {isOpen && (
+                      <div
+                        id={`nav-${group.id}-menu`}
+                        aria-labelledby={`nav-${group.id}-button`}
+                        className="absolute left-0 top-full mt-2.5 bg-white rounded-2xl shadow-2xl border border-gray-100 py-2 z-50 min-w-[230px] text-gray-800"
+                      >
+                        {group.links.map((link) => (
+                          <Link
+                            key={link.href}
+                            href={link.href}
+                            onClick={() => setOpenGroup(null)}
+                            className={clsx(
+                              'flex items-center justify-between gap-4 px-4 py-2.5 text-sm transition-colors hover:bg-gray-50',
+                              pathname === link.href
+                                ? 'font-bold text-industrial-950'
+                                : 'font-medium text-gray-700'
+                            )}
+                          >
+                            <span>{link.label}</span>
+                            {pathname === link.href && (
+                              <span className="w-1.5 h-1.5 rounded-full bg-brand-600" aria-hidden="true" />
+                            )}
+                          </Link>
+                        ))}
+                      </div>
                     )}
-                  >
-                    {link.label}
-                  </Link>
+                  </div>
                 )
               })}
+
+              <DesktopNavLink link={contactLink} active={pathname === contactLink.href} isSolid={isSolid} />
             </nav>
+
 
             {/* Sağ: Dil Seçici + Pill CTA */}
             <div className="hidden xl:flex items-center gap-2.5 flex-shrink-0">

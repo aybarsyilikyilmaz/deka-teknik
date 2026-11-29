@@ -17,7 +17,11 @@
     "mainMenuAria": "Main navigation",
     "changeLangAria": "Change language",
     "openMenuAria": "Open menu",
-    "closeMenuAria": "Close menu"
+    "closeMenuAria": "Close menu",
+    "solutions": "Solutions",
+    "company": "Company",
+    "blog": "Blog",
+    "openSubmenuAria": "Open submenu"
   },
   "hero": {
     "ariaLabel": "Homepage Hero",
