@@ -236,13 +236,14 @@ export default function Header() {
 
   return (
     <>
-      {isMenuOpen && (
-        <div
-          className="fixed inset-0 z-[90] bg-black/40 xl:hidden"
-          onClick={() => setIsMenuOpen(false)}
-          aria-hidden="true"
-        />
-      )}
+      <div
+        className={clsx(
+          'fixed inset-0 z-[90] bg-black/40 xl:hidden transition-[opacity,visibility] duration-300 ease-in-out',
+          isMenuOpen ? 'visible opacity-100' : 'invisible opacity-0'
+        )}
+        onClick={() => setIsMenuOpen(false)}
+        aria-hidden="true"
+      />
 
       <header
         style={{ paddingTop: 'env(safe-area-inset-top, 0px)' }}
@@ -459,62 +460,72 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Mobil Açılır Menü — Tüm Telefon Boyutlarına Uyumlu */}
-        {isMenuOpen && (
-          <div className="xl:hidden mt-2 mx-auto max-w-7xl bg-white rounded-2xl border border-gray-200 shadow-2xl max-h-[calc(100dvh-5.5rem)] overflow-y-auto overscroll-contain">
-            <div className="p-4 flex flex-col gap-1">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={clsx(
-                    'px-4 py-3 rounded-xl text-[15px] font-medium transition-colors flex items-center justify-between',
-                    pathname === link.href
-                      ? 'text-industrial-950 bg-industrial-100 font-semibold'
-                      : 'text-gray-700 hover:text-industrial-950 hover:bg-gray-50'
-                  )}
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  <span>{link.label}</span>
-                  {pathname === link.href && (
-                    <span className="w-2 h-2 rounded-full bg-brand-600" aria-hidden="true" />
-                  )}
-                </Link>
-              ))}
+        {/* Mobil Açılır Menü — Tüm Telefon Boyutlarına Uyumlu.
+            Panel mount edili kalır; açılış ve kapanış grid satırı 0fr -> 1fr
+            geçişiyle animasyon eder. visibility kapalıyken odağı ve ekran
+            okuyucuyu dışarıda tutar. */}
+        <div
+          className={clsx(
+            'xl:hidden grid transition-[grid-template-rows,opacity,visibility] duration-300 ease-in-out',
+            isMenuOpen ? 'visible grid-rows-[1fr] opacity-100' : 'invisible grid-rows-[0fr] opacity-0'
+          )}
+        >
+          <div className="overflow-hidden">
+            <div className="mt-2 mx-auto max-w-7xl bg-white rounded-2xl border border-gray-200 shadow-2xl max-h-[calc(100dvh-5.5rem)] overflow-y-auto overscroll-contain">
+              <div className="p-4 flex flex-col gap-1">
+                {navLinks.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className={clsx(
+                      'px-4 py-3 rounded-xl text-[15px] font-medium transition-colors flex items-center justify-between',
+                      pathname === link.href
+                        ? 'text-industrial-950 bg-industrial-100 font-semibold'
+                        : 'text-gray-700 hover:text-industrial-950 hover:bg-gray-50'
+                    )}
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    <span>{link.label}</span>
+                    {pathname === link.href && (
+                      <span className="w-2 h-2 rounded-full bg-brand-600" aria-hidden="true" />
+                    )}
+                  </Link>
+                ))}
 
-              <div className="pt-3 mt-2 border-t border-gray-100 flex flex-col gap-3">
-                <div className="grid grid-cols-3 gap-2">
-                  {LANGUAGES.map((lang) => (
-                    <Link
-                      key={lang.code}
-                      href={langHref}
-                      locale={lang.code}
-                      onClick={() => setIsMenuOpen(false)}
-                      className={clsx(
-                        'min-h-[44px] inline-flex items-center justify-center gap-1.5 text-xs font-semibold px-2.5 py-2 rounded-xl border transition-colors',
-                        locale === lang.code
-                          ? 'border-brand-600 bg-brand-50 text-brand-700'
-                          : 'border-gray-200 hover:bg-gray-50 text-gray-700'
-                      )}
-                    >
-                      <FlagIcon code={lang.code} />
-                      <span>{lang.short}</span>
-                    </Link>
-                  ))}
+                <div className="pt-3 mt-2 border-t border-gray-100 flex flex-col gap-3">
+                  <div className="grid grid-cols-3 gap-2">
+                    {LANGUAGES.map((lang) => (
+                      <Link
+                        key={lang.code}
+                        href={langHref}
+                        locale={lang.code}
+                        onClick={() => setIsMenuOpen(false)}
+                        className={clsx(
+                          'min-h-[44px] inline-flex items-center justify-center gap-1.5 text-xs font-semibold px-2.5 py-2 rounded-xl border transition-colors',
+                          locale === lang.code
+                            ? 'border-brand-600 bg-brand-50 text-brand-700'
+                            : 'border-gray-200 hover:bg-gray-50 text-gray-700'
+                        )}
+                      >
+                        <FlagIcon code={lang.code} />
+                        <span>{lang.short}</span>
+                      </Link>
+                    ))}
+                  </div>
+
+                  <Link
+                    href="/iletisim"
+                    className="min-h-[46px] w-full inline-flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-5 py-3 rounded-xl shadow-sm transition-colors"
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    <span>{t('getQuote')}</span>
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
                 </div>
-
-                <Link
-                  href="/iletisim"
-                  className="min-h-[46px] w-full inline-flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-5 py-3 rounded-xl shadow-sm transition-colors"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  <span>{t('getQuote')}</span>
-                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </Link>
               </div>
             </div>
           </div>
-        )}
+        </div>
       </header>
     </>
   )
