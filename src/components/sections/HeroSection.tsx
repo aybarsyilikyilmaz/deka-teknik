@@ -74,7 +74,7 @@ export default async function HeroSection() {
       {/* İçerik */}
       <div className="relative z-10 container-custom w-full my-auto pt-8 sm:pt-12 pb-6 sm:pb-8">
         <div className="max-w-3xl text-left">
-          <h1 className="text-[clamp(1.85rem,1.1rem+3.5vw,3.75rem)] font-extrabold font-display leading-[1.12] tracking-tight drop-shadow-sm">
+          <h1 className="text-[clamp(1.85rem,1.1rem+3.5vw,3.75rem)] font-bold font-display leading-[1.12] tracking-tight drop-shadow-sm">
             <span className="block animate-hero-line hero-delay-1 text-white">
               {t('line1')}
             </span>
@@ -135,7 +135,7 @@ export default async function HeroSection() {
                 />
               </div>
               <div className="min-w-0">
-                <div className="text-xs sm:text-[13px] font-bold uppercase tracking-wider text-white leading-snug">
+                <div className="text-xs sm:text-[13px] font-semibold uppercase tracking-wider text-white leading-snug">
                   {title}
                 </div>
                 <div className="text-xs text-gray-300 mt-0.5 leading-snug">

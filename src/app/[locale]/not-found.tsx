@@ -43,10 +43,10 @@ export default async function NotFound() {
     <div className="bg-white pt-[75px]">
       <section className="py-24 md:py-32 bg-white">
         <div className="container-custom text-center max-w-xl mx-auto">
-          <span className="inline-block text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-50 border border-brand-200 px-3.5 py-1.5 rounded-full mb-4">
+          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-brand-600 bg-brand-50 border border-brand-200 px-3.5 py-1.5 rounded-full mb-4">
             {c.badge}
           </span>
-          <h1 className="text-3xl md:text-5xl font-extrabold font-display text-industrial-950 tracking-tight leading-tight">
+          <h1 className="text-3xl md:text-5xl font-bold font-display text-industrial-950 tracking-tight leading-tight">
             {c.title}
           </h1>
           <p className="text-base text-gray-600 leading-relaxed mt-4 mb-8">

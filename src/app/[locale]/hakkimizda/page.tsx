@@ -569,7 +569,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
         <div className="container-custom">
           {/* Sayfa Başlığı */}
           <div className="flex flex-col items-center text-center mb-10 md:mb-14 px-4">
-            <h1 className="text-[1.9rem] md:text-[2.5rem] font-extrabold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
+            <h1 className="text-[1.9rem] md:text-[2.5rem] font-bold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
               {c.pageTitle}
             </h1>
             <div
@@ -605,7 +605,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-bold tracking-[1px] mb-2.5">
+                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
                   01
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
@@ -654,7 +654,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                   {c.s01Para2}
                 </p>
                 <blockquote className="pt-2 pl-4 border-l-[3px] border-brand-600">
-                  <p className="font-display text-base md:text-lg font-bold text-industrial-950">
+                  <p className="font-display text-base md:text-lg font-medium text-industrial-950">
                     &ldquo;{companyInfo.motto}&rdquo;
                   </p>
                 </blockquote>
@@ -667,7 +667,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-bold tracking-[1px] mb-2.5">
+                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
                   02
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
@@ -686,7 +686,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                       className="p-4 sm:p-5 hover:bg-industrial-50/60 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                     >
                       <div className="space-y-1">
-                        <div className="text-sm md:text-[0.98rem] font-bold text-industrial-950">
+                        <div className="text-sm md:text-[0.98rem] font-semibold text-industrial-950">
                           {row.name}
                         </div>
                         <div className="text-xs sm:text-sm font-medium text-brand-700">
@@ -717,7 +717,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-bold tracking-[1px] mb-2.5">
+                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
                   03
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
@@ -736,11 +736,11 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                       key={item.title}
                       className="p-5 rounded-xl border border-[#ececec] bg-industrial-50/40"
                     >
-                      <span className="text-[11px] font-bold font-mono text-brand-600">
+                      <span className="text-[11px] font-semibold font-mono text-brand-600">
                         {c.stepPrefix}
                         {idx + 1}
                       </span>
-                      <h3 className="text-sm md:text-[0.95rem] font-bold text-industrial-950 mt-1">
+                      <h3 className="text-sm md:text-[0.95rem] font-semibold text-industrial-950 mt-1">
                         {item.title}
                       </h3>
                       <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mt-1.5">
@@ -776,7 +776,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-bold tracking-[1px] mb-2.5">
+                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
                   04
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
@@ -795,7 +795,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                       key={item.code}
                       className="py-3.5 grid grid-cols-1 sm:grid-cols-[225px_1fr] gap-1 sm:gap-6"
                     >
-                      <span className="text-sm font-bold text-industrial-950">{item.code}</span>
+                      <span className="text-sm font-semibold text-industrial-950">{item.code}</span>
                       <span className="text-sm text-[#4a4a4a] leading-relaxed">{item.desc}</span>
                     </div>
                   ))}
@@ -809,7 +809,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-bold tracking-[1px] mb-2.5">
+                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
                   05
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
@@ -852,7 +852,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
             {/* 06 — Korunan Endüstriyel Prosesler */}
             <section className="border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12">
               <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-bold tracking-[1px] mb-2.5">
+                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
                   06
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
@@ -864,7 +864,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5">
                   {c.sectors.map((sector) => (
                     <div key={sector.name} className="border-l-2 border-gray-200 pl-4">
-                      <h3 className="text-sm md:text-[0.95rem] font-bold text-industrial-950">
+                      <h3 className="text-sm md:text-[0.95rem] font-semibold text-industrial-950">
                         {sector.name}
                       </h3>
                       <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mt-1">
@@ -900,7 +900,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-bold tracking-[1px] mb-2.5">
+                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
                   07
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
@@ -910,19 +910,19 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
 
               <dl className="max-w-[46rem] divide-y divide-[#ececec] text-base">
                 <div className="py-3.5 first:pt-0 grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1 sm:gap-6">
-                  <dt className="text-sm font-semibold text-gray-500">{c.labelLegalName}</dt>
+                  <dt className="text-sm font-medium text-gray-500">{c.labelLegalName}</dt>
                   <dd className="text-[#222222] font-medium leading-relaxed">
                     {companyInfo.fullName}
                   </dd>
                 </div>
                 <div className="py-3.5 grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1 sm:gap-6">
-                  <dt className="text-sm font-semibold text-gray-500">{c.labelDistributorship}</dt>
+                  <dt className="text-sm font-medium text-gray-500">{c.labelDistributorship}</dt>
                   <dd className="text-[#222222] font-medium leading-relaxed">
                     {companyInfo.distributor}
                   </dd>
                 </div>
                 <div className="py-3.5 grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1 sm:gap-6 items-center">
-                  <dt className="text-sm font-semibold text-gray-500">{c.labelAddress}</dt>
+                  <dt className="text-sm font-medium text-gray-500">{c.labelAddress}</dt>
                   <dd className="text-[#4a4a4a] leading-relaxed flex flex-wrap items-center justify-between gap-2">
                     <span>{companyInfo.address}</span>
                     <a
@@ -937,7 +937,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                   </dd>
                 </div>
                 <div className="py-3.5 grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1 sm:gap-6">
-                  <dt className="text-sm font-semibold text-gray-500">{c.labelHotlines}</dt>
+                  <dt className="text-sm font-medium text-gray-500">{c.labelHotlines}</dt>
                   <dd className="text-[#4a4a4a] leading-relaxed flex flex-wrap items-center gap-x-4 gap-y-1">
                     <a
                       href={companyInfo.gsm1Href}
@@ -963,7 +963,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                   </dd>
                 </div>
                 <div className="py-3.5 last:pb-0 grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1 sm:gap-6">
-                  <dt className="text-sm font-semibold text-gray-500">{c.labelEmail}</dt>
+                  <dt className="text-sm font-medium text-gray-500">{c.labelEmail}</dt>
                   <dd className="text-[#4a4a4a] leading-relaxed">
                     <a
                       href={companyInfo.emailHref}

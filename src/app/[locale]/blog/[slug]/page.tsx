@@ -119,7 +119,7 @@ export default async function BlogDetailPage({ params }: Props) {
             {/* Başlık ve Meta Bilgileri */}
             <header className="mb-10 pb-8 border-b border-gray-200/80">
               <div className="flex flex-wrap items-center gap-4 mb-5">
-                <span className="inline-flex items-center bg-brand-50 border border-brand-200 text-brand-700 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                <span className="inline-flex items-center bg-brand-50 border border-brand-200 text-brand-700 text-xs font-semibold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                   {post.category}
                 </span>
                 <span className="inline-flex items-center gap-1.5 text-sm text-gray-500">
@@ -132,7 +132,7 @@ export default async function BlogDetailPage({ params }: Props) {
                 </span>
               </div>
 
-              <h1 className="text-3xl md:text-4xl lg:text-[42px] font-extrabold font-display text-industrial-950 leading-[1.15] tracking-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-[42px] font-bold font-display text-industrial-950 leading-[1.15] tracking-tight">
                 {post.title}
               </h1>
 
@@ -143,7 +143,7 @@ export default async function BlogDetailPage({ params }: Props) {
 
             {/* Öne Çıkan Teknik Noktalar */}
             <div className="bg-industrial-50 border-l-4 border-brand-600 rounded-r-2xl p-6 md:p-7 mb-12">
-              <h2 className="text-sm font-bold uppercase tracking-widest text-brand-600 mb-4">
+              <h2 className="text-sm font-semibold uppercase tracking-widest text-brand-600 mb-4">
                 {t('keyTakeaways')}
               </h2>
               <ul className="space-y-3">
@@ -190,10 +190,10 @@ export default async function BlogDetailPage({ params }: Props) {
                     className="group p-6 rounded-2xl bg-industrial-50 border border-gray-200/90 hover:bg-white hover:border-brand-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
                   >
                     <div>
-                      <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-2">
+                      <span className="inline-block text-[11px] font-semibold uppercase tracking-wider text-brand-600 mb-2">
                         {other.category}
                       </span>
-                      <h3 className="text-base font-bold text-industrial-950 group-hover:text-brand-600 leading-snug transition-colors mb-4">
+                      <h3 className="text-base font-semibold text-industrial-950 group-hover:text-brand-600 leading-snug transition-colors mb-4">
                         {other.title}
                       </h3>
                     </div>

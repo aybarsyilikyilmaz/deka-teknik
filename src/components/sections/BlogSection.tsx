@@ -25,13 +25,13 @@ export default async function BlogSection({ hideHeader = false }: BlogSectionPro
             <div className="max-w-2xl">
               <div className="inline-flex items-center gap-2 mb-3">
                 <span className="w-6 h-0.5 bg-brand-600 rounded-full" aria-hidden="true" />
-                <span className="text-xs font-bold text-brand-600 uppercase tracking-widest">
+                <span className="text-xs font-semibold text-brand-600 uppercase tracking-widest">
                   {t('eyebrow')}
                 </span>
               </div>
               <h2
                 id="blog-title"
-                className="text-3xl md:text-4xl lg:text-5xl font-extrabold font-display text-industrial-950 leading-[1.12] tracking-tight"
+                className="text-3xl md:text-4xl lg:text-5xl font-bold font-display text-industrial-950 leading-[1.12] tracking-tight"
               >
                 {t('titlePrefix')}{' '}
                 <span className="text-brand-600">{t('titleHighlight')}</span>
@@ -90,7 +90,7 @@ export default async function BlogSection({ hideHeader = false }: BlogSectionPro
                   </span>
                 </div>
 
-                <h3 className="text-lg font-bold text-industrial-950 group-hover:text-brand-600 leading-snug mb-3 transition-colors">
+                <h3 className="text-lg font-semibold text-industrial-950 group-hover:text-brand-600 leading-snug mb-3 transition-colors">
                   <Link href={{ pathname: '/blog/[slug]', params: { slug: post.slug } }}>
                     {post.title}
                   </Link>

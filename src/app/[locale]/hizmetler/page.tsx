@@ -399,7 +399,7 @@ export default async function ServicesPage({ params: { locale: rawLocale } }: Pr
 
         <div className="container-custom relative z-10 w-full">
           <div className="max-w-3xl">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.35rem] font-extrabold font-display leading-[1.1] tracking-tight text-white">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.35rem] font-bold font-display leading-[1.1] tracking-tight text-white">
               {c.heroTitlePrefix}{' '}
               <span className="text-brand-500">{c.heroTitleHighlight}</span>{' '}
               {c.heroTitleSuffix}
@@ -436,7 +436,7 @@ export default async function ServicesPage({ params: { locale: rawLocale } }: Pr
       <section className="py-20 md:py-28 bg-white">
         <div className="container-custom">
           <div className="max-w-3xl mb-16 md:mb-20">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold font-display text-industrial-950 leading-[1.12] tracking-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-display text-industrial-950 leading-[1.12] tracking-tight">
               {c.introTitlePrefix}{' '}
               <span className="text-brand-600">{c.introTitleHighlight}</span>{' '}
               {c.introTitleSuffix}
@@ -479,7 +479,7 @@ export default async function ServicesPage({ params: { locale: rawLocale } }: Pr
                       />
 
                       <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3">
-                        <span className="inline-flex items-center gap-2 bg-white/95 backdrop-blur-md text-industrial-950 text-xs font-bold px-3.5 py-2 rounded-full shadow-md">
+                        <span className="inline-flex items-center gap-2 bg-white/95 backdrop-blur-md text-industrial-950 text-xs font-semibold px-3.5 py-2 rounded-full shadow-md">
                           <Icon className="w-3.5 h-3.5 text-brand-600" aria-hidden="true" />
                           <span>{pillar.imageBadge}</span>
                         </span>
@@ -493,7 +493,7 @@ export default async function ServicesPage({ params: { locale: rawLocale } }: Pr
                       isReversed ? 'lg:order-1' : 'lg:order-2'
                     }`}
                   >
-                    <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-industrial-950 leading-tight tracking-tight">
+                    <h3 className="text-2xl sm:text-3xl font-bold font-display text-industrial-950 leading-tight tracking-tight">
                       {pillar.title}
                     </h3>
 

@@ -84,14 +84,14 @@ export default async function ContactPage({ params: { locale } }: Props) {
         <div className="container-custom">
           {/* Ortalanmış Sayfa Başlığı */}
           <div className="flex flex-col items-center text-center mb-10 md:mb-14 px-4">
-            <h1 className="text-[1.9rem] md:text-[2.5rem] font-extrabold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
+            <h1 className="text-[1.9rem] md:text-[2.5rem] font-bold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
               {t('title')}
             </h1>
             <div
               className="w-[60px] h-[4px] bg-industrial-950 rounded-[2px] mt-[1.1rem]"
               aria-hidden="true"
             />
-            <p className="text-[#666666] max-w-[680px] mx-auto mt-4 text-sm sm:text-base font-semibold tracking-wide uppercase">
+            <p className="text-[#666666] max-w-[680px] mx-auto mt-4 text-sm sm:text-base font-medium tracking-wide uppercase">
               {companyInfo.fullName}
             </p>
           </div>
@@ -109,7 +109,7 @@ export default async function ContactPage({ params: { locale } }: Props) {
                     <MapPin className="w-[18px] h-[18px]" />
                   </span>
                   <div className="min-w-0">
-                    <span className="block text-[0.75rem] font-semibold uppercase tracking-wider text-[#8a8a8a]">
+                    <span className="block text-[0.75rem] font-medium uppercase tracking-wider text-[#8a8a8a]">
                       {t('headquarters')}
                     </span>
                     <span className="block text-[0.98rem] font-medium text-industrial-950 leading-snug mt-0.5">
@@ -138,7 +138,7 @@ export default async function ContactPage({ params: { locale } }: Props) {
                     <Phone className="w-[18px] h-[18px]" />
                   </span>
                   <div className="min-w-0">
-                    <span className="block text-[0.75rem] font-semibold uppercase tracking-wider text-[#8a8a8a]">
+                    <span className="block text-[0.75rem] font-medium uppercase tracking-wider text-[#8a8a8a]">
                       {t('line1Label')}
                     </span>
                     <span className="block text-[0.98rem] font-semibold text-industrial-950 leading-snug mt-0.5">
@@ -176,7 +176,7 @@ export default async function ContactPage({ params: { locale } }: Props) {
                     <Phone className="w-[18px] h-[18px]" />
                   </span>
                   <div className="min-w-0">
-                    <span className="block text-[0.75rem] font-semibold uppercase tracking-wider text-[#8a8a8a]">
+                    <span className="block text-[0.75rem] font-medium uppercase tracking-wider text-[#8a8a8a]">
                       {t('line2Label')}
                     </span>
                     <span className="block text-[0.98rem] font-semibold text-industrial-950 leading-snug mt-0.5">
@@ -214,7 +214,7 @@ export default async function ContactPage({ params: { locale } }: Props) {
                     <Mail className="w-[18px] h-[18px]" />
                   </span>
                   <div className="min-w-0">
-                    <span className="block text-[0.75rem] font-semibold uppercase tracking-wider text-[#8a8a8a]">
+                    <span className="block text-[0.75rem] font-medium uppercase tracking-wider text-[#8a8a8a]">
                       {t('emailLabel')}
                     </span>
                     <span className="block text-[0.98rem] font-medium text-industrial-950 leading-snug mt-0.5 break-all">
@@ -240,7 +240,7 @@ export default async function ContactPage({ params: { locale } }: Props) {
                   <ShieldCheck className="w-[18px] h-[18px]" />
                 </span>
                 <div>
-                  <span className="block text-[0.75rem] font-semibold uppercase tracking-wider text-[#8a8a8a]">
+                  <span className="block text-[0.75rem] font-medium uppercase tracking-wider text-[#8a8a8a]">
                     {t('distributorLabel')}
                   </span>
                   <span className="block text-[0.95rem] font-medium text-industrial-950 leading-snug mt-0.5">
@@ -275,10 +275,10 @@ export default async function ContactPage({ params: { locale } }: Props) {
             className="mt-16 md:mt-20 pt-16 md:pt-20 border-t border-[#ececec] grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start"
           >
             <div className="lg:col-span-4">
-              <span className="block text-brand-600 text-xs font-bold uppercase tracking-widest mb-2.5">
+              <span className="block text-brand-600 text-xs font-semibold uppercase tracking-widest mb-2.5">
                 {t('formEyebrow')}
               </span>
-              <h2 className="text-2xl md:text-3xl font-extrabold font-display text-industrial-950 leading-tight tracking-tight">
+              <h2 className="text-2xl md:text-3xl font-bold font-display text-industrial-950 leading-tight tracking-tight">
                 {t('formTitle')}
               </h2>
               <p className="text-sm sm:text-base text-[#555555] leading-relaxed mt-4">

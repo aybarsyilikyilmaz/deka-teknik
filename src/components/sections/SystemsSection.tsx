@@ -41,13 +41,13 @@ export default async function SystemsSection() {
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 mb-3">
               <span className="w-6 h-0.5 bg-brand-600 rounded-full" aria-hidden="true" />
-              <span className="text-xs font-bold text-brand-600 uppercase tracking-widest">
+              <span className="text-xs font-semibold text-brand-600 uppercase tracking-widest">
                 {t('eyebrow')}
               </span>
             </div>
             <h2
               id="systems-title"
-              className="text-3xl md:text-4xl lg:text-5xl font-extrabold font-display text-industrial-950 leading-[1.12] tracking-tight"
+              className="text-3xl md:text-4xl lg:text-5xl font-bold font-display text-industrial-950 leading-[1.12] tracking-tight"
             >
               {t('titlePrefix')}{' '}
               <span className="text-brand-600">{t('titleHighlight')}</span>{' '}
@@ -83,16 +83,16 @@ export default async function SystemsSection() {
                     <div className="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 border border-brand-100 flex items-center justify-center group-hover:bg-brand-600 group-hover:text-white group-hover:border-brand-600 transition-colors duration-300">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </div>
-                    <span className="font-display text-sm font-bold text-gray-300 group-hover:text-brand-400 transition-colors">
+                    <span className="font-display text-sm font-semibold text-gray-300 group-hover:text-brand-400 transition-colors">
                       {num}
                     </span>
                   </div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-gray-500 bg-slate-100 group-hover:bg-brand-50 group-hover:text-brand-700 px-2.5 py-1 rounded-full transition-colors">
+                  <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 bg-slate-100 group-hover:bg-brand-50 group-hover:text-brand-700 px-2.5 py-1 rounded-full transition-colors">
                     {sys.tag}
                   </span>
                 </div>
 
-                <h3 className="text-base font-bold text-industrial-950 mb-2 leading-snug group-hover:text-brand-700 transition-colors">
+                <h3 className="text-base font-semibold text-industrial-950 mb-2 leading-snug group-hover:text-brand-700 transition-colors">
                   {sys.title}
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed mb-5 flex-1">

@@ -348,7 +348,7 @@ export default function Header() {
                             className={clsx(
                               'flex items-center justify-between gap-4 px-4 py-2.5 text-sm transition-colors hover:bg-gray-50',
                               pathname === link.href
-                                ? 'font-bold text-industrial-950'
+                                ? 'font-semibold text-industrial-950'
                                 : 'font-medium text-gray-700'
                             )}
                           >
@@ -375,7 +375,7 @@ export default function Header() {
                   type="button"
                   onClick={() => setIsLangOpen(!isLangOpen)}
                   className={clsx(
-                    'pl-2 pr-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-2 border transition-colors duration-300 ease-in-out outline-none',
+                    'pl-2 pr-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-2 border transition-colors duration-300 ease-in-out outline-none',
                     isSolid
                       ? 'bg-white text-industrial-950 border-gray-200 hover:border-gray-300 shadow-sm'
                       : 'bg-white/10 text-white border-white/25 hover:bg-white/20'
@@ -405,7 +405,7 @@ export default function Header() {
                           onClick={() => setIsLangOpen(false)}
                           className={clsx(
                             'flex items-center justify-between px-4 py-2.5 text-sm transition-colors hover:bg-gray-50',
-                            isSelected ? 'font-bold text-gray-950' : 'font-medium text-gray-700'
+                            isSelected ? 'font-semibold text-gray-950' : 'font-medium text-gray-700'
                           )}
                         >
                           <span className="flex items-center gap-3">

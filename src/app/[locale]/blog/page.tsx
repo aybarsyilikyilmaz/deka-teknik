@@ -34,7 +34,7 @@ export default async function BlogPage({ params: { locale } }: Props) {
       <section className="pt-14 pb-10 md:pt-[4.5rem] md:pb-12 bg-white">
         <div className="container-custom">
           <div className="flex flex-col items-center text-center px-4">
-            <h1 className="text-[1.9rem] md:text-[2.5rem] font-extrabold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
+            <h1 className="text-[1.9rem] md:text-[2.5rem] font-bold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
               {t('metaTitle')}
             </h1>
             <div

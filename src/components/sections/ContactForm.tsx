@@ -167,10 +167,10 @@ export default function ContactForm() {
             <CheckCircle2 className="w-6 h-6" aria-hidden="true" />
           </div>
           <div>
-            <span className="inline-block text-xs font-bold uppercase tracking-wider text-green-700 bg-green-50 border border-green-200 px-2.5 py-0.5 rounded-full mb-1.5">
+            <span className="inline-block text-xs font-semibold uppercase tracking-wider text-green-700 bg-green-50 border border-green-200 px-2.5 py-0.5 rounded-full mb-1.5">
               {t('refBadge')}: {submitted.refCode}
             </span>
-            <h3 className="text-xl font-bold font-display text-industrial-950">
+            <h3 className="text-xl font-semibold font-display text-industrial-950">
               {t('successTitle')}
             </h3>
             <p className="text-sm text-gray-600 mt-1 leading-relaxed">
@@ -181,23 +181,23 @@ export default function ContactForm() {
 
         <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 py-5 text-sm border-b border-[#ececec]">
           <div>
-            <dt className="text-xs font-semibold text-gray-400 uppercase">{t('sumNameCompany')}</dt>
+            <dt className="text-xs font-medium text-gray-400 uppercase">{t('sumNameCompany')}</dt>
             <dd className="text-industrial-950 font-medium mt-0.5">
               {submitted.name} {submitted.company ? `— ${submitted.company}` : ''}
             </dd>
           </div>
           <div>
-            <dt className="text-xs font-semibold text-gray-400 uppercase">{t('sumContact')}</dt>
+            <dt className="text-xs font-medium text-gray-400 uppercase">{t('sumContact')}</dt>
             <dd className="text-industrial-950 font-medium mt-0.5">
               {submitted.phone} &bull; {submitted.email}
             </dd>
           </div>
           <div>
-            <dt className="text-xs font-semibold text-gray-400 uppercase">{t('sumType')}</dt>
+            <dt className="text-xs font-medium text-gray-400 uppercase">{t('sumType')}</dt>
             <dd className="text-industrial-950 font-medium mt-0.5">{submitted.requestType}</dd>
           </div>
           <div>
-            <dt className="text-xs font-semibold text-gray-400 uppercase">{t('sumSystem')}</dt>
+            <dt className="text-xs font-medium text-gray-400 uppercase">{t('sumSystem')}</dt>
             <dd className="text-industrial-950 font-medium mt-0.5">{submitted.system}</dd>
           </div>
         </dl>
@@ -251,7 +251,7 @@ export default function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="name" className="block text-sm font-semibold text-industrial-900 mb-1.5">
+          <label htmlFor="name" className="block text-sm font-medium text-industrial-900 mb-1.5">
             {t('name')} <span className="text-brand-600">*</span>
           </label>
           <input
@@ -266,7 +266,7 @@ export default function ContactForm() {
           />
         </div>
         <div>
-          <label htmlFor="company" className="block text-sm font-semibold text-industrial-900 mb-1.5">
+          <label htmlFor="company" className="block text-sm font-medium text-industrial-900 mb-1.5">
             {t('company')}
           </label>
           <input
@@ -283,7 +283,7 @@ export default function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="email" className="block text-sm font-semibold text-industrial-900 mb-1.5">
+          <label htmlFor="email" className="block text-sm font-medium text-industrial-900 mb-1.5">
             {t('email')} <span className="text-brand-600">*</span>
           </label>
           <input
@@ -298,7 +298,7 @@ export default function ContactForm() {
           />
         </div>
         <div>
-          <label htmlFor="phone" className="block text-sm font-semibold text-industrial-900 mb-1.5">
+          <label htmlFor="phone" className="block text-sm font-medium text-industrial-900 mb-1.5">
             {t('phone')} <span className="text-brand-600">*</span>
           </label>
           <input
@@ -316,7 +316,7 @@ export default function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="requestType" className="block text-sm font-semibold text-industrial-900 mb-1.5">
+          <label htmlFor="requestType" className="block text-sm font-medium text-industrial-900 mb-1.5">
             {t('requestType')} <span className="text-brand-600">*</span>
           </label>
           <select
@@ -335,7 +335,7 @@ export default function ContactForm() {
         </div>
 
         <div>
-          <label htmlFor="system" className="block text-sm font-semibold text-industrial-900 mb-1.5">
+          <label htmlFor="system" className="block text-sm font-medium text-industrial-900 mb-1.5">
             {t('system')}
           </label>
           <select
@@ -356,7 +356,7 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="areaInfo" className="block text-sm font-semibold text-industrial-900 mb-1.5">
+        <label htmlFor="areaInfo" className="block text-sm font-medium text-industrial-900 mb-1.5">
           {t('areaLabel')}
         </label>
         <input
@@ -371,7 +371,7 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="message" className="block text-sm font-semibold text-industrial-900 mb-1.5">
+        <label htmlFor="message" className="block text-sm font-medium text-industrial-900 mb-1.5">
           {t('message')} <span className="text-brand-600">*</span>
         </label>
         <textarea

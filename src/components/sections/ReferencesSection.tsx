@@ -51,13 +51,13 @@ export default async function ReferencesSection({
           <div className="max-w-2xl mb-10">
             <div className="inline-flex items-center gap-2 mb-3">
               <span className="w-6 h-0.5 bg-brand-600 rounded-full" aria-hidden="true" />
-              <span className="text-xs font-bold text-brand-600 uppercase tracking-widest">
+              <span className="text-xs font-semibold text-brand-600 uppercase tracking-widest">
                 {t('eyebrow')}
               </span>
             </div>
             <h2
               id="references-title"
-              className="text-3xl md:text-4xl lg:text-5xl font-extrabold font-display text-industrial-950 leading-[1.12] tracking-tight"
+              className="text-3xl md:text-4xl lg:text-5xl font-bold font-display text-industrial-950 leading-[1.12] tracking-tight"
             >
               {t('titlePrefix')}{' '}
               <span className="text-brand-600">{t('titleHighlight')}</span>{' '}
@@ -102,7 +102,7 @@ export default async function ReferencesSection({
               >
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 min-w-0">
-                    <span className="font-display text-xs font-bold text-brand-600 tracking-wider">
+                    <span className="font-display text-xs font-semibold text-brand-600 tracking-wider">
                       {num}
                     </span>
                     <span className="text-[11px] font-semibold text-industrial-700 bg-industrial-50 border border-gray-200/80 px-2.5 py-0.5 rounded-full truncate">
@@ -115,7 +115,7 @@ export default async function ReferencesSection({
                   </div>
                 </div>
 
-                <h3 className="text-[15px] font-bold text-industrial-950 leading-snug group-hover:text-brand-700 transition-colors">
+                <h3 className="text-[15px] font-semibold text-industrial-950 leading-snug group-hover:text-brand-700 transition-colors">
                   {ref.company}
                 </h3>
               </div>

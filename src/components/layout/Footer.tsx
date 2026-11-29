@@ -58,7 +58,7 @@ export default async function Footer() {
               />
             </Link>
 
-            <p className="text-xs font-semibold text-gray-200 leading-relaxed max-w-[270px] mb-3">
+            <p className="text-xs font-medium text-gray-200 leading-relaxed max-w-[270px] mb-3">
               {companyInfo.fullName}
             </p>
 

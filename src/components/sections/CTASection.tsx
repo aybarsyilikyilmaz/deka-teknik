@@ -40,14 +40,14 @@ export default async function CTASection() {
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2 mb-3">
               <span className="w-6 h-0.5 bg-brand-600 rounded-full" aria-hidden="true" />
-              <span className="text-xs font-bold uppercase tracking-widest text-brand-600">
+              <span className="text-xs font-semibold uppercase tracking-widest text-brand-600">
                 {t('eyebrow')}
               </span>
             </div>
 
             <h2
               id="cta-title"
-              className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold font-display text-industrial-950 leading-[1.14] tracking-tight mb-4"
+              className="text-3xl sm:text-4xl lg:text-[42px] font-bold font-display text-industrial-950 leading-[1.14] tracking-tight mb-4"
             >
               {t('titlePrefix')}{' '}
               <span className="text-brand-600">{t('titleHighlight')}</span>{' '}
@@ -95,7 +95,7 @@ export default async function CTASection() {
                       <div className="text-xs font-medium text-gray-500">
                         {label}
                       </div>
-                      <div className="text-base font-bold text-industrial-950 group-hover:text-brand-600 transition-colors">
+                      <div className="text-base font-semibold text-industrial-950 group-hover:text-brand-600 transition-colors">
                         {value}
                       </div>
                     </div>

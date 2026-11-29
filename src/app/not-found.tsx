@@ -10,10 +10,10 @@ export default function GlobalNotFound() {
       <body className="font-sans antialiased bg-white text-gray-900">
         <div className="min-h-screen flex items-center justify-center px-6">
           <div className="text-center max-w-md">
-            <span className="inline-block text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-50 border border-brand-200 px-3.5 py-1.5 rounded-full mb-4">
+            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-brand-600 bg-brand-50 border border-brand-200 px-3.5 py-1.5 rounded-full mb-4">
               HATA 404
             </span>
-            <h1 className="text-3xl md:text-4xl font-extrabold text-industrial-950 tracking-tight leading-tight">
+            <h1 className="text-3xl md:text-4xl font-bold text-industrial-950 tracking-tight leading-tight">
               Aradığınız Sayfa Bulunamadı
             </h1>
             <p className="text-base text-gray-600 leading-relaxed mt-4 mb-8">

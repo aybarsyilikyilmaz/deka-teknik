@@ -543,7 +543,7 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
 
         <div className="container-custom relative z-10 w-full">
           <div className="max-w-3xl">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.35rem] font-extrabold font-display leading-[1.1] tracking-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.35rem] font-bold font-display leading-[1.1] tracking-tight">
               {c.heroTitlePrefix}{' '}
               <span className="text-brand-500">{c.heroTitleHighlight}</span>
             </h1>
@@ -577,7 +577,7 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
       <section className="py-20 md:py-24 bg-white">
         <div className="container-custom">
           <div className="max-w-3xl mb-12">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold font-display text-industrial-950 leading-[1.12] tracking-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-display text-industrial-950 leading-[1.12] tracking-tight">
               {c.introTitlePrefix}{' '}
               <span className="text-brand-600">{c.introTitleHighlight}</span>{' '}
               {c.introTitleSuffix}
@@ -606,7 +606,7 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
                   aria-hidden="true"
                 />
                 <div className="absolute inset-x-0 bottom-0 p-4 md:p-5">
-                  <h3 className="text-white font-bold font-display text-sm md:text-base leading-snug">
+                  <h3 className="text-white font-semibold font-display text-sm md:text-base leading-snug">
                     {sys.title}
                   </h3>
                   <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-300 mt-2 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
@@ -645,7 +645,7 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
                 </div>
 
                 <div className={`lg:col-span-6 ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}>
-                  <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-industrial-950 leading-tight tracking-tight">
+                  <h3 className="text-2xl sm:text-3xl font-bold font-display text-industrial-950 leading-tight tracking-tight">
                     {sys.title}
                   </h3>
                   <p className="text-gray-600 text-base leading-relaxed mt-4">{sys.description}</p>
@@ -662,7 +662,7 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
                   </ul>
 
                   <div className="mt-7 pt-6 border-t border-gray-200">
-                    <p className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3">
+                    <p className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">
                       {c.areasHeading}
                     </p>
                     <div className="flex flex-wrap gap-2">

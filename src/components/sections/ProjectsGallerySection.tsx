@@ -24,13 +24,13 @@ export default async function ProjectsGallerySection({
           <div className="max-w-2xl mb-12 md:mb-14">
             <div className="inline-flex items-center gap-2 mb-3">
               <span className="w-6 h-0.5 bg-brand-600 rounded-full" aria-hidden="true" />
-              <span className="text-xs font-bold text-brand-600 uppercase tracking-widest">
+              <span className="text-xs font-semibold text-brand-600 uppercase tracking-widest">
                 {t('eyebrow')}
               </span>
             </div>
             <h2
               id="projects-title"
-              className="text-3xl md:text-4xl lg:text-5xl font-extrabold font-display text-industrial-950 leading-[1.12] tracking-tight"
+              className="text-3xl md:text-4xl lg:text-5xl font-bold font-display text-industrial-950 leading-[1.12] tracking-tight"
             >
               {t('titlePrefix')}{' '}
               <span className="text-brand-600">{t('titleHighlight')}</span>
@@ -66,7 +66,7 @@ export default async function ProjectsGallerySection({
               </div>
 
               <div className="p-6 flex-1 flex flex-col min-w-0">
-                <h3 className="text-base font-bold text-industrial-950 leading-snug mb-2 break-words group-hover:text-brand-700 transition-colors">
+                <h3 className="text-base font-semibold text-industrial-950 leading-snug mb-2 break-words group-hover:text-brand-700 transition-colors">
                   {item.title}
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">

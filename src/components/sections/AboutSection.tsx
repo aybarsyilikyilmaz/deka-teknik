@@ -42,7 +42,7 @@ export default async function AboutSection() {
           <div className="lg:col-span-5">
             <h2
               id="about-title"
-              className="text-3xl md:text-4xl lg:text-[2.65rem] font-extrabold font-display text-industrial-950 leading-[1.13] tracking-tight"
+              className="text-3xl md:text-4xl lg:text-[2.65rem] font-bold font-display text-industrial-950 leading-[1.13] tracking-tight"
             >
               {t('titlePrefix')}{' '}
               <span className="text-brand-600">{t('titleHighlight')}</span>{' '}
@@ -52,7 +52,7 @@ export default async function AboutSection() {
             <p className="text-gray-600 leading-relaxed text-base mt-3.5">
               {t('descriptionSecondary')}
             </p>
-            <p className="font-display text-lg font-bold text-industrial-950 mt-7 pl-4 border-l-2 border-brand-600">
+            <p className="font-display text-lg font-medium text-industrial-950 mt-7 pl-4 border-l-2 border-brand-600">
               &ldquo;{companyInfo.motto}&rdquo;
             </p>
             <Link
@@ -74,7 +74,7 @@ export default async function AboutSection() {
                 className="group p-7 md:p-8 border-r border-b border-gray-200 hover:bg-industrial-50 transition-colors duration-300"
               >
                 <Icon className="w-6 h-6 text-brand-600" aria-hidden="true" />
-                <h3 className="text-base font-bold text-industrial-950 mt-5 leading-snug">
+                <h3 className="text-base font-semibold text-industrial-950 mt-5 leading-snug">
                   {title}
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed mt-2">{description}</p>
