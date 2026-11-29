@@ -4,6 +4,18 @@ import { Mail, Phone, MapPin } from 'lucide-react'
 import Image from 'next/image'
 import { getCompanyInfo, getFireSystems } from '@/data/dekaData'
 
+// Column heading with the small red rule under it.
+function ColumnHeading({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="mb-5">
+      <h3 className="text-white font-semibold text-xs uppercase tracking-widest">
+        {children}
+      </h3>
+      <span className="mt-2 block h-0.5 w-8 bg-brand-600" aria-hidden="true" />
+    </div>
+  )
+}
+
 export default async function Footer() {
   const locale = await getLocale()
   const t = await getTranslations()
@@ -33,9 +45,9 @@ export default async function Footer() {
 
       <div className="container-custom pt-16 pb-8 lg:pt-20 lg:pb-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.3fr_1.2fr_0.85fr_1.2fr] gap-10 lg:gap-8 items-start">
-          {/* Sol Marka Sütunu — Tam Ortalanmış */}
-          <div className="flex flex-col items-center text-center mx-auto">
-            <Link href="/" className="inline-flex justify-center mb-4">
+          {/* Sol Marka Sütunu */}
+          <div className="flex flex-col items-start">
+            <Link href="/" className="mb-4 inline-flex">
               <Image
                 src="/images/logo-web-white.png?v=3"
                 alt="DEKA Teknik"
@@ -50,7 +62,7 @@ export default async function Footer() {
               {companyInfo.fullName}
             </p>
 
-            <span className="w-8 h-0.5 bg-brand-600 rounded-full mb-3" aria-hidden="true" />
+            <span className="mb-3 block h-0.5 w-8 bg-brand-600" aria-hidden="true" />
 
             <p className="text-xs text-gray-400 leading-relaxed max-w-[270px]">
               {companyInfo.distributor}. {companyInfo.motto}
@@ -58,17 +70,9 @@ export default async function Footer() {
           </div>
 
           {/* Sistemler / Ürünler */}
-          <div className="w-fit mx-auto sm:mx-0 lg:mx-auto">
-            <div className="text-center mb-5">
-              <h3 className="text-white font-semibold text-xs uppercase tracking-widest">
-                {t('footer.systemsHeading')}
-              </h3>
-              <span
-                className="block w-8 h-0.5 bg-brand-600 rounded-full mx-auto mt-2"
-                aria-hidden="true"
-              />
-            </div>
-            <ul className="space-y-2.5 text-left">
+          <div>
+            <ColumnHeading>{t('footer.systemsHeading')}</ColumnHeading>
+            <ul className="space-y-2.5">
               {fireSystems.slice(0, 6).map((item) => (
                 <li key={item.id}>
                   <Link
@@ -83,17 +87,9 @@ export default async function Footer() {
           </div>
 
           {/* Kurumsal Menü */}
-          <div className="w-fit mx-auto sm:mx-0 lg:mx-auto">
-            <div className="text-center mb-5">
-              <h3 className="text-white font-semibold text-xs uppercase tracking-widest">
-                {t('footer.menuHeading')}
-              </h3>
-              <span
-                className="block w-8 h-0.5 bg-brand-600 rounded-full mx-auto mt-2"
-                aria-hidden="true"
-              />
-            </div>
-            <ul className="space-y-2.5 text-left">
+          <div>
+            <ColumnHeading>{t('footer.menuHeading')}</ColumnHeading>
+            <ul className="space-y-2.5">
               {companyLinks.map((item) => (
                 <li key={item.label}>
                   <Link
@@ -108,17 +104,9 @@ export default async function Footer() {
           </div>
 
           {/* İletişim */}
-          <address className="not-italic w-fit mx-auto sm:mx-0 lg:mx-auto">
-            <div className="text-center mb-5">
-              <h3 className="text-white font-semibold text-xs uppercase tracking-widest">
-                {t('contact.title')}
-              </h3>
-              <span
-                className="block w-8 h-0.5 bg-brand-600 rounded-full mx-auto mt-2"
-                aria-hidden="true"
-              />
-            </div>
-            <ul className="space-y-3.5 text-left">
+          <address className="not-italic">
+            <ColumnHeading>{t('contact.title')}</ColumnHeading>
+            <ul className="space-y-3.5">
               <li>
                 <a
                   href="https://www.google.com/maps?q=40.859458,29.372152"
@@ -162,8 +150,8 @@ export default async function Footer() {
         </div>
 
         {/* Alt Bar: Sol Telif + Sağ anveb */}
-        <div className="mt-14 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-gray-500 text-center sm:text-left">
+        <div className="mt-14 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p className="text-xs text-gray-500">
             © {currentYear} {companyInfo.fullName} {t('footer.rights')}
           </p>
 
