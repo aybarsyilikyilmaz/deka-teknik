@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-brand: #dc2626;
+    --color-accent: #ef4444;
+    --target-size: 24px;
+  }
+
+  @media (pointer: coarse) {
+    :root {
+      --target-size: 44px;
+    }
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(5.25rem + env(safe-area-inset-top, 0px));
+    overscroll-behavior-y: none;
+    background-color: #070b14;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply text-gray-900 bg-industrial-950;
+    overscroll-behavior-y: none;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  p, li {
+    text-wrap: pretty;
+  }
+
+  img, video {
+    max-inline-size: 100%;
+  }
+
+  :where(a, code) {
+    overflow-wrap: anywhere;
+  }
+
+  /* Dokunmatik ekranlarda minimum 44x44px hedef boyutu (WCAG 2.5.5) */
+  :where(button, select, textarea, input:not([type="checkbox"], [type="radio"]), [role="button"], header nav a) {
+    min-block-size: var(--target-size);
+  }
+
+  a:focus,
+  button:focus {
+    outline: none;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline-2 outline-offset-2 outline-industrial-700/60;
+  }
+
+  header a:focus-visible,
+  header button:focus-visible {
+    outline: none;
+  }
+
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    @apply outline-none ring-2 ring-brand-500/40;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2
+           bg-brand-600 text-white font-semibold
+           px-6 py-3 rounded-xl
+           hover:bg-brand-700 active:bg-brand-800
+           transition-colors duration-200
+           shadow-md hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2
+           bg-white text-brand-700 font-semibold
+           px-6 py-3 rounded-xl border-2 border-brand-200
+           hover:border-brand-400 hover:bg-brand-50
+           transition-colors duration-200;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2
+           text-gray-700 font-medium px-4 py-2 rounded-lg
+           hover:bg-gray-100 transition-colors duration-200;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold font-display text-gray-900 leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-gray-600 mt-4 max-w-2xl;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100
+           hover:shadow-md hover:border-brand-200
+           transition-shadow duration-300 p-6;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .gradient-brand {
+    @apply bg-gradient-to-br from-brand-600 to-brand-800;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+}
+
+@layer utilities {
+  /* İlk ekranın altındaki ağır bölümlerde ilk açılış yükünü sıfırlar */
+  .cv-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 38rem;
+  }
+
+  .hero-viewport {
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  /* Minimal ve akıcı hero açılış animasyonları (yalnızca hareket izni açıkken) */
+  .page-enter {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: minimalPageEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+  }
+
+  .animate-hero-line {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: heroTextReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+  }
+
+  .hero-delay-1 { animation-delay: 40ms; }
+  .hero-delay-2 { animation-delay: 110ms; }
+  .hero-delay-3 { animation-delay: 180ms; }
+  .hero-delay-4 { animation-delay: 250ms; }
+  .hero-delay-5 { animation-delay: 320ms; }
+  .hero-delay-6 { animation-delay: 390ms; }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes minimalPageEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroTextReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}

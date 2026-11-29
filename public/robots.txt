@@ -1,0 +1,13 @@
+# DEKA Teknik — https://dekateknik.com
+# Googlebot ve tüm arama motoru botları için tarama kuralları
+# Not: /_next/static/ ve /_next/image dizinleri Google'ın CSS/JS ve görselleri
+# mobil uyumluluk (WRS) açısından eksiksiz işlemesi için açık bırakılmıştır.
+
+User-agent: *
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Disallow: /api/
+
+Sitemap: https://dekateknik.com/sitemap.xml
+Host: https://dekateknik.com

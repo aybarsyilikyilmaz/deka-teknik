@@ -1,0 +1,394 @@
+'use client'
+
+import { useState, useEffect, useRef } from 'react'
+import { useParams, usePathname as useNextPathname } from 'next/navigation'
+import { useTranslations, useLocale } from 'next-intl'
+import { Link, usePathname } from '@/i18n/routing'
+import { Menu, X, ChevronDown, ArrowRight, Check } from 'lucide-react'
+import Image from 'next/image'
+import { clsx } from 'clsx'
+
+function FlagIcon({ code }: { code: 'tr' | 'en' | 'de' }) {
+  if (code === 'tr') {
+    return (
+      <svg
+        viewBox="0 0 32 32"
+        className="w-5 h-5 rounded-full overflow-hidden flex-shrink-0"
+        aria-hidden="true"
+      >
+        <rect width="32" height="32" fill="#E30A17" />
+        <circle cx="13.5" cy="16" r="6.2" fill="#FFFFFF" />
+        <circle cx="15" cy="16" r="4.9" fill="#E30A17" />
+        <polygon
+          fill="#FFFFFF"
+          points="20.8,16 18.4,16.8 19.8,14.7 19.8,17.3 18.4,15.2"
+          transform="rotate(-18 20 16)"
+        />
+      </svg>
+    )
+  }
+
+  if (code === 'en') {
+    return (
+      <svg
+        viewBox="0 0 32 32"
+        className="w-5 h-5 rounded-full overflow-hidden flex-shrink-0"
+        aria-hidden="true"
+      >
+        <rect width="32" height="32" fill="#012169" />
+        <path d="M0,0 L32,32 M32,0 L0,32" stroke="#FFFFFF" strokeWidth="5.5" />
+        <path d="M0,0 L32,32 M32,0 L0,32" stroke="#C8102E" strokeWidth="3" />
+        <path d="M16,0 V32 M0,16 H32" stroke="#FFFFFF" strokeWidth="8.5" />
+        <path d="M16,0 V32 M0,16 H32" stroke="#C8102E" strokeWidth="5" />
+      </svg>
+    )
+  }
+
+  return (
+    <svg
+      viewBox="0 0 32 32"
+      className="w-5 h-5 rounded-full overflow-hidden flex-shrink-0"
+      aria-hidden="true"
+    >
+      <rect width="32" height="10.7" y="0" fill="#000000" />
+      <rect width="32" height="10.7" y="10.7" fill="#DD0000" />
+      <rect width="32" height="10.7" y="21.3" fill="#FFCE00" />
+    </svg>
+  )
+}
+
+const LANGUAGES: { code: 'tr' | 'en' | 'de'; label: string; short: string }[] = [
+  { code: 'tr', label: 'Türkçe', short: 'TR' },
+  { code: 'en', label: 'English', short: 'EN' },
+  { code: 'de', label: 'Deutsch', short: 'DE' },
+]
+
+export default function Header() {
+  const t = useTranslations('nav')
+  const locale = useLocale() as 'tr' | 'en' | 'de'
+  const pathname = usePathname()
+  const rawPathname = useNextPathname() || ''
+  const params = useParams()
+  const langHref =
+    pathname === '/blog/[slug]'
+      ? typeof params?.slug === 'string'
+        ? { pathname: '/blog/[slug]' as const, params: { slug: params.slug } }
+        : ('/blog' as const)
+      : pathname
+
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isScrolled, setIsScrolled] = useState(false)
+  const [isLangOpen, setIsLangOpen] = useState(false)
+  const langRef = useRef<HTMLDivElement>(null)
+  const scrolledRef = useRef(false)
+
+  useEffect(() => {
+    setIsMenuOpen(false)
+    setIsLangOpen(false)
+    if (typeof document !== 'undefined') {
+      document.documentElement.lang = locale
+    }
+  }, [pathname, locale])
+
+  useEffect(() => {
+    let ticking = false
+    const updateScroll = () => {
+      const next = (window.scrollY || document.documentElement.scrollTop || 0) > 40
+      if (next !== scrolledRef.current) {
+        scrolledRef.current = next
+        setIsScrolled(next)
+      }
+      ticking = false
+    }
+    const handleScroll = () => {
+      if (!ticking) {
+        ticking = true
+        window.requestAnimationFrame(updateScroll)
+      }
+    }
+    updateScroll()
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
+
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (langRef.current && !langRef.current.contains(e.target as Node)) {
+        setIsLangOpen(false)
+      }
+    }
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setIsMenuOpen(false)
+        setIsLangOpen(false)
+      }
+    }
+    document.addEventListener('mousedown', handleClickOutside)
+    document.addEventListener('keydown', handleEscape)
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside)
+      document.removeEventListener('keydown', handleEscape)
+    }
+  }, [])
+
+  const navLinks = [
+    { href: '/' as const, label: t('home') },
+    { href: '/hakkimizda' as const, label: t('about') },
+    { href: '/sistemler' as const, label: t('systems') },
+    { href: '/hizmetler' as const, label: t('services') },
+    { href: '/referanslar' as const, label: t('references') },
+    { href: '/projeler' as const, label: t('projects') },
+    { href: '/iletisim' as const, label: t('contact') },
+  ]
+
+  const normalizedRaw = rawPathname.replace(/^\/(tr|en|de)(?=\/|$)/, '') || '/'
+  const hasDarkHero =
+    (pathname === '/' && normalizedRaw === '/') ||
+    pathname === '/sistemler' ||
+    normalizedRaw === '/sistemler' ||
+    normalizedRaw === '/systems' ||
+    normalizedRaw === '/systeme' ||
+    pathname === '/hizmetler' ||
+    normalizedRaw === '/hizmetler' ||
+    normalizedRaw === '/services' ||
+    normalizedRaw === '/leistungen' ||
+    pathname === '/blog/[slug]' ||
+    normalizedRaw.startsWith('/blog/')
+
+  const isSolid = isScrolled || isMenuOpen || !hasDarkHero
+
+  return (
+    <>
+      {isMenuOpen && (
+        <div
+          className="fixed inset-0 z-[90] bg-black/40 xl:hidden"
+          onClick={() => setIsMenuOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+
+      <header
+        style={{ paddingTop: 'env(safe-area-inset-top, 0px)' }}
+        className={clsx(
+          'fixed left-0 right-0 z-[100] transition-[top,padding] duration-300',
+          isSolid ? 'top-2.5 sm:top-4 px-3 sm:px-6' : 'top-0 px-0'
+        )}
+      >
+        <div
+          className={clsx(
+            'mx-auto transition-[background-color,box-shadow,border-color,max-width,padding] duration-300',
+            isSolid
+              ? 'max-w-[1360px] bg-white/95 backdrop-blur-md shadow-lg border border-gray-200/80 rounded-full px-4 sm:px-5 lg:pl-5 lg:pr-6'
+              : 'max-w-[1380px] bg-transparent px-4 sm:px-6 lg:px-6'
+          )}
+        >
+          <div
+            className={clsx(
+              'flex items-center justify-between gap-2.5 transition-[height] duration-300',
+              isSolid ? 'h-16 lg:h-[68px]' : 'h-[72px] lg:h-[86px]'
+            )}
+          >
+            {/* Logo */}
+            <Link
+              href="/"
+              onClick={(e) => e.currentTarget.blur()}
+              className={clsx(
+                'flex items-center flex-shrink-0 outline-none focus:outline-none focus-visible:outline-none',
+                !isSolid && 'lg:-ml-2 xl:-ml-4'
+              )}
+            >
+              <Image
+                src={isSolid ? '/images/logo-web.png?v=3' : '/images/logo-web-white.png?v=3'}
+                alt="DEKA Teknik"
+                width={900}
+                height={391}
+                priority
+                unoptimized
+                className={clsx(
+                  'w-auto object-contain transition-[height] duration-300',
+                  isSolid ? 'h-9 sm:h-10 lg:h-[44px]' : 'h-10 sm:h-11 lg:h-[52px]'
+                )}
+              />
+            </Link>
+
+            {/* Desktop Nav */}
+            <nav
+              className="hidden xl:flex items-center gap-0.5 2xl:gap-1"
+              aria-label={t('mainMenuAria')}
+            >
+              {navLinks.map((link) => {
+                const active = pathname === link.href
+                return (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    onClick={(e) => e.currentTarget.blur()}
+                    className={clsx(
+                      'px-2.5 2xl:px-3.5 py-2 rounded-full text-[13.5px] 2xl:text-sm font-medium transition-colors whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none',
+                      active
+                        ? isSolid
+                          ? 'bg-industrial-100 text-industrial-950 font-semibold'
+                          : 'bg-white/15 text-white font-semibold'
+                        : isSolid
+                          ? 'text-industrial-800 hover:text-industrial-950 hover:bg-gray-100'
+                          : 'text-gray-200 hover:text-white hover:bg-white/10'
+                    )}
+                  >
+                    {link.label}
+                  </Link>
+                )
+              })}
+            </nav>
+
+            {/* Sağ: Dil Seçici + Pill CTA */}
+            <div className="hidden xl:flex items-center gap-2.5 flex-shrink-0">
+              <div className="relative" ref={langRef}>
+                <button
+                  type="button"
+                  onClick={() => setIsLangOpen(!isLangOpen)}
+                  className={clsx(
+                    'pl-2 pr-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-2 border transition-colors outline-none',
+                    isSolid
+                      ? 'bg-white text-industrial-950 border-gray-200 hover:border-gray-300 shadow-sm'
+                      : 'bg-white/10 text-white border-white/25 hover:bg-white/20'
+                  )}
+                  aria-label={t('changeLangAria')}
+                  aria-expanded={isLangOpen}
+                >
+                  <FlagIcon code={locale} />
+                  <span className="uppercase tracking-wide">{locale}</span>
+                  <ChevronDown
+                    className={clsx(
+                      'w-3.5 h-3.5 transition-transform duration-200',
+                      isLangOpen && 'rotate-180'
+                    )}
+                  />
+                </button>
+
+                {isLangOpen && (
+                  <div className="absolute right-0 top-full mt-2.5 bg-white rounded-2xl shadow-2xl border border-gray-100 py-2 z-50 min-w-[180px] text-gray-800">
+                    {LANGUAGES.map((lang) => {
+                      const isSelected = locale === lang.code
+                      return (
+                        <Link
+                          key={lang.code}
+                          href={langHref}
+                          locale={lang.code}
+                          onClick={() => setIsLangOpen(false)}
+                          className={clsx(
+                            'flex items-center justify-between px-4 py-2.5 text-sm transition-colors hover:bg-gray-50',
+                            isSelected ? 'font-bold text-gray-950' : 'font-medium text-gray-700'
+                          )}
+                        >
+                          <span className="flex items-center gap-3">
+                            <FlagIcon code={lang.code} />
+                            <span>{lang.label}</span>
+                          </span>
+                          {isSelected && (
+                            <Check className="w-4 h-4 text-brand-600 stroke-[2.5]" aria-hidden="true" />
+                          )}
+                        </Link>
+                      )
+                    })}
+                  </div>
+                )}
+              </div>
+
+              <Link
+                href="/iletisim"
+                onClick={(e) => e.currentTarget.blur()}
+                className={clsx(
+                  'inline-flex items-center gap-2 text-[13.5px] 2xl:text-sm font-semibold pl-4 pr-2 py-1.5 rounded-full shadow-md transition-colors whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none',
+                  isSolid
+                    ? 'bg-industrial-950 hover:bg-brand-600 text-white'
+                    : 'bg-white hover:bg-gray-100 text-industrial-950'
+                )}
+              >
+                <span>{t('getQuote')}</span>
+                <span
+                  className={clsx(
+                    'w-7 h-7 rounded-full flex items-center justify-center transition-colors',
+                    isSolid ? 'bg-white text-industrial-950' : 'bg-industrial-950 text-white'
+                  )}
+                >
+                  <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </span>
+              </Link>
+            </div>
+
+            {/* Mobil Menü Butonu (44x44px Dokunmatik Alan) */}
+            <button
+              type="button"
+              className={clsx(
+                'xl:hidden w-11 h-11 inline-flex items-center justify-center rounded-full transition-colors outline-none',
+                isSolid ? 'text-industrial-950 hover:bg-gray-100' : 'text-white hover:bg-white/10'
+              )}
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label={isMenuOpen ? t('closeMenuAria') : t('openMenuAria')}
+              aria-expanded={isMenuOpen}
+            >
+              {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
+        </div>
+
+        {/* Mobil Açılır Menü — Tüm Telefon Boyutlarına Uyumlu */}
+        {isMenuOpen && (
+          <div className="xl:hidden mt-2 mx-auto max-w-7xl bg-white rounded-2xl border border-gray-200 shadow-2xl max-h-[calc(100dvh-5.5rem)] overflow-y-auto overscroll-contain">
+            <div className="p-4 flex flex-col gap-1">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={clsx(
+                    'px-4 py-3 rounded-xl text-[15px] font-medium transition-colors flex items-center justify-between',
+                    pathname === link.href
+                      ? 'text-industrial-950 bg-industrial-100 font-semibold'
+                      : 'text-gray-700 hover:text-industrial-950 hover:bg-gray-50'
+                  )}
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  <span>{link.label}</span>
+                  {pathname === link.href && (
+                    <span className="w-2 h-2 rounded-full bg-brand-600" aria-hidden="true" />
+                  )}
+                </Link>
+              ))}
+
+              <div className="pt-3 mt-2 border-t border-gray-100 flex flex-col gap-3">
+                <div className="grid grid-cols-3 gap-2">
+                  {LANGUAGES.map((lang) => (
+                    <Link
+                      key={lang.code}
+                      href={langHref}
+                      locale={lang.code}
+                      onClick={() => setIsMenuOpen(false)}
+                      className={clsx(
+                        'min-h-[44px] inline-flex items-center justify-center gap-1.5 text-xs font-semibold px-2.5 py-2 rounded-xl border transition-colors',
+                        locale === lang.code
+                          ? 'border-brand-600 bg-brand-50 text-brand-700'
+                          : 'border-gray-200 hover:bg-gray-50 text-gray-700'
+                      )}
+                    >
+                      <FlagIcon code={lang.code} />
+                      <span>{lang.short}</span>
+                    </Link>
+                  ))}
+                </div>
+
+                <Link
+                  href="/iletisim"
+                  className="min-h-[46px] w-full inline-flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-5 py-3 rounded-xl shadow-sm transition-colors"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  <span>{t('getQuote')}</span>
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        )}
+      </header>
+    </>
+  )
+}
