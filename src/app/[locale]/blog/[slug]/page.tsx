@@ -34,8 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       en: `/en/blog/${params.slug}`,
       de: `/de/blog/${params.slug}`,
     },
-    title: post.title,
-    description: post.excerpt,
+    title: post.metaTitle,
+    description: post.metaDesc,
     image: post.image,
   })
 }
@@ -54,7 +54,7 @@ export default async function BlogDetailPage({ params }: Props) {
 
   const companyInfo = getCompanyInfo(params.locale)
   const breadcrumbSchema = buildBreadcrumbSchema(loc, [
-    { name: t('metaTitle'), path: ROUTE_PATHS.blog[loc] },
+    { name: t('breadcrumb'), path: ROUTE_PATHS.blog[loc] },
     { name: post.title, path: `${ROUTE_PATHS.blog[loc]}/${params.slug}` },
   ])
   const ldJson = {

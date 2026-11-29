@@ -22,7 +22,7 @@ export default async function ReferencesPage({ params: { locale } }: Props) {
   const loc = normalizeLocale(locale)
   const t = await getTranslations({ locale, namespace: 'referencesSection' })
   const breadcrumbSchema = buildBreadcrumbSchema(loc, [
-    { name: t('metaTitle'), path: ROUTE_PATHS.references[loc] },
+    { name: t('breadcrumb'), path: ROUTE_PATHS.references[loc] },
   ])
 
   return (

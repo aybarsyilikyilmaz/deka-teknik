@@ -20,7 +20,6 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   return {
     title: t('homeTitle'),
     description: t('homeDescription'),
-    keywords: t('homeKeywords'),
     alternates: {
       canonical: locale === 'tr' ? 'https://dekateknik.com' : `https://dekateknik.com/${locale}`,
       languages: {

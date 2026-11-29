@@ -84,8 +84,9 @@
     "titleSuffix": "Enterprises",
     "subtitle": "Successfully commissioned fire suppression and detection installations across automotive, aluminum, packaging, plastics, home appliances, and energy.",
     "viewAll": "View All 31 References",
-    "metaTitle": "References",
-    "metaDesc": "Mercedes-Benz Türk, Ford Otosan, MAN Türkiye, Assan Alüminyum, BSH, Eczacıbaşı / VitrA, and our industrial fire engineering references across Turkey."
+    "metaTitle": "References — Mercedes, Ford Otosan, MAN",
+    "metaDesc": "Our industrial references across Turkey, including Mercedes-Benz Türk, Ford Otosan, MAN Türkiye, Assan Alüminyum, BSH and Eczacıbaşı/VitrA.",
+    "breadcrumb": "References"
   },
   "projectsSection": {
     "eyebrow": "Field Installations & Gallery",
@@ -95,8 +96,8 @@
     "pageBadge": "Field Applications",
     "pageTitle": "Project Photos & Field Installations",
     "pageSubtitle": "Representative industrial fire suppression and control systems engineered and commissioned turnkey by DEKA Teknik.",
-    "metaTitle": "Photos / Field Projects",
-    "metaDesc": "Paint storage CO2, EXPER-PAC, VISTAFLEX & MIRAFLEX printing presses, low-pressure KOTIKA CO2 tank, selector valves, VP-2 delay unit, and 26+26 CO2 cylinder bank installations."
+    "metaTitle": "Field Projects & Installation Photos",
+    "metaDesc": "Field photos from paint store CO2, printing press protection, KOTIKA low-pressure tank, selector valve and CO2 cylinder bank installations."
   },
   "blogSection": {
     "eyebrow": "Technical Blog & Guides",
@@ -109,12 +110,13 @@
     "pageTitlePrefix": "Technical Guides in Industrial",
     "pageTitleHighlight": "Fire Engineering",
     "pageSubtitle": "In-depth engineering articles covering TOTAL WALTHER design standards, suppression agent comparisons, hydraulic modeling, and preventive maintenance.",
-    "metaTitle": "Technical Blog",
-    "metaDesc": "Technical articles on CO2 suppression, KOTIKA low-pressure tanks, Micro Drop water mist, INERGEN clean agent systems, and industrial fire engineering.",
+    "metaTitle": "Technical Blog — Fire Protection Guides",
+    "metaDesc": "Industrial fire engineering articles on CO2 suppression, KOTIKA tanks, Micro Drop water mist and choosing between INERGEN and water mist.",
     "backToBlog": "All Blog Articles",
     "keyTakeaways": "Key Engineering Takeaways",
     "otherArticles": "More Technical Articles",
-    "notFound": "Article Not Found"
+    "notFound": "Article Not Found",
+    "breadcrumb": "Technical Blog"
   },
   "contact": {
     "title": "Contact",
@@ -174,7 +176,9 @@
     "emailAppBtn": "Send via Email App",
     "newRequestBtn": "New Request",
     "waIntro": "Hello DEKA Teknik Engineering Team,\n\nBelow is the technical survey/quote request I submitted via the website:",
-    "mailSubjectPrefix": "Survey & Quote Request"
+    "mailSubjectPrefix": "Survey & Quote Request",
+    "metaTitle": "Contact — Site Survey & Quote Request",
+    "metaDesc": "Request an on-site fire risk analysis, survey or quote. DEKA Teknik address in Çayırova/Kocaeli, project line phone numbers and corporate e-mail."
   },
   "footer": {
     "systemsHeading": "Systems / Products",
@@ -195,8 +199,7 @@
     "corpEmail": "Corporate Email"
   },
   "seo": {
-    "homeTitle": "DEKA Teknik | TOTAL WALTHER Turkey Distributor — Industrial Fire Systems",
-    "homeDescription": "Official Turkey Distributor of Tyco/Fire&Security TOTAL WALTHER (Germany). CO2, KOTIKA, Micro Drop water mist, INERGEN, sprinkler, foam, and fire alarm systems.",
-    "homeKeywords": "DEKA Teknik, TOTAL WALTHER Turkey, CO2 fire suppression, KOTIKA CO2, Micro Drop water mist, INERGEN, sprinkler systems, industrial fire engineering"
+    "homeTitle": "Industrial Fire Suppression Systems | DEKA Teknik",
+    "homeDescription": "DEKA Teknik is the Turkey distributor of TOTAL WALTHER: CO2, Micro Drop water mist, INERGEN, sprinkler and foam systems, 25+ years of engineering."
   }
 }

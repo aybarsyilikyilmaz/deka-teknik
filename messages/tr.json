@@ -84,8 +84,9 @@
     "titleSuffix": "Sanayi Kuruluşları",
     "subtitle": "Otomotiv, alüminyum, ambalaj, plastik, beyaz eşya ve enerji sektörlerinde başarıyla tamamlanan sistem kurulumları.",
     "viewAll": "Tüm Referansları İnceleyin",
-    "metaTitle": "Referanslar",
-    "metaDesc": "Mercedes-Benz Türk, Ford Otosan, MAN Türkiye, Assan Alüminyum, BSH, Eczacıbaşı / Vitra ve Türkiye genelindeki sanayi referanslarımız."
+    "metaTitle": "Referanslar — Mercedes, Ford Otosan, MAN",
+    "metaDesc": "Mercedes-Benz Türk, Ford Otosan, MAN Türkiye, Assan Alüminyum, BSH ve Eczacıbaşı/VitrA dahil Türkiye genelindeki sanayi tesisi referanslarımız.",
+    "breadcrumb": "Referanslar"
   },
   "projectsSection": {
     "eyebrow": "Fotoğraflar & Uygulama Örnekleri",
@@ -95,8 +96,8 @@
     "pageBadge": "Saha Uygulamaları",
     "pageTitle": "Fotoğraflar ve Uygulama Örnekleri",
     "pageSubtitle": "Anahtar teslim olarak devreye aldığımız endüstriyel yangın söndürme sistemlerinden örnek uygulama başlıkları.",
-    "metaTitle": "Fotoğraflar / Uygulama Örnekleri",
-    "metaDesc": "Boya depoları CO2, EXPER-PAC, VISTAFLEX & MIRAFLEX baskı makineleri, düşük basınçlı KOTIKA tankı, yönlendirme vanaları, VP-2 ve 26+26 tüplü CO2 bataryası uygulamaları."
+    "metaTitle": "Uygulama Örnekleri ve Saha Fotoğrafları",
+    "metaDesc": "Boya deposu CO2, baskı makinesi koruması, KOTIKA düşük basınçlı tank, yönlendirme vanaları ve CO2 tüp bataryası kurulumlarından saha fotoğrafları."
   },
   "blogSection": {
     "eyebrow": "Teknik Blog & Rehberler",
@@ -109,12 +110,13 @@
     "pageTitlePrefix": "Endüstriyel Yangın Güvenliğinde",
     "pageTitleHighlight": "Teknik Rehberler",
     "pageSubtitle": "TOTAL WALTHER mühendislik standartları, söndürme sistemleri karşılaştırmaları, hidrolik analiz ve periyodik bakım süreçleri hakkında teknik içerikler.",
-    "metaTitle": "Teknik Blog",
-    "metaDesc": "CO2 gazlı söndürme, KOTIKA düşük basınçlı tanklar, Micro Drop su sisi, INERGEN ve endüstriyel yangın mühendisliği üzerine teknik makaleler.",
+    "metaTitle": "Teknik Blog — Yangın Sistemleri Rehberi",
+    "metaDesc": "CO2 gazlı söndürme, KOTIKA tankları, Micro Drop su sisi ve INERGEN seçimi üzerine endüstriyel yangın mühendisliği makaleleri ve saha notları.",
     "backToBlog": "Tüm Blog Yazıları",
     "keyTakeaways": "Öne Çıkan Teknik Noktalar",
     "otherArticles": "Diğer Teknik Makaleler",
-    "notFound": "Yazı Bulunamadı"
+    "notFound": "Yazı Bulunamadı",
+    "breadcrumb": "Teknik Blog"
   },
   "contact": {
     "title": "İletişim",
@@ -174,7 +176,9 @@
     "emailAppBtn": "E-posta Uygulamasıyla Gönder",
     "newRequestBtn": "Yeni Talep",
     "waIntro": "Merhaba DEKA Teknik Mühendislik Ekibi,\n\nWeb sitesi üzerinden oluşturduğum keşif/teklif talebi aşağıdadır:",
-    "mailSubjectPrefix": "Keşif & Teklif Talebi"
+    "mailSubjectPrefix": "Keşif & Teklif Talebi",
+    "metaTitle": "İletişim — Keşif ve Teklif Talebi",
+    "metaDesc": "Tesisiniz için yangın risk analizi, keşif ve teklif talebi. DEKA Teknik Çayırova/Kocaeli adresi, proje hattı telefonları ve kurumsal e-posta."
   },
   "footer": {
     "systemsHeading": "Sistemler / Ürünler",
@@ -195,8 +199,7 @@
     "corpEmail": "Kurumsal E-posta"
   },
   "seo": {
-    "homeTitle": "DEKA Teknik | TOTAL WALTHER Türkiye Distribütörü — Endüstriyel Yangın Sistemleri",
-    "homeDescription": "Deka Teknik Mekanik ve Elektronik Sistemleri; Tyco/Fire&Security TOTAL WALTHER (Almanya) Türkiye Distribütörü. CO2, KOTIKA, Micro Drop su sisi, INERGEN, sprinkler, köpük ve yangın alarm sistemleri.",
-    "homeKeywords": "DEKA Teknik, TOTAL WALTHER Türkiye distribütörü, CO2 yangın söndürme, KOTIKA CO2, Micro Drop su sisi, INERGEN gazlı söndürme, sprinkler sistemleri, deluge, preaction, köpük söndürme, yangın alarm sistemleri, Çayırova Kocaeli"
+    "homeTitle": "Endüstriyel Yangın Söndürme Sistemleri | DEKA Teknik",
+    "homeDescription": "TOTAL WALTHER Türkiye distribütörü DEKA Teknik; CO2, Micro Drop su sisi, INERGEN, sprinkler ve köpük sistemlerinde 25 yılı aşkın mühendislik ve bakım."
   }
 }

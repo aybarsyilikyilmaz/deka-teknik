@@ -20,6 +20,7 @@ interface SystemDetail {
 
 interface SystemsPageContent {
   metaTitle: string
+  breadcrumb: string
   metaDesc: string
   heroImgAlt: string
   heroTitlePrefix: string
@@ -38,9 +39,10 @@ interface SystemsPageContent {
 
 const CONTENT: Record<AppLocale, SystemsPageContent> = {
   tr: {
-    metaTitle: 'Endüstriyel Yangın Söndürme ve Algılama Sistemleri — CO2, KOTIKA, Su Sisi & INERGEN',
+    metaTitle: 'CO2, Su Sisi ve INERGEN Söndürme Sistemleri',
+    breadcrumb: 'Sistemler',
     metaDesc:
-      'TOTAL WALTHER (Almanya) Türkiye Distribütörü DEKA Teknik: düşük basınçlı KOTIKA CO2, tüplü CO2, Micro Drop su sisi, INERGEN, sprinkler, deluge, köpük ve yangın alarm sistemleri.',
+      'Düşük basınçlı KOTIKA CO2, tüplü CO2, Micro Drop su sisi, INERGEN, sprinkler, deluge, köpük ve yangın algılama sistemleri; kapasite ve seçim kriterleri.',
     heroImgAlt: 'Endüstriyel tesiste yangın söndürme sistemi',
     heroTitlePrefix: 'Her Risk için Doğru',
     heroTitleHighlight: 'Söndürme Sistemi',
@@ -179,9 +181,10 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
     ],
   },
   en: {
-    metaTitle: 'Industrial Fire Suppression & Detection Systems — CO2, KOTIKA, Water Mist & INERGEN',
+    metaTitle: 'CO2, Water Mist & INERGEN Suppression Systems',
+    breadcrumb: 'Systems',
     metaDesc:
-      'Official Turkey Distributor of TOTAL WALTHER (Germany): low-pressure KOTIKA CO2, cylinder CO2, Micro Drop water mist, INERGEN, sprinkler, deluge, foam, and fire alarm systems.',
+      'Low-pressure KOTIKA CO2, cylinder CO2, Micro Drop water mist, INERGEN, sprinkler, deluge, foam and fire detection systems with selection criteria.',
     heroImgAlt: 'Industrial fire suppression system installation',
     heroTitlePrefix: 'The Right',
     heroTitleHighlight: 'Suppression System',
@@ -320,9 +323,10 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
     ],
   },
   de: {
-    metaTitle: 'Industrielle Brandbekämpfungs- & Brandmeldeanlagen — CO2, KOTIKA, Wassernebel & INERGEN',
+    metaTitle: 'CO2-, Wassernebel- und INERGEN-Löschanlagen',
+    breadcrumb: 'Systeme',
     metaDesc:
-      'Offizieller Türkei-Distributor von TOTAL WALTHER (Deutschland): KOTIKA-Niederdruck-CO2, Micro Drop Wassernebel, INERGEN, Sprinkler, Deluge, Schaum und Brandmeldeanlagen.',
+      'KOTIKA-Niederdruck-CO2, Flaschen-CO2, Micro Drop Wassernebel, INERGEN, Sprinkler, Deluge, Schaum und Brandmeldeanlagen mit Auswahlkriterien.',
     heroImgAlt: 'Industrielle Brandbekämpfungsanlage im Werkseinsatz',
     heroTitlePrefix: 'Das optimale',
     heroTitleHighlight: 'Löschsystem',
@@ -486,7 +490,7 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
   const pagePath = ROUTE_PATHS.systems[locale]
 
   const breadcrumbSchema = buildBreadcrumbSchema(locale, [
-    { name: c.metaTitle, path: pagePath },
+    { name: c.breadcrumb, path: pagePath },
   ])
 
   const systemsListSchema = {

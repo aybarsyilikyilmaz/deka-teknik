@@ -11,6 +11,8 @@ export interface BlogPost {
   category: string
   title: string
   excerpt: string
+  metaTitle: string
+  metaDesc: string
   publishedAt: string
   dateLabel: string
   readTime: string
@@ -24,6 +26,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
   tr: [
     {
       slug: 'dusuk-basincli-co2-kotika-ve-yuksek-basincli-tuplu-co2-sistemleri',
+      metaTitle: 'KOTIKA CO2 Tankı mı, Tüplü CO2 Bataryası mı?',
+      metaDesc:
+        '2.000 kg üzeri CO2 ihtiyacında soğutmalı KOTIKA tankı ile yüksek basınçlı tüp bataryası arasındaki mühendislik, alan ve işletme farkları.',
       number: '01',
       category: 'CO2 Mühendisliği',
       title: 'Düşük Basınçlı KOTIKA® Tankı mı, Yüksek Basınçlı Tüplü CO2 Bataryası mı?',
@@ -65,6 +70,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
     },
     {
       slug: 'micro-drop-su-sisi-ve-inergen-temiz-gaz-sistemleri-karsilastirmasi',
+      metaTitle: 'Micro Drop Su Sisi mi, INERGEN mi?',
+      metaDesc:
+        'İnsan bulunan hacimler ve su hassasiyeti olan ekipmanlar için sıfır çevresel etkili INERGEN ile minimum su tüketimli Micro Drop karşılaştırması.',
       number: '02',
       category: 'Sistem Tasarımı',
       title: 'Micro Drop® Yüksek Basınçlı Su Sisi ve INERGEN® Temiz Gaz Sistemleri Nerelerde Kullanılır?',
@@ -106,6 +114,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
     },
     {
       slug: 'baski-ve-boya-hatlarinda-yangin-risk-analizi-ve-periyodik-bakim',
+      metaTitle: 'Baskı ve Boya Hatlarında Yangın Koruması',
+      metaDesc:
+        'Solvent buharı ve statik elektrik kaynaklı parlama riskine karşı lokal koruma nozulları, bilgisayar destekli hidrolik analiz ve periyodik bakım.',
       number: '03',
       category: 'Bakım & Standartlar',
       title: 'Baskı ve Boya Hatlarında Yangın Risk Analizi, Hidrolik Hesap ve Periyodik Bakım',
@@ -149,6 +160,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
   en: [
     {
       slug: 'dusuk-basincli-co2-kotika-ve-yuksek-basincli-tuplu-co2-sistemleri',
+      metaTitle: 'KOTIKA CO2 Tank vs. CO2 Cylinder Battery',
+      metaDesc:
+        'Engineering, footprint and operational differences between refrigerated KOTIKA bulk tanks and high-pressure cylinder banks above 2,000 kg of CO2.',
       number: '01',
       category: 'CO2 Engineering',
       title: 'Low-Pressure KOTIKA® CO2 Tank vs. High-Pressure CO2 Cylinder Battery?',
@@ -190,6 +204,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
     },
     {
       slug: 'micro-drop-su-sisi-ve-inergen-temiz-gaz-sistemleri-karsilastirmasi',
+      metaTitle: 'Micro Drop Water Mist or INERGEN?',
+      metaDesc:
+        'Comparing zero-environmental-impact INERGEN inert gas with minimal-water Micro Drop high-pressure mist for occupied and water-sensitive areas.',
       number: '02',
       category: 'System Design',
       title: 'Where to Deploy Micro Drop® High-Pressure Water Mist vs. INERGEN® Clean Agent Systems?',
@@ -231,6 +248,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
     },
     {
       slug: 'baski-ve-boya-hatlarinda-yangin-risk-analizi-ve-periyodik-bakim',
+      metaTitle: 'Fire Protection for Printing & Paint Lines',
+      metaDesc:
+        'Protecting printing presses and paint booths from solvent vapour and static ignition with local-application nozzles, hydraulic modelling and maintenance.',
       number: '03',
       category: 'Maintenance & Standards',
       title: 'Fire Risk Analysis, Hydraulic Calculation, and Periodic Maintenance on Printing & Paint Lines',
@@ -274,6 +294,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
   de: [
     {
       slug: 'dusuk-basincli-co2-kotika-ve-yuksek-basincli-tuplu-co2-sistemleri',
+      metaTitle: 'KOTIKA-CO2-Tank oder CO2-Flaschenbatterie?',
+      metaDesc:
+        'Technische, räumliche und betriebliche Unterschiede zwischen gekühlten KOTIKA-Großtanks und Hochdruck-Flaschenbatterien ab 2.000 kg CO2-Bedarf.',
       number: '01',
       category: 'CO2-Engineering',
       title: 'Niederdruck-KOTIKA®-Tank oder Hochdruck-CO2-Flaschenbatterie?',
@@ -315,6 +338,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
     },
     {
       slug: 'micro-drop-su-sisi-ve-inergen-temiz-gaz-sistemleri-karsilastirmasi',
+      metaTitle: 'Micro Drop Wassernebel oder INERGEN?',
+      metaDesc:
+        'Vergleich zwischen umweltneutralem INERGEN-Inertgas und wassersparender Micro Drop-Hochdruck-Wassernebeltechnik für Räume mit Personen und Anlagen.',
       number: '02',
       category: 'Anlagenplanung',
       title: 'Einsatzbereiche von Micro Drop® Hochdruck-Wassernebel und INERGEN® Inertgas-Löschanlagen',
@@ -356,6 +382,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
     },
     {
       slug: 'baski-ve-boya-hatlarinda-yangin-risk-analizi-ve-periyodik-bakim',
+      metaTitle: 'Brandschutz für Druck- und Lackieranlagen',
+      metaDesc:
+        'Lokaler Objektschutz gegen Lösemitteldämpfe und elektrostatische Zündquellen mittels Hydraulikberechnung, Flammenmeldern und vertraglicher Wartung.',
       number: '03',
       category: 'Wartung & Normen',
       title: 'Brandrisikoanalyse, Hydraulikberechnung und Periodische Wartung an Druck- und Lackieranlagen',

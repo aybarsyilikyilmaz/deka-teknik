@@ -84,8 +84,9 @@
     "titleSuffix": "vertrauen uns",
     "subtitle": "Erfolgreich realisierte Löschanlagen in der Automobil-, Aluminium-, Verpackungs-, Kunststoff-, Hausgeräte- und Energieindustrie.",
     "viewAll": "Alle 31 Referenzen ansehen",
-    "metaTitle": "Referenzen",
-    "metaDesc": "Mercedes-Benz Türk, Ford Otosan, MAN Türkiye, Assan Alüminyum, BSH, Eczacıbaşı / VitrA sowie weitere Industriekunden."
+    "metaTitle": "Referenzen — Mercedes, Ford Otosan, MAN",
+    "metaDesc": "Unsere Industriereferenzen in der Türkei, darunter Mercedes-Benz Türk, Ford Otosan, MAN Türkiye, Assan Alüminyum, BSH und Eczacıbaşı/VitrA.",
+    "breadcrumb": "Referenzen"
   },
   "projectsSection": {
     "eyebrow": "Fotos & Ausführungsbeispiele",
@@ -95,8 +96,8 @@
     "pageBadge": "Praxisprojekte",
     "pageTitle": "Fotos & Ausgeführte Anlagenbeispiele",
     "pageSubtitle": "Ausgewählte schlüsselfertig errichtete industrielle Brandbekämpfungs- und Steuerungsanlagen.",
-    "metaTitle": "Fotos / Referenzprojekte",
-    "metaDesc": "CO2-Farblager, EXPER-PAC, VISTAFLEX & MIRAFLEX Druckmaschinen, KOTIKA-Niederdrucktank, Bereichsventile, VP-2 und 26+26 CO2-Flaschenbatterien."
+    "metaTitle": "Referenzprojekte und Anlagenfotos",
+    "metaDesc": "Anlagenfotos von CO2-Farblagern, Druckmaschinenschutz, KOTIKA-Niederdrucktank, Bereichsventilen und CO2-Flaschenbatterien aus der Praxis."
   },
   "blogSection": {
     "eyebrow": "Technischer Blog & Leitfäden",
@@ -109,12 +110,13 @@
     "pageTitlePrefix": "Technische Leitfäden im",
     "pageTitleHighlight": "Industriebrandschutz",
     "pageSubtitle": "Fachinformationen zu TOTAL WALTHER-Auslegungsnormen, Löschmittelvergleichen, Hydraulikberechnung und Instandhaltung.",
-    "metaTitle": "Technischer Blog",
-    "metaDesc": "Fachbeiträge zu CO2-Löschanlagen, KOTIKA-Niederdrucktanks, Micro Drop Wassernebel, INERGEN und industriellem Brandschutz.",
+    "metaTitle": "Technischer Blog — Brandschutz-Fachwissen",
+    "metaDesc": "Fachbeiträge zum industriellen Brandschutz: CO2-Löschanlagen, KOTIKA-Tanks, Micro Drop Wassernebel und die Wahl zwischen INERGEN und Wassernebel.",
     "backToBlog": "Alle Blogbeiträge",
     "keyTakeaways": "Wichtige Technische Erkenntnisse",
     "otherArticles": "Weitere Fachbeiträge",
-    "notFound": "Beitrag nicht gefunden"
+    "notFound": "Beitrag nicht gefunden",
+    "breadcrumb": "Technischer Blog"
   },
   "contact": {
     "title": "Kontakt",
@@ -174,7 +176,9 @@
     "emailAppBtn": "Per E-Mail-Programm senden",
     "newRequestBtn": "Neue Anfrage",
     "waIntro": "Guten Tag an das DEKA Teknik Ingenieurteam,\n\nnachfolgend meine über die Website erstellte Projekt-/Angebotsanfrage:",
-    "mailSubjectPrefix": "Projekt- & Angebotsanfrage"
+    "mailSubjectPrefix": "Projekt- & Angebotsanfrage",
+    "metaTitle": "Kontakt — Besichtigung und Angebot",
+    "metaDesc": "Brandrisikoanalyse, Besichtigung oder Angebot anfragen. Adresse von DEKA Teknik in Çayırova/Kocaeli, Projekt-Telefonnummern und E-Mail."
   },
   "footer": {
     "systemsHeading": "Systeme / Produkte",
@@ -195,8 +199,7 @@
     "corpEmail": "Unternehmens-E-Mail"
   },
   "seo": {
-    "homeTitle": "DEKA Teknik | TOTAL WALTHER Türkei-Distributor — Industrieller Brandschutz",
-    "homeDescription": "Offizieller Türkei-Distributor von Tyco/Fire&Security TOTAL WALTHER (Deutschland). CO2, KOTIKA, Micro Drop Wassernebel, INERGEN, Sprinkler, Schaum und Brandmeldeanlagen.",
-    "homeKeywords": "DEKA Teknik, TOTAL WALTHER Türkei, CO2 Löschanlage, KOTIKA CO2, Micro Drop Wassernebel, INERGEN, Sprinkleranlagen, industrieller Brandschutz"
+    "homeTitle": "Industrielle Brandschutzanlagen | DEKA Teknik",
+    "homeDescription": "DEKA Teknik, Türkei-Distributor von TOTAL WALTHER: CO2, Micro Drop Wassernebel, INERGEN, Sprinkler und Schaum – über 25 Jahre Engineering."
   }
 }

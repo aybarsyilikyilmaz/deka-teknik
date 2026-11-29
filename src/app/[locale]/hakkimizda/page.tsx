@@ -53,9 +53,9 @@ interface AboutPageContent {
 
 const CONTENT: Record<AppLocale, AboutPageContent> = {
   tr: {
-    metaTitle: 'Hakkımızda | Teknik & Kurumsal Profil',
+    metaTitle: 'Hakkımızda — 25 Yılı Aşkın Mühendislik',
     metaDesc:
-      'Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti. — Tyco/Fire&Security TOTAL WALTHER (Almanya) Türkiye Distribütörü teknik kapasite, sistem parametreleri ve standartlar.',
+      'TOTAL WALTHER Türkiye distribütörü DEKA Teknik’in mühendislik kapasitesi ve NFPA 12, NFPA 2001, NFPA 750, TS EN 15004 ile ISO 14520 tasarım standartları.',
     pageTitle: 'Hakkımızda',
     pageSubtitle: 'Kurumsal Mühendislik Kapasitemiz, Sistem Parametrelerimiz ve Uygulama Standartlarımız.',
     navAria: 'Sayfa içi bölümler',
@@ -214,9 +214,9 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
     labelEmail: 'Kurumsal E-posta',
   },
   en: {
-    metaTitle: 'About Us | Technical & Corporate Profile',
+    metaTitle: 'About Us — 25+ Years of Fire Engineering',
     metaDesc:
-      'Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti. — Official Turkey Distributor of Tyco/Fire&Security TOTAL WALTHER (Germany): engineering scope, system parameters, and design codes.',
+      'DEKA Teknik’s engineering capability as TOTAL WALTHER Turkey distributor, and the NFPA 12, NFPA 2001, NFPA 750, EN 15004 and ISO 14520 design codes.',
     pageTitle: 'About Us',
     pageSubtitle: 'Corporate Engineering Capability, Technical System Parameters & Design Codes.',
     navAria: 'On-page sections',
@@ -375,9 +375,9 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
     labelEmail: 'Corporate Email',
   },
   de: {
-    metaTitle: 'Über uns | Technisches & Unternehmensprofil',
+    metaTitle: 'Über uns — 25+ Jahre Brandschutz-Engineering',
     metaDesc:
-      'Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti. — Offizieller Türkei-Distributor von Tyco/Fire&Security TOTAL WALTHER (Deutschland): Engineering-Kompetenz, Systemparameter und Normen.',
+      'Engineering-Kompetenz von DEKA Teknik als TOTAL WALTHER Türkei-Distributor sowie die Normen NFPA 12, NFPA 2001, NFPA 750, EN 15004 und ISO 14520.',
     pageTitle: 'Über uns',
     pageSubtitle: 'Unsere Engineering-Kompetenz, Technische Systemparameter und Auslegungsnormen.',
     navAria: 'Seitenabschnitte',

@@ -56,7 +56,6 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
       default: t('homeTitle'),
     },
     description: t('homeDescription'),
-    keywords: t('homeKeywords'),
     authors: [{ name: 'DEKA Teknik' }],
     creator: 'DEKA Teknik',
     publisher: 'DEKA Teknik',

@@ -18,12 +18,11 @@ type Props = { params: { locale: string } }
 
 export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'contact' })
-  const companyInfo = getCompanyInfo(locale)
   return buildPageMetadata({
     locale,
     route: 'contact',
-    title: `${t('title')} — ${t('subtitle')}`,
-    description: `${t('subtitle')} — ${companyInfo.fullName} (${companyInfo.address})`,
+    title: t('metaTitle'),
+    description: t('metaDesc'),
   })
 }
 

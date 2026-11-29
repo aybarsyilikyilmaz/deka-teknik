@@ -32,6 +32,7 @@ interface ServicePillar {
 
 interface ServicesPageContent {
   metaTitle: string
+  breadcrumb: string
   metaDesc: string
   heroImgAlt: string
   heroTitlePrefix: string
@@ -48,9 +49,10 @@ interface ServicesPageContent {
 
 const CONTENT: Record<AppLocale, ServicesPageContent> = {
   tr: {
-    metaTitle: 'Hizmetlerimiz | Mühendislik, Montaj & Periyodik Bakım',
+    metaTitle: 'Yangın Mühendisliği, Montaj ve Bakım',
+    breadcrumb: 'Hizmetler',
     metaDesc:
-      'Sahada yangın risk analizi, gaz/su hidrolik hesap, elektrik/mekanik projelendirme, montaj, süpervizyon, işletmeye alma, kontratlı periyodik bakım ve tatbikatlı eğitim.',
+      'Sahada yangın risk analizi, hidrolik hesap, mekanik ve elektrik projelendirme, anahtar teslim montaj, işletmeye alma ve kontratlı periyodik bakım.',
     heroImgAlt: 'Endüstriyel tesiste aktif su sisi ve yangın söndürme sistemi tatbikatı',
     heroTitlePrefix: 'Tesisinizin Güvenliği için',
     heroTitleHighlight: 'Uçtan Uca',
@@ -139,9 +141,10 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
     ],
   },
   en: {
-    metaTitle: 'Services | Fire Engineering, Installation & Maintenance',
+    metaTitle: 'Fire Engineering, Installation & Maintenance',
+    breadcrumb: 'Services',
     metaDesc:
-      'On-site fire risk analysis, gas/water hydraulic calculation, electrical/mechanical CAD engineering, turnkey installation, supervision, commissioning, periodic maintenance, and live drill training.',
+      'On-site fire risk analysis, hydraulic calculation, mechanical and electrical design, turnkey installation, commissioning and periodic maintenance.',
     heroImgAlt: 'Active industrial fire suppression and water mist test inside a facility',
     heroTitlePrefix: 'End-to-End',
     heroTitleHighlight: 'Fire Engineering',
@@ -230,9 +233,10 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
     ],
   },
   de: {
-    metaTitle: 'Leistungen | Engineering, Montage & Periodische Wartung',
+    metaTitle: 'Brandschutz-Engineering, Montage & Wartung',
+    breadcrumb: 'Leistungen',
     metaDesc:
-      'Vor-Ort-Brandrisikoanalyse, Gas-/Wasser-Hydraulikberechnung, Elektro-/Mechanik-Projektierung, Montage, Bauüberwachung, Inbetriebnahme, Wartung und Löschübungen.',
+      'Brandrisikoanalyse vor Ort, Hydraulikberechnung, Elektro- und Mechanikplanung, schlüsselfertige Montage, Inbetriebnahme und periodische Wartung.',
     heroImgAlt: 'Aktive Wassernebel- und Brandschutzübung in einer Industrieanlage',
     heroTitlePrefix: 'Ganzheitliche',
     heroTitleHighlight: 'Brandschutz-Leistungen',
@@ -343,7 +347,7 @@ export default async function ServicesPage({ params: { locale: rawLocale } }: Pr
   const pagePath = ROUTE_PATHS.services[locale]
 
   const breadcrumbSchema = buildBreadcrumbSchema(locale, [
-    { name: c.metaTitle, path: pagePath },
+    { name: c.breadcrumb, path: pagePath },
   ])
 
   const servicesSchema = {

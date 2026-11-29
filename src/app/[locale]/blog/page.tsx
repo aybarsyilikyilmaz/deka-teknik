@@ -22,7 +22,7 @@ export default async function BlogPage({ params: { locale } }: Props) {
   const loc = normalizeLocale(locale)
   const t = await getTranslations({ locale, namespace: 'blogSection' })
   const breadcrumbSchema = buildBreadcrumbSchema(loc, [
-    { name: t('metaTitle'), path: ROUTE_PATHS.blog[loc] },
+    { name: t('breadcrumb'), path: ROUTE_PATHS.blog[loc] },
   ])
 
   return (
