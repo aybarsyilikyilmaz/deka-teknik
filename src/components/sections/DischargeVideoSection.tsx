@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server'
 import { ArrowRight, CheckCircle2 } from 'lucide-react'
 import { Link } from '@/i18n/routing'
+import DischargeVideoPlayer from './DischargeVideoPlayer'
 
 export default async function DischargeVideoSection() {
   const t = await getTranslations('dischargeShowcase')
@@ -9,7 +10,7 @@ export default async function DischargeVideoSection() {
 
   return (
     <section
-      className="pt-4 pb-20 md:pb-28 bg-white"
+      className="pt-4 pb-20 md:pb-28 bg-white overflow-x-clip"
       aria-labelledby="discharge-showcase-title"
     >
       <div className="container-custom">
@@ -60,21 +61,14 @@ export default async function DischargeVideoSection() {
             </Link>
           </div>
 
-          {/* Sağ Kolon: Söndürme Test Videosu */}
-          <div className="lg:col-span-7 min-w-0">
-            <div className="relative aspect-video rounded-2xl sm:rounded-3xl overflow-clip bg-industrial-950 shadow-2xl ring-1 ring-industrial-950/10">
-              <video
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                poster="/images/sondurme-poster.webp"
-                className="block w-full h-full object-cover"
-              >
-                <source src="/videos/sondurme-test.mp4" type="video/mp4" />
-              </video>
-            </div>
+          {/* Sağ Kolon: Söndürme Test Videosu (container dışına taşarak büyük gösterilir) */}
+          <div className="lg:col-span-7 min-w-0 lg:-mr-10 xl:-mr-24">
+            <DischargeVideoPlayer
+              poster="/images/sondurme-poster.webp"
+              src="/videos/sondurme-test.mp4"
+              pauseLabel={t('pauseVideo')}
+              playLabel={t('playVideo')}
+            />
           </div>
         </div>
       </div>

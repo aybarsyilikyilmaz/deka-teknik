@@ -61,7 +61,9 @@
     "point1": "Saniyeler içinde kabin içi, davlumbaz ve mahzen tam hacim koruması",
     "point2": "Elektriksel iletkenliği olmayan, %100 kalıntısız temiz söndürme",
     "point3": "Devreye alma aşamasında gerçek gaz boşaltma ve otomasyon doğrulaması",
-    "cta": "Saha Projelerimizi İnceleyin"
+    "cta": "Saha Projelerimizi İnceleyin",
+    "pauseVideo": "Videoyu durdur",
+    "playVideo": "Videoyu oynat"
   },
   "systemsSection": {
     "eyebrow": "Sistemler & Ürünler",

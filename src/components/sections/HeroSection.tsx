@@ -82,15 +82,15 @@ export default async function HeroSection() {
       <div className="relative z-10 container-custom w-full my-auto pt-8 sm:pt-12 pb-6 sm:pb-8">
         <div className="max-w-3xl text-left">
           <h1 className="text-[clamp(1.85rem,1.1rem+3.5vw,3.75rem)] font-bold font-display leading-[1.12] tracking-tight drop-shadow-sm">
-            <span className="block animate-hero-line hero-delay-1 text-white">
+            <span className="block hero-wipe hero-delay-1 text-white">
               {t('line1')}
             </span>
-            <span className="block animate-hero-line hero-delay-2">
+            <span className="block hero-wipe hero-delay-2">
               {t('line2White') && <span className="text-white">{t('line2White')}</span>}
-              <span className="text-brand-500">{t('line2Brand')}</span>
+              <span className="hero-shimmer">{t('line2Brand')}</span>
             </span>
-            <span className="block animate-hero-line hero-delay-3">
-              {t('line3Brand') && <span className="text-brand-500">{t('line3Brand')}</span>}
+            <span className="block hero-wipe hero-delay-3">
+              {t('line3Brand') && <span className="hero-shimmer">{t('line3Brand')}</span>}
               <span className="text-white">{t('line3White')}</span>
             </span>
           </h1>
@@ -106,7 +106,7 @@ export default async function HeroSection() {
           <div className="animate-hero-line hero-delay-5 mt-7 sm:mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <Link
               href="/sistemler"
-              className="group min-h-[48px] inline-flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm sm:text-base px-7 py-3.5 rounded-lg shadow-lg shadow-brand-600/30 transition-colors duration-200"
+              className="btn-sheen group min-h-[48px] inline-flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm sm:text-base px-7 py-3.5 rounded-lg shadow-lg shadow-brand-600/30 transition-colors duration-200"
             >
               <span>{t('ctaSecondary')}</span>
               <ArrowRight
@@ -116,7 +116,7 @@ export default async function HeroSection() {
             </Link>
             <Link
               href="/iletisim"
-              className="min-h-[48px] inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm sm:text-base px-7 py-3.5 rounded-lg border border-white/30 hover:border-white/50 transition-colors duration-200"
+              className="btn-sheen min-h-[48px] inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm sm:text-base px-7 py-3.5 rounded-lg border border-white/30 hover:border-white/50 transition-colors duration-200"
             >
               <span>{t('cta')}</span>
             </Link>

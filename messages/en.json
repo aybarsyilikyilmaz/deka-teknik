@@ -61,7 +61,9 @@
     "point1": "Simultaneous total-flooding of mill stand, exhaust hood, and oil cellars",
     "point2": "Non-conductive, 100% residue-free clean extinguishing agent",
     "point3": "Full-scale live discharge & release automation verification at commissioning",
-    "cta": "Explore Field Projects"
+    "cta": "Explore Field Projects",
+    "pauseVideo": "Pause video",
+    "playVideo": "Play video"
   },
   "systemsSection": {
     "eyebrow": "Systems & Products",
