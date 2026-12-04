@@ -41,15 +41,15 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
     metaTitle: 'CO2, Su Sisi ve INERGEN Söndürme Sistemleri',
     breadcrumb: 'Sistemler',
     metaDesc:
-      'Düşük basınçlı KOTIKA CO2, tüplü CO2, Micro Drop su sisi, INERGEN, sprinkler, deluge, köpük ve yangın algılama sistemleri; kapasite ve seçim kriterleri.',
+      'Düşük basınçlı KOTIKA CO2, tüplü CO2, Micro Drop su sisi, INERGEN, sprinkler, deluge, köpük ve kuru kimyevi tozlu yangın söndürme sistemleri; kapasite ve seçim kriterleri.',
     heroImgAlt: 'Endüstriyel tesiste yangın söndürme sistemi',
     heroTitlePrefix: 'Her Risk için Doğru',
     heroTitleHighlight: 'Söndürme Sistemi',
     heroSubtitle:
-      'TOTAL WALTHER (Almanya) Türkiye distribütörü olarak gazlı, sulu, köpüklü ve tozlu söndürme sistemlerinden yangın algılamaya kadar 8 ana sistem grubunda çözüm sunuyoruz.',
+      'TOTAL WALTHER (Almanya) Türkiye distribütörü olarak gazlı, su sisli, sulu, köpüklü ve tozlu söndürme teknolojilerinde 6 ana sistem grubunda anahtar teslim çözümler sunuyoruz.',
     heroCta: 'Sistem Teklifi İste',
-    introTitlePrefix: 'Endüstriyel Yangın Söndürme ve',
-    introTitleHighlight: 'Algılama',
+    introTitlePrefix: 'Endüstriyel',
+    introTitleHighlight: 'Yangın Söndürme',
     introTitleSuffix: 'Çözümleri',
     introSubtitle:
       'Tesisinizdeki riskin türüne, hacmine ve insan bulunma durumuna göre en uygun sistemi seçiyor; projelendirme, montaj ve bakımını tek elden yürütüyoruz.',
@@ -60,7 +60,7 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
       {
         id: 'co2-gazli',
         title: 'CO2 Gazlı Yangın Söndürme Sistemleri',
-        image: '/images/systems/co2.jpg?v=2',
+        image: '/images/systems/co2.jpg?v=3',
         imageAlt: 'Yüksek basınçlı CO2 tüp bataryası ve kırmızı dağıtım kolektörü',
         description:
           'Karbondioksit, ortamdaki oksijeni hızla seyrelterek yangını saniyeler içinde söndüren, iletken olmayan ve arkasında hiçbir kalıntı bırakmayan bir söndürme ajanıdır. Boya kabinleri, baskı makineleri, türbinler ve elektrik/mekanik hacimler için en etkili çözümlerden biridir.',
@@ -105,7 +105,7 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
       {
         id: 'sulu-sistemler',
         title: 'Sulu Sistemler',
-        image: '/images/systems/sprinkler.jpg?v=2',
+        image: '/images/systems/sprinkler.jpg?v=3',
         imageAlt: 'Isıya duyarlı cam ampullü otomatik yangın sprinkler başlığı',
         description:
           'Üretim tesisleri, depolar ve endüstriyel yapılar için uluslararası standartlara uygun otomatik sulu söndürme hatları kuruyoruz. Riskin türüne göre ıslak borulu, baskın (deluge) veya ön aksiyonlu sistemleri hidrolik hesaplarla projelendiriyoruz.',
@@ -147,51 +147,21 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
         ],
         areas: ['Petrokimya', 'Dolum Tesisleri', 'Yükleme Rampaları', 'Proses Alanları'],
       },
-      {
-        id: 'mutfak-davlumbaz',
-        title: 'Mutfak Davlumbaz Söndürme Sistemleri',
-        image: '/images/systems/kitchen-hood.jpg?v=2',
-        imageAlt: 'Endüstriyel paslanmaz çelik mutfak davlumbazı ve yağ tutucu filtre modülleri',
-        description:
-          'Endüstriyel mutfaklarda yağ kaynaklı yangınlar çok hızlı büyür. Davlumbaz, baca kanalı ve pişirme ekipmanlarını koruyan otomatik sistemler, yangını algılar algılamaz gaz/enerji beslemesini keser ve ıslak kimyasal ajanla söndürür.',
-        features: [
-          'Davlumbaz, filtre ve baca kanalı koruması',
-          'Otomatik gaz kesme vanası entegrasyonu',
-          'Islak kimyasal ajan ile yeniden tutuşma önleme',
-          'Mekanik veya elektrikli algılama',
-        ],
-        areas: ['Oteller', 'Yemekhaneler', 'Restoranlar', 'Hastaneler'],
-      },
-      {
-        id: 'yangin-alarm',
-        title: 'Yangın Alarm ve İhbar Sistemleri',
-        image: '/images/systems/fire-alarm.jpg?v=2',
-        imageAlt: 'Adresli yangın algılama panelleri ve optik duman dedektörleri',
-        description:
-          'Erken algılama, her yangın güvenliği sisteminin temelidir. Adresli ve konvansiyonel algılama panelleri, endüstriyel dedektörler ve söndürme sistemleriyle tam entegre erken uyarı altyapısı kuruyoruz.',
-        features: [
-          'Adresli ve konvansiyonel yangın alarm panelleri',
-          'Duman, ısı, alev ve hat tipi dedektörler',
-          'Söndürme sistemleriyle çapraz zon entegrasyonu',
-          'Siren, flaşör ve acil anons altyapısı',
-        ],
-        areas: ['Fabrikalar', 'Depolar', 'Ticari Binalar', 'Enerji Tesisleri'],
-      },
     ],
   },
   en: {
     metaTitle: 'CO2, Water Mist & INERGEN Suppression Systems',
     breadcrumb: 'Systems',
     metaDesc:
-      'Low-pressure KOTIKA CO2, cylinder CO2, Micro Drop water mist, INERGEN, sprinkler, deluge, foam and fire detection systems with selection criteria.',
+      'Low-pressure KOTIKA CO2, cylinder CO2, Micro Drop water mist, INERGEN, sprinkler, deluge, foam and dry chemical suppression systems with selection criteria.',
     heroImgAlt: 'Industrial fire suppression system installation',
     heroTitlePrefix: 'The Right',
     heroTitleHighlight: 'Suppression System',
     heroSubtitle:
-      'As the official Turkey distributor of TOTAL WALTHER (Germany), we engineer 8 core fire protection system groups—from gaseous, water, foam, and dry chemical suppression to addressable fire detection.',
+      'As the official Turkey distributor of TOTAL WALTHER (Germany), we engineer 6 core fire suppression system groups—covering gaseous, water mist, sprinkler/deluge, foam, and dry chemical technologies.',
     heroCta: 'Request System Quote',
-    introTitlePrefix: 'Industrial Fire Suppression &',
-    introTitleHighlight: 'Detection',
+    introTitlePrefix: 'Industrial',
+    introTitleHighlight: 'Fire Suppression',
     introTitleSuffix: 'Solutions',
     introSubtitle:
       'We select the optimal extinguishing agent for your hazard class, room volume, and occupancy profile—managing design, installation, and maintenance under one roof.',
@@ -202,7 +172,7 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
       {
         id: 'co2-gazli',
         title: 'CO2 Gas Fire Suppression Systems',
-        image: '/images/systems/co2.jpg?v=2',
+        image: '/images/systems/co2.jpg?v=3',
         imageAlt: 'High-pressure CO2 cylinder bank and crimson discharge manifold',
         description:
           'Carbon dioxide rapidly displaces oxygen to extinguish fires within seconds—non-conductive and completely residue-free. It is one of the most effective solutions for paint booths, printing presses, turbines, and electrical/mechanical enclosures.',
@@ -247,7 +217,7 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
       {
         id: 'sulu-sistemler',
         title: 'Water-Based Fire Suppression Systems',
-        image: '/images/systems/sprinkler.jpg?v=2',
+        image: '/images/systems/sprinkler.jpg?v=3',
         imageAlt: 'Automatic fire sprinkler head with heat-sensitive glass bulb',
         description:
           'We design and install automatic water suppression networks compliant with EN, VdS, and NFPA standards—selecting wet-pipe, dry-pipe, deluge, or preaction configurations backed by full hydraulic calculations.',
@@ -289,51 +259,21 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
         ],
         areas: ['Petrochemical', 'Tanker Loading Racks', 'Transfer Stations', 'Process Skids'],
       },
-      {
-        id: 'mutfak-davlumbaz',
-        title: 'Kitchen Hood Suppression Systems',
-        image: '/images/systems/kitchen-hood.jpg?v=2',
-        imageAlt: 'Commercial stainless steel kitchen exhaust hood and grease baffle filters',
-        description:
-          'High-temperature cooking oil fires escalate rapidly. Automatic wet-chemical hood systems detect fire immediately, shut off gas/electric fuel supplies, and saponify grease to prevent re-flash.',
-        features: [
-          'Simultaneous hood, plenum, duct & appliance protection',
-          'Automatic mechanical/electrical gas shut-off interlock',
-          'Saponifying wet-chemical agent prevents reignition',
-          'Fusible-link or electronic linear thermal detection',
-        ],
-        areas: ['Hotels', 'Plant Cafeterias', 'Commercial Kitchens', 'Hospitals'],
-      },
-      {
-        id: 'yangin-alarm',
-        title: 'Fire Detection & Alarm Systems',
-        image: '/images/systems/fire-alarm.jpg?v=2',
-        imageAlt: 'Addressable fire alarm control panels and optical smoke detectors',
-        description:
-          'Early, false-alarm-resistant detection is the foundation of industrial fire protection. We integrate EN 54 addressable panels, specialized industrial detectors, and automatic suppression release matrices.',
-        features: [
-          'Addressable & conventional fire alarm control panels',
-          'Optical smoke, thermal, IR/UV flame & linear heat detectors',
-          'Cross-zone extinguishing release & HVAC/process interlocks',
-          'Industrial sounders, beacons & emergency voice evacuation',
-        ],
-        areas: ['Manufacturing Plants', 'Warehouses', 'Commercial Complexes', 'Power Plants'],
-      },
     ],
   },
   de: {
     metaTitle: 'CO2-, Wassernebel- und INERGEN-Löschanlagen',
     breadcrumb: 'Systeme',
     metaDesc:
-      'KOTIKA-Niederdruck-CO2, Flaschen-CO2, Micro Drop Wassernebel, INERGEN, Sprinkler, Deluge, Schaum und Brandmeldeanlagen mit Auswahlkriterien.',
+      'KOTIKA-Niederdruck-CO2, Flaschen-CO2, Micro Drop Wassernebel, INERGEN, Sprinkler, Deluge, Schaum- und Pulverlöschanlagen mit Auswahlkriterien.',
     heroImgAlt: 'Industrielle Brandbekämpfungsanlage im Werkseinsatz',
     heroTitlePrefix: 'Das optimale',
     heroTitleHighlight: 'Löschsystem',
     heroSubtitle:
-      'Als offizieller Türkei-Distributor von TOTAL WALTHER (Deutschland) bieten wir Lösungen in 8 zentralen Systemgruppen – von Gas-, Wasser-, Schaum- und Pulverlöschanlagen bis zur Brandmeldetechnik.',
+      'Als offizieller Türkei-Distributor von TOTAL WALTHER (Deutschland) bieten wir schlüsselfertige Lösungen in 6 zentralen Löschsystemgruppen – für Gas-, Wassernebel-, Wasser-, Schaum- und Pulverlöschtechnik.',
     heroCta: 'Systemangebot anfordern',
-    introTitlePrefix: 'Industrielle Brandbekämpfungs- &',
-    introTitleHighlight: 'Brandmelde-',
+    introTitlePrefix: 'Industrielle',
+    introTitleHighlight: 'Brandbekämpfungs-',
     introTitleSuffix: 'Lösungen',
     introSubtitle:
       'Abgestimmt auf Brandlast, Raumvolumen und Personenbelegung wählen wir das optimale Löschverfahren und übernehmen Projektierung, Montage sowie Wartung aus einer Hand.',
@@ -344,7 +284,7 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
       {
         id: 'co2-gazli',
         title: 'CO2-Gaslöschanlagen',
-        image: '/images/systems/co2.jpg?v=2',
+        image: '/images/systems/co2.jpg?v=3',
         imageAlt: 'Hochdruck-CO2-Flaschenbatterie mit rotem Sammelrohr',
         description:
           'Kohlendioxid verdrängt den Luftsauerstoff in Sekundenschnelle, ist elektrisch nicht leitend und löscht völlig rückstandsfrei – ideal für Lackierkabinen, Druckmaschinen, Turbinen sowie Elektro- und Technikräume.',
@@ -389,7 +329,7 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
       {
         id: 'sulu-sistemler',
         title: 'Wasserlöschanlagen',
-        image: '/images/systems/sprinkler.jpg?v=2',
+        image: '/images/systems/sprinkler.jpg?v=3',
         imageAlt: 'Automatischer Sprinklerkopf mit wärmeempfindlichem Glasfass',
         description:
           'Für Produktionswerke, Logistiklager und Industriebauten errichten wir normgerechte automatische Wasserlöschanlagen – hydraulisch berechnet als Nass-, Trocken-, Sprühwasser- (Deluge) oder Preaction-System.',
@@ -430,36 +370,6 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
           'Robuste Ausführung für Außenbereiche & raue Umgebungen',
         ],
         areas: ['Petrochemie', 'Abfüllanlagen', 'Verladerampen', 'Prozessanlagen'],
-      },
-      {
-        id: 'mutfak-davlumbaz',
-        title: 'Küchenhauben-Löschanlagen',
-        image: '/images/systems/kitchen-hood.jpg?v=2',
-        imageAlt: 'Edelstahl-Großküchenabzugshaube mit Fettabscheiderfiltern',
-        description:
-          'Fettbrände in Großküchen breiten sich extrem schnell aus. Automatische Küchenschutzsysteme detektieren den Brand sofort, unterbrechen Gas-/Stromzufuhr und verhindern durch Verseifung zuverlässig Rückzündungen.',
-        features: [
-          'Schutz von Dunstabzugshaube, Filtern, Abluftkanal & Geräten',
-          'Automatische Gas- und Energieabschaltung',
-          'Spezial-Nasslöschmittel gegen Rückzündung',
-          'Mechanische oder elektronische Auslösung',
-        ],
-        areas: ['Hotels', 'Werkskantinen', 'Gastronomie', 'Krankenhäuser'],
-      },
-      {
-        id: 'yangin-alarm',
-        title: 'Brandmelde- und Alarmierungsanlagen',
-        image: '/images/systems/fire-alarm.jpg?v=2',
-        imageAlt: 'Adressierbare Brandmeldezentralen und optische Rauchmelder',
-        description:
-          'Früheste Detektion ist das Fundament jedes Brandschutzkonzepts. Wir realisieren adressierbare und konventionelle Brandmeldeanlagen nach EN 54 mit direkter Ansteuerung der Löschanlagen.',
-        features: [
-          'Adressierbare & konventionelle Brandmeldezentralen',
-          'Rauch-, Wärme-, Flammen- und Linienwärmemelder',
-          'Zweimelder-Abhängigkeit & Löschsteuerzentralen',
-          'Optische/akustische Signalgeber & Sprachalarmierung',
-        ],
-        areas: ['Produktionswerke', 'Lagerhallen', 'Gewerbebauten', 'Kraftwerke'],
       },
     ],
   },
@@ -587,18 +497,18 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
             {c.systems.map((sys) => (
               <a
                 key={sys.id}
                 href={`#${sys.id}`}
-                className="group relative block aspect-[16/10] sm:aspect-[4/5] rounded-2xl overflow-hidden bg-industrial-100 shadow-sm hover:shadow-xl transition-shadow duration-300"
+                className="group relative block aspect-[16/10] sm:aspect-[4/3] rounded-2xl overflow-hidden bg-industrial-100 shadow-sm hover:shadow-xl transition-shadow duration-300"
               >
                 <Image
                   src={sys.image}
                   alt={sys.imageAlt}
                   fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div

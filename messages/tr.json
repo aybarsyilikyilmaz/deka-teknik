@@ -25,7 +25,6 @@
   },
   "hero": {
     "ariaLabel": "Anasayfa Hero",
-    "badge": "Tyco/Fire&Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü",
     "line1": "Endüstriyel Tesisler için",
     "line2White": "Anahtar Teslim ",
     "line2Brand": "Yangın",
@@ -33,17 +32,7 @@
     "line3White": " Mühendisliği",
     "subtitle": "25 yılı aşkın mühendislik deneyimi ve TOTAL WALTHER’in deneyimli yangın mühendisleri ile ortak çalışarak; projelendirmeden montaja, periyodik bakımdan tatbikatlı eğitime kadar üretime katkı sağlayan çözümler üretiyoruz.",
     "cta": "Keşif / Teklif Al",
-    "ctaSecondary": "Sistemleri İncele",
-    "pillars": {
-      "waltherTitle": "TOTAL WALTHER",
-      "waltherSubtitle": "Almanya Türkiye Distribütörü",
-      "expTitle": "25+ YIL DENEYİM",
-      "expSubtitle": "Anahtar teslim mühendislik",
-      "stdTitle": "STANDARTLARA UYGUN",
-      "stdSubtitle": "TSE, EN 54 & NFPA çözümleri",
-      "serviceTitle": "BAKIM & TATBİKAT",
-      "serviceSubtitle": "7/24 servis ve eğitim desteği"
-    }
+    "ctaSecondary": "Sistemleri İncele"
   },
   "about": {
     "titlePrefix": "DEKA Teknik &",
@@ -63,12 +52,23 @@
       "p4Desc": "Devreye alma ve periyodik bakımlarda tesis personeline uygulamalı ve tatbikatlı eğitim."
     }
   },
+  "dischargeShowcase": {
+    "eyebrow": "Canlı Saha Testi",
+    "titlePrefix": "Alüminyum Haddehane Tesisinde",
+    "titleHighlight": "Canlı CO2 Boşaltma",
+    "titleSuffix": "Uygulaması",
+    "description": "Yüksek hızlı alüminyum hadde hatlarında kullanılan yanıcı hadde yağları, saniyeler içinde büyüyebilen yüksek yangın riski oluşturur. TOTAL WALTHER mühendislik hesaplarıyla projelendirilen çok zonlu CO2 nozullarımız; kabin içini, emiş davlumbazını ve yağ mahzenlerini aynı anda sararak hassas merdanelere hiçbir kalıntı bırakmadan tam koruma sağlar.",
+    "point1": "Saniyeler içinde kabin içi, davlumbaz ve mahzen tam hacim koruması",
+    "point2": "Elektriksel iletkenliği olmayan, %100 kalıntısız temiz söndürme",
+    "point3": "Devreye alma aşamasında gerçek gaz boşaltma ve otomasyon doğrulaması",
+    "cta": "Saha Projelerimizi İnceleyin"
+  },
   "systemsSection": {
     "eyebrow": "Sistemler & Ürünler",
-    "titlePrefix": "Endüstriyel Yangın Söndürme ve",
-    "titleHighlight": "Algılama",
+    "titlePrefix": "Endüstriyel",
+    "titleHighlight": "Yangın Söndürme",
     "titleSuffix": "Çözümleri",
-    "subtitle": "TOTAL WALTHER (Almanya) mühendislik standartlarında projelendirilen 8 ana sistem grubu.",
+    "subtitle": "TOTAL WALTHER (Almanya) mühendislik standartlarında projelendirilen 6 ana sistem grubu.",
     "cta": "Sistem Teklifi İste"
   },
   "servicesSection": {

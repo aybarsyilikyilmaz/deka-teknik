@@ -18,7 +18,7 @@ const FEATURED_LOGOS = [
   { name: 'Jantsa Jant San. A.Ş.', src: '/images/references/jantsa.svg?v=2', sizeClass: 'h-[22px] max-w-[130px]' },
   { name: 'Assan Alüminyum A.Ş.', src: '/images/references/assan.png?v=2', sizeClass: 'h-[22px] max-w-[135px]' },
   { name: 'Panda Alüminyum A.Ş.', src: '/images/references/panda.svg', sizeClass: 'h-[36px] max-w-[130px]' },
-  { name: 'Teknik Alüminyum San. A.Ş.', src: '/images/references/teknik.png?v=2', sizeClass: 'h-[40px] max-w-[110px]' },
+  { name: 'Teknik Alüminyum San. A.Ş.', src: '/images/references/teknik.png?v=3', sizeClass: 'h-[38px] max-w-[135px]' },
   { name: 'Cihan Metal Endüstri A.Ş.', src: '/images/references/cihan.svg?v=2', sizeClass: 'h-[32px] max-w-[130px]' },
   { name: 'Asaş Alüminyum A.Ş.', src: '/images/references/asas.svg?v=2', sizeClass: 'h-[26px] max-w-[120px]' },
   { name: 'PMS Metal Profil Alüminyum A.Ş.', src: '/images/references/pms.svg?v=2', sizeClass: 'h-[34px] max-w-[125px]' },

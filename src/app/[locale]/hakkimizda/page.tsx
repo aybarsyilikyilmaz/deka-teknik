@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { unstable_setRequestLocale } from 'next-intl/server'
 import CTASection from '@/components/sections/CTASection'
 import { Link } from '@/i18n/routing'
-import { ArrowRight, ArrowUpRight, Check } from 'lucide-react'
+import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { AppLocale, getCompanyInfo, normalizeLocale } from '@/data/dekaData'
 import { buildBreadcrumbSchema, buildPageMetadata, ROUTE_PATHS } from '@/lib/seo'
 
@@ -33,10 +33,6 @@ interface AboutPageContent {
   s04Title: string
   s04Intro: string
   standards: { code: string; desc: string }[]
-  s05Title: string
-  s05Intro: string
-  maintenanceProtocol: string[]
-  s05LinkMaint: string
   s06Title: string
   sectors: { name: string; detail: string }[]
   s06LinkRefs: string
@@ -64,8 +60,8 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
       { href: '#sistem-matrisi', label: '02 Sistem Matrisi' },
       { href: '#muhendislik-ciktilari', label: '03 Proje Çıktıları' },
       { href: '#standartlar', label: '04 Standartlar' },
-      { href: '#bakim-protokolu', label: '05 Bakım Protokolü' },
-      { href: '#kunye', label: '07 Kurumsal Künye' },
+      { href: '#korunan-prosesler', label: '05 Korunan Prosesler' },
+      { href: '#kunye', label: '06 Kurumsal Künye' },
     ],
     s01Title: 'Kurumsal Mühendislik Yapısı',
     s01RoleWord: 'olarak',
@@ -164,17 +160,6 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
         desc: 'Otomatik yangın algılama-ihbar standartları, BYKHY ve İş Sağlığı Güvenliği mevzuatı.',
       },
     ],
-    s05Title: 'Periyodik Bakım Protokolü & Eğitim',
-    s05Intro:
-      'Sabit söndürme sistemlerinin acil bir yangın anında tam sızdırmazlık ve doğru konsantrasyonla boşalabilmesi için 3/6 aylık ve yıllık kontratlı bakım kapsamında uyguladığımız başlıca teknik kontroller:',
-    maintenanceProtocol: [
-      'Yüksek basınçlı tüp bataryalarında ultrasonik seviye / hassas tartım kontrolü ve kaçak denetimi',
-      'Düşük basınçlı KOTIKA® tanklarında soğutma grubu, basınç şalteri ve seviye transmiteri kalibrasyonu',
-      'Pnömatik yönlendirme vanaları, pilot hatlar ve VP-2 geciktirme ünitelerinin gerçek zamanlı fonksiyon testi',
-      'Adresli duman/ısı/alev dedektörleri, siren-flaşör ve acil durdurma (HVAC/makine interlock) senaryo testi',
-      'Tesis bakım ve İSG personeline sahada uygulamalı ve senaryolu tatbikat eğitimi verilmesi',
-    ],
-    s05LinkMaint: 'Kontratlı periyodik bakım & test teklifi alın',
     s06Title: 'Korunan Endüstriyel Prosesler',
     sectors: [
       {
@@ -199,7 +184,7 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
       },
       {
         name: 'Beyaz Eşya & Entegre Üretim',
-        detail: 'Seri üretim bantları, lojistik depolar, endüstriyel mutfaklar ve sosyal tesisler',
+        detail: 'Seri üretim bantları, yüksek raflı lojistik depolar ve montaj hatları',
       },
     ],
     s06LinkRefs: '31 kurumsal tesis referansımız',
@@ -225,8 +210,8 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
       { href: '#sistem-matrisi', label: '02 System Matrix' },
       { href: '#muhendislik-ciktilari', label: '03 Deliverables' },
       { href: '#standartlar', label: '04 Design Codes' },
-      { href: '#bakim-protokolu', label: '05 Maintenance Protocol' },
-      { href: '#kunye', label: '07 Corporate Directory' },
+      { href: '#korunan-prosesler', label: '05 Protected Processes' },
+      { href: '#kunye', label: '06 Corporate Directory' },
     ],
     s01Title: 'Corporate Engineering Structure',
     s01RoleWord: 'engineers and installs',
@@ -325,17 +310,6 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
         desc: 'Automatic fire detection and alarm system standards, national fire codes, and occupational safety directives.',
       },
     ],
-    s05Title: 'Periodic Maintenance Protocol & Drill Training',
-    s05Intro:
-      'To guarantee tight containment and exact design concentration during an emergency, our quarterly, semi-annual, and annual maintenance contracts cover:',
-    maintenanceProtocol: [
-      'Ultrasonic liquid-level measurement / precision load-cell weighing and leak inspection on high-pressure cylinder banks',
-      'Calibration of refrigeration units, pressure switches, and level transmitters on low-pressure KOTIKA® bulk tanks',
-      'Live actuation testing of pneumatic selector valves, pilot loops, and VP-2 mechanical time-delay units',
-      'End-to-end scenario testing of addressable smoke/heat/flame detectors, sounders, and HVAC/machinery shutdown interlocks',
-      'On-site practical emergency response and live drill training for plant maintenance and HSE personnel',
-    ],
-    s05LinkMaint: 'Request a contracted maintenance & testing proposal',
     s06Title: 'Protected Industrial Processes',
     sectors: [
       {
@@ -360,7 +334,7 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
       },
       {
         name: 'Home Appliances & Integrated Manufacturing',
-        detail: 'Automated assembly lines, logistics hubs, commercial kitchens, and plant facilities',
+        detail: 'Automated assembly lines, high-bay logistics hubs, and production halls',
       },
     ],
     s06LinkRefs: 'View our 31 corporate industrial references',
@@ -386,8 +360,8 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
       { href: '#sistem-matrisi', label: '02 Systemmatrix' },
       { href: '#muhendislik-ciktilari', label: '03 Projektdokumentation' },
       { href: '#standartlar', label: '04 Normen & Richtlinien' },
-      { href: '#bakim-protokolu', label: '05 Wartungsprotokoll' },
-      { href: '#kunye', label: '07 Unternehmensdaten' },
+      { href: '#korunan-prosesler', label: '05 Industrieprozesse' },
+      { href: '#kunye', label: '06 Unternehmensdaten' },
     ],
     s01Title: 'Ingenieurtechnische Unternehmensstruktur',
     s01RoleWord: 'projektiert und errichtet als',
@@ -486,17 +460,6 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
         desc: 'Normenreihe für automatische Brandmeldeanlagen sowie gesetzliche Arbeitsschutz- und Bauvorschriften.',
       },
     ],
-    s05Title: 'Periodisches Wartungsprotokoll & Schulung',
-    s05Intro:
-      'Um im Ernstfall volle Funktionssicherheit und exakte Löschmittelkonzentrationen sicherzustellen, umfassen unsere viertel-, halb- und ganzjährigen Wartungsverträge insbesondere:',
-    maintenanceProtocol: [
-      'Ultraschall-Füllstandsmessung bzw. Präzisionsverwiegung und Dichtheitskontrolle an Hochdruck-Flaschenbatterien',
-      'Kalibrierung von Kälteaggregaten, Druckwächtern und Füllstandstransmittern an gekühlten KOTIKA®-Niederdrucktanks',
-      'Reale Funktionsprüfung pneumatischer Bereichsventile, Steuerleitungen und mechanischer Verzögerungseinheiten (VP-2)',
-      'Szenariotests adressierbarer Rauch-/Wärme-/Flammenmelder, Signalgeber sowie RLT- und Maschinenabschaltungen',
-      'Praxisorientierte Unterweisung und reale Löschübungen für Instandhaltungs- und Arbeitsschutzpersonal vor Ort',
-    ],
-    s05LinkMaint: 'Wartungs- & Prüfangebot anfordern',
     s06Title: 'Geschützte Industrieprozesse',
     sectors: [
       {
@@ -521,7 +484,7 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
       },
       {
         name: 'Hausgeräte- & Serienfertigung',
-        detail: 'Fertigungsstraßen, Logistikzentren, Werkskantinen und Sozialgebäude',
+        detail: 'Fertigungsstraßen, Hochregal-Logistikzentren und Montagewerke',
       },
     ],
     s06LinkRefs: 'Unsere 31 Industriekunden-Referenzen',
@@ -803,57 +766,14 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               </div>
             </section>
 
-            {/* 05 — Periyodik Bakım Protokolü & Tatbikatlı Eğitim */}
+            {/* 05 — Korunan Endüstriyel Prosesler */}
             <section
-              id="bakim-protokolu"
+              id="korunan-prosesler"
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
                 <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
                   05
-                </span>
-                <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
-                  {c.s05Title}
-                </h2>
-              </div>
-
-              <div className="max-w-[46rem] space-y-5">
-                <p className="text-[#4a4a4a] text-base md:text-[1.05rem] leading-[1.8]">
-                  {c.s05Intro}
-                </p>
-
-                <ul className="space-y-2.5">
-                  {c.maintenanceProtocol.map((step) => (
-                    <li
-                      key={step}
-                      className="flex items-start gap-2.5 text-sm md:text-[0.96rem] text-[#333333] leading-relaxed"
-                    >
-                      <Check
-                        className="w-4 h-4 text-brand-600 flex-shrink-0 mt-1"
-                        aria-hidden="true"
-                      />
-                      <span>{step}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="pt-2">
-                  <Link
-                    href={{ pathname: '/iletisim', query: { type: 'bakim' }, hash: 'teklif-formu' }}
-                    className="group inline-flex items-center gap-2 text-sm font-semibold text-brand-600 hover:text-brand-700"
-                  >
-                    <span>{c.s05LinkMaint}</span>
-                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-                </div>
-              </div>
-            </section>
-
-            {/* 06 — Korunan Endüstriyel Prosesler */}
-            <section className="border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12">
-              <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  06
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
                   {c.s06Title}
@@ -894,14 +814,14 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               </div>
             </section>
 
-            {/* 07 — Kurumsal Künye & Doğrudan Erişim */}
+            {/* 06 — Kurumsal Künye & Doğrudan Erişim */}
             <section
               id="kunye"
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
                 <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  07
+                  06
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
                   {c.s07Title}

@@ -141,20 +141,6 @@ const FIRE_SYSTEMS_BY_LOCALE: Record<AppLocale, FireSystemItem[]> = {
       summary:
         'A, B ve C sınıfı yüksek riskli endüstriyel yangınlara anında müdahale eden sabit kuru kimyevi tozlu sistemler.',
     },
-    {
-      id: 'mutfak-davlumbaz',
-      tag: 'Endüstriyel Mutfak',
-      title: 'Mutfak Davlumbaz Söndürme Sistemleri',
-      summary:
-        'Endüstriyel mutfaklar, yemekhaneler ve oteller için pişirme ekipmanı ve baca kanallarını koruyan otomatik söndürme sistemleri.',
-    },
-    {
-      id: 'yangin-alarm',
-      tag: 'Algılama & İhbar',
-      title: 'Yangın Alarm ve İhbar Sistemleri',
-      summary:
-        'Adresli ve konvansiyonel algılama panelleri, endüstriyel dedektörler ve söndürme sistemleriyle tam entegre erken uyarı altyapısı.',
-    },
   ],
   en: [
     {
@@ -213,20 +199,6 @@ const FIRE_SYSTEMS_BY_LOCALE: Record<AppLocale, FireSystemItem[]> = {
       summary:
         'Fixed dry chemical suppression systems providing instantaneous knockdown for high-risk Class A, B, and C industrial fires.',
     },
-    {
-      id: 'mutfak-davlumbaz',
-      tag: 'Commercial Kitchen',
-      title: 'Kitchen Hood Suppression Systems',
-      summary:
-        'Automatic wet-chemical suppression protecting cooking appliances, plenums, and exhaust ducts in industrial kitchens, cafeterias, and hotels.',
-    },
-    {
-      id: 'yangin-alarm',
-      tag: 'Detection & Alarm',
-      title: 'Fire Detection & Alarm Systems',
-      summary:
-        'Addressable and conventional fire alarm panels, industrial flame/smoke detectors, and cross-zone release automation fully integrated with suppression.',
-    },
   ],
   de: [
     {
@@ -284,20 +256,6 @@ const FIRE_SYSTEMS_BY_LOCALE: Record<AppLocale, FireSystemItem[]> = {
       title: 'Pulverlöschanlagen',
       summary:
         'Stationäre Pulverlöschanlagen zur schlagartigen Brandbekämpfung bei hochgefährlichen Industriebränden der Brandklassen A, B und C.',
-    },
-    {
-      id: 'mutfak-davlumbaz',
-      tag: 'Großküchenschutz',
-      title: 'Küchenhauben-Löschanlagen',
-      summary:
-        'Automatische Löschanlagen zum Schutz von Kochgeräten, Dunstabzugshauben und Abluftkanälen in Werkskantinen, Großküchen und Hotels.',
-    },
-    {
-      id: 'yangin-alarm',
-      tag: 'Detektion & Alarm',
-      title: 'Brandmelde- und Alarmierungsanlagen',
-      summary:
-        'Adressierbare und konventionelle Brandmeldezentralen, Industriemelder und Löschsteuerungen mit vollständiger Zweimelder-Abhängigkeit.',
     },
   ],
 }
@@ -554,11 +512,53 @@ export interface ProjectGalleryItem {
 const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
   tr: [
     {
-      id: 'boya-depolari-co2',
-      title: 'Boya Depoları CO2 Gazlı Yangın Söndürme Sistemi',
-      category: 'CO2 Söndürme',
-      description: 'Yanıcı solvent ve boya depolama alanları için tam hacim korumalı CO2 nozul ve algılama uygulaması.',
-      slotName: 'project-boya-depolari-co2',
+      id: 'kotika-tanki',
+      title: 'Düşük Basınçlı CO2 KOTIKA® Tankı ve Yönlendirme Vana İstasyonu',
+      category: 'KOTIKA® Sistemi',
+      description: 'Büyük hacimli endüstriyel tesisler için soğutmalı düşük basınçlı KOTIKA® CO2 depolama tankı ve vana istasyonu kurulumu.',
+      slotName: 'project-kotika-tank',
+    },
+    {
+      id: 'kotika-vanalar-vp2',
+      title: 'Düşük Basınçlı CO2 Yönlendirme Vanaları ve VP-2 Mekanik Geciktirme Ünitesi',
+      category: 'Kontrol & Vana Grubu',
+      description: 'Çoklu koruma zonları için pnömatik yönlendirme vanaları, test grubu ve VP-2 mekanik geciktirme ünitesi.',
+      slotName: 'project-kotika-vanalar-vp2',
+    },
+    {
+      id: 'fast2000-hadde',
+      title: 'Folyo Hadde Tesisi Tyco FAST 2000® CO2 Yangın Kontrol Kabini',
+      category: 'Söndürme Otomasyonu',
+      description: 'Alüminyum folyo hadde hattı çoklu zon CO2 boşaltma ve algılama otomasyonunu yöneten Tyco FAST 2000® kontrol panosu.',
+      slotName: 'project-fast2000-hadde',
+    },
+    {
+      id: 'co2-johnson-controls',
+      title: 'Johnson Controls / TOTAL WALTHER Yüksek Basınçlı CO2 Tüp Bataryası',
+      category: 'Yüksek Basınçlı CO2',
+      description: 'Endüstriyel proses koruması için ana ve yedek kolektörlü yüksek basınçlı CO2 tüp bataryası.',
+      slotName: 'project-co2-johnson-controls',
+    },
+    {
+      id: 'tyco-deluge-vana',
+      title: 'Çoklu Zon Tyco Deluge (Baskın) Vana ve Basınç Kontrol İstasyonu',
+      category: 'Sulu & Deluge Sistemler',
+      description: 'Yüksek riskli endüstriyel proses alanları için manometreli ve manuel tetiklemeli Tyco deluge vana grubu.',
+      slotName: 'project-tyco-deluge',
+    },
+    {
+      id: 'pompa-kolektor-hatti',
+      title: 'Yüksek Basınçlı Söndürme Pompası ve 5 Zonlu Manifold Hattı',
+      category: 'Pompa & Manifold',
+      description: 'Çoklu koruma zonlarını besleyen yüksek basınçlı pompa ünitesi ve paralel galvanizli dağıtım kolektörleri.',
+      slotName: 'project-pump-manifold',
+    },
+    {
+      id: 'fast2000-boya',
+      title: 'Boya Tesisi & Hazırlama Odası Tyco FAST 2000® Kontrol Paneli',
+      category: 'Boyahane Otomasyonu',
+      description: 'Boya tesisi ve solvent hazırlama odası CO2 söndürme sistemini yöneten Tyco FAST 2000® kontrol paneli.',
+      slotName: 'project-fast2000-boya',
     },
     {
       id: 'exper-pac-baski',
@@ -566,27 +566,6 @@ const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
       category: 'Baskı & Ambalaj',
       description: 'Yüksek hızlı rotogravür ve flekso baskı hatlarına özel lokal ve kabin içi CO2 boşaltma manifoldları.',
       slotName: 'project-exper-pac-co2',
-    },
-    {
-      id: 'vistaflex-miraflex-baski',
-      title: 'VISTAFLEX ve MIRAFLEX Baskı Makinası CO2 Gaz Boşaltma Ana Hatları / Merdane ve Açma Bölümü',
-      category: 'Baskı & Ambalaj',
-      description: 'Merdane ve açma üniteleri için hassas projelendirilmiş yüksek basınçlı CO2 dağıtım hatları.',
-      slotName: 'project-vistaflex-miraflex',
-    },
-    {
-      id: 'kotika-tanki',
-      title: 'Düşük Basınçlı CO2 KOTIKA Tankı',
-      category: 'KOTIKA® Sistemi',
-      description: 'Büyük hacimli endüstriyel tesisler için soğutmalı düşük basınçlı KOTIKA® CO2 depolama tankı kurulumu.',
-      slotName: 'project-kotika-tank',
-    },
-    {
-      id: 'kotika-vanalar-vp2',
-      title: 'Düşük Basınçlı CO2 Yönlendirme Vanaları, Kontrol ve Test Vana Grubu ve Mekanik Geciktirme Ünitesi VP-2',
-      category: 'Kontrol & Vana Grubu',
-      description: 'Çoklu koruma zonları için pnömatik yönlendirme vanaları, test grubu ve VP-2 mekanik geciktirme ünitesi.',
-      slotName: 'project-kotika-vanalar-vp2',
     },
     {
       id: 'co2-bataryasi-26',
@@ -598,11 +577,53 @@ const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
   ],
   en: [
     {
-      id: 'boya-depolari-co2',
-      title: 'Paint Storage Facility CO2 Gas Fire Suppression System',
-      category: 'CO2 Suppression',
-      description: 'Total-flooding CO2 discharge nozzle and flame/smoke detection installation for flammable solvent and paint warehouses.',
-      slotName: 'project-boya-depolari-co2',
+      id: 'kotika-tanki',
+      title: 'Low-Pressure Refrigerated KOTIKA® CO2 Storage Tank & Valve Skid',
+      category: 'KOTIKA® System',
+      description: 'Refrigerated low-pressure KOTIKA® bulk CO2 storage tank and pneumatic selector valve installation for large industrial plants.',
+      slotName: 'project-kotika-tank',
+    },
+    {
+      id: 'kotika-vanalar-vp2',
+      title: 'Low-Pressure CO2 Selector Valves & VP-2 Mechanical Delay Unit',
+      category: 'Control & Valve Station',
+      description: 'Pneumatic multi-zone selector valves, control/test valve assembly, and VP-2 mechanical time-delay unit.',
+      slotName: 'project-kotika-vanalar-vp2',
+    },
+    {
+      id: 'fast2000-hadde',
+      title: 'Aluminum Foil Mill Tyco FAST 2000® CO2 Extinguishing Control Cabinet',
+      category: 'Release Automation',
+      description: 'Tyco FAST 2000® control cabinet managing multi-zone CO2 discharge and detection interlocks for a rolling mill line.',
+      slotName: 'project-fast2000-hadde',
+    },
+    {
+      id: 'co2-johnson-controls',
+      title: 'Johnson Controls / TOTAL WALTHER High-Pressure CO2 Cylinder Bank',
+      category: 'High-Pressure CO2',
+      description: 'High-pressure CO2 cylinder manifold bank with isolation switches engineered for continuous industrial protection.',
+      slotName: 'project-co2-johnson-controls',
+    },
+    {
+      id: 'tyco-deluge-vana',
+      title: 'Multi-Zone Tyco Deluge Valve & Pressure Control Station',
+      category: 'Water & Deluge Systems',
+      description: 'Tyco deluge valve assembly with pressure gauges and manual pull-down release boxes for high-hazard zones.',
+      slotName: 'project-tyco-deluge',
+    },
+    {
+      id: 'pompa-kolektor-hatti',
+      title: 'High-Pressure Suppression Pump & 5-Zone Distribution Manifold',
+      category: 'Pump & Manifold',
+      description: 'Heavy-duty high-pressure pump skid feeding five parallel galvanized zone risers and deluge control valves.',
+      slotName: 'project-pump-manifold',
+    },
+    {
+      id: 'fast2000-boya',
+      title: 'Paint Shop & Mixing Room Tyco FAST 2000® Control Panel',
+      category: 'Paint Shop Automation',
+      description: 'Tyco FAST 2000® fire extinguishing control panel protecting paint booths and flammable solvent mixing rooms.',
+      slotName: 'project-fast2000-boya',
     },
     {
       id: 'exper-pac-baski',
@@ -610,27 +631,6 @@ const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
       category: 'Printing & Packaging',
       description: 'Custom local-application and in-hood CO2 discharge manifolds engineered for high-speed rotogravure and flexographic presses.',
       slotName: 'project-exper-pac-co2',
-    },
-    {
-      id: 'vistaflex-miraflex-baski',
-      title: 'VISTAFLEX & MIRAFLEX Printing Press CO2 Main Lines / Roller & Unwind Unit',
-      category: 'Printing & Packaging',
-      description: 'Precision-engineered high-pressure CO2 distribution piping protecting printing rollers and unwind stations.',
-      slotName: 'project-vistaflex-miraflex',
-    },
-    {
-      id: 'kotika-tanki',
-      title: 'Low-Pressure Refrigerated KOTIKA® CO2 Storage Tank',
-      category: 'KOTIKA® System',
-      description: 'Refrigerated low-pressure KOTIKA® bulk CO2 storage tank installation serving large multi-zone industrial plants.',
-      slotName: 'project-kotika-tank',
-    },
-    {
-      id: 'kotika-vanalar-vp2',
-      title: 'Low-Pressure CO2 Selector Valves, Control/Test Manifold & VP-2 Mechanical Delay Unit',
-      category: 'Control & Valve Station',
-      description: 'Pneumatic multi-zone selector valves, test valve assembly, and VP-2 mechanical time-delay unit.',
-      slotName: 'project-kotika-vanalar-vp2',
     },
     {
       id: 'co2-bataryasi-26',
@@ -642,11 +642,53 @@ const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
   ],
   de: [
     {
-      id: 'boya-depolari-co2',
-      title: 'CO2-Gaslöschanlage für Farben- und Lösemittellager',
-      category: 'CO2-Löschtechnik',
-      description: 'Raumschutz-CO2-Löschdüsen und Brandmeldetechnik für Lagerbereiche mit brennbaren Lacken und Lösemitteln.',
-      slotName: 'project-boya-depolari-co2',
+      id: 'kotika-tanki',
+      title: 'KOTIKA®-Niederdruck-CO2-Lagerbehälter & Ventilstation',
+      category: 'KOTIKA®-System',
+      description: 'Gekühlter Niederdruck-CO2-Tankbehälter vom Typ KOTIKA® mit pneumatischer Bereichsventilstation für Großanlagen.',
+      slotName: 'project-kotika-tank',
+    },
+    {
+      id: 'kotika-vanalar-vp2',
+      title: 'Niederdruck-CO2-Bereichsventile & Mechanische Verzögerungseinheit VP-2',
+      category: 'Steuer- & Ventilstation',
+      description: 'Pneumatische Bereichsventile für den Mehrbereichsschutz mit Prüfgruppe und mechanischer Verzögerungseinheit VP-2.',
+      slotName: 'project-kotika-vanalar-vp2',
+    },
+    {
+      id: 'fast2000-hadde',
+      title: 'Folienwalzwerk Tyco FAST 2000® CO2-Löschsteuerschrank',
+      category: 'Löschsteuerung',
+      description: 'Tyco FAST 2000® Schaltschrank zur Mehrbereichs-CO2-Ansteuerung und Branddetektion einer Aluminium-Walzlinie.',
+      slotName: 'project-fast2000-hadde',
+    },
+    {
+      id: 'co2-johnson-controls',
+      title: 'Johnson Controls / TOTAL WALTHER Hochdruck-CO2-Flaschenbatterie',
+      category: 'Hochdruck-CO2',
+      description: 'Hochdruck-CO2-Flaschenbatterieanlage mit überwachten Absperrventilen für den zuverlässigen Industrieschutz.',
+      slotName: 'project-co2-johnson-controls',
+    },
+    {
+      id: 'tyco-deluge-vana',
+      title: 'Mehrbereichs-Tyco-Sprühwasser-(Deluge)-Ventilstation',
+      category: 'Wasser- & Deluge-Technik',
+      description: 'Tyco-Deluge-Ventilgruppe mit Manometern und Handauslösekästen zur Überwachung kritischer Schutzzonen.',
+      slotName: 'project-tyco-deluge',
+    },
+    {
+      id: 'pompa-kolektor-hatti',
+      title: 'Hochdruck-Löschpumpe & 5-Zonen-Verteilermanifold',
+      category: 'Pumpen & Verteiler',
+      description: 'Hochdruck-Pumpenaggregat zur Versorgung von fünf parallelen verzinkten Steigleitungen und Bereichsventilen.',
+      slotName: 'project-pump-manifold',
+    },
+    {
+      id: 'fast2000-boya',
+      title: 'Lackieranlage & Mischraum Tyco FAST 2000® Löschsteuerzentrale',
+      category: 'Lackieranlagen-Steuerung',
+      description: 'Tyco FAST 2000® Brandmelde- und Löschsteuerzentrale zum Schutz von Lackierkabinen und Lösemittelräumen.',
+      slotName: 'project-fast2000-boya',
     },
     {
       id: 'exper-pac-baski',
@@ -654,27 +696,6 @@ const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
       category: 'Druck & Verpackung',
       description: 'Spezifisch ausgelegte Lokal- und Kabinen-CO2-Verteilerleitungen für schnelllaufende Tiefdruck- und Flexodruckanlagen.',
       slotName: 'project-exper-pac-co2',
-    },
-    {
-      id: 'vistaflex-miraflex-baski',
-      title: 'CO2-Hauptleitungen an VISTAFLEX- & MIRAFLEX-Druckmaschinen / Walzen- & Abwickelstation',
-      category: 'Druck & Verpackung',
-      description: 'Präzise berechnete Hochdruck-CO2-Verteilerleitungen zum Schutz der Farbwerke, Walzen und Abwickeleinheiten.',
-      slotName: 'project-vistaflex-miraflex',
-    },
-    {
-      id: 'kotika-tanki',
-      title: 'KOTIKA®-Niederdruck-CO2-Lagerbehälter',
-      category: 'KOTIKA®-System',
-      description: 'Gekühlter Niederdruck-CO2-Tankbehälter vom Typ KOTIKA® zur zentralen Versorgung großvolumiger Industrieanlagen.',
-      slotName: 'project-kotika-tank',
-    },
-    {
-      id: 'kotika-vanalar-vp2',
-      title: 'Niederdruck-CO2-Bereichsventile, Steuer-/Prüfventilgruppe & Mechanische Verzögerungseinheit VP-2',
-      category: 'Steuer- & Ventilstation',
-      description: 'Pneumatische Bereichsventile für den Mehrbereichsschutz mit Prüfgruppe und mechanischer Verzögerungseinheit VP-2.',
-      slotName: 'project-kotika-vanalar-vp2',
     },
     {
       id: 'co2-bataryasi-26',

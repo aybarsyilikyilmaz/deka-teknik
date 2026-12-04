@@ -49,7 +49,7 @@ export default async function ProjectsGallerySection({
             >
               <div className="relative aspect-[16/9] bg-industrial-900 overflow-hidden border-b border-gray-200/80">
                 <Image
-                  src={`/images/projects/${item.slotName}.jpg`}
+                  src={`/images/projects/${item.slotName}.jpg?v=2`}
                   alt={item.title}
                   fill
                   priority={hideHeader && index < 3}

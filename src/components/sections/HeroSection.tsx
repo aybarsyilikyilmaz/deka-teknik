@@ -4,44 +4,51 @@ import { Link } from '@/i18n/routing'
 import { ArrowRight } from 'lucide-react'
 import Image from 'next/image'
 
-// Videonun ilk karesi: sayfa açılır açılmaz <head> preload ile anında görünür, video yüklenince sıfır JS beklemeyle oynamaya başlar.
 const HERO_POSTER = '/images/hero-poster.webp'
+
+const PARTNER_LOGOS = [
+  {
+    name: 'Johnson Controls',
+    src: '/images/partners/johnson-controls-white.png',
+    width: 521,
+    height: 230,
+    sizeClass: 'h-8 sm:h-10 w-auto',
+  },
+  {
+    name: 'Tyco',
+    src: '/images/partners/tyco-white.png',
+    width: 492,
+    height: 152,
+    sizeClass: 'h-5 sm:h-7 w-auto',
+  },
+  {
+    name: 'Tyco Fire & Security',
+    src: '/images/partners/tyco-fire-security-white.png',
+    width: 588,
+    height: 187,
+    sizeClass: 'h-7 sm:h-9 w-auto',
+  },
+  {
+    name: 'TOTAL WALTHER Germany',
+    src: '/images/partners/total-walther-white.png',
+    width: 315,
+    height: 131,
+    sizeClass: 'h-7 sm:h-9 w-auto',
+  },
+]
 
 export default async function HeroSection() {
   const t = await getTranslations('hero')
 
   preload(HERO_POSTER, { as: 'image', fetchPriority: 'high' })
 
-  const heroPillars = [
-    {
-      title: t('pillars.waltherTitle'),
-      subtitle: t('pillars.waltherSubtitle'),
-      image: '/images/pillars/pillar-walther.png',
-    },
-    {
-      title: t('pillars.expTitle'),
-      subtitle: t('pillars.expSubtitle'),
-      image: '/images/pillars/pillar-experience.png',
-    },
-    {
-      title: t('pillars.stdTitle'),
-      subtitle: t('pillars.stdSubtitle'),
-      image: '/images/pillars/pillar-standards.png',
-    },
-    {
-      title: t('pillars.serviceTitle'),
-      subtitle: t('pillars.serviceSubtitle'),
-      image: '/images/pillars/pillar-service.png',
-    },
-  ]
-
   return (
     <section
-      className="relative hero-viewport flex flex-col justify-between overflow-hidden bg-industrial-950 text-white pt-20"
+      className="relative hero-viewport flex flex-col justify-between overflow-clip bg-industrial-950 text-white pt-20 sm:pt-24"
       aria-label={t('ariaLabel')}
     >
-      {/* Saf SSR Video Hero (toker-makine mimarisi: mobil için ayrı hafif kaynak, sıfır JS hydration gecikmesi) */}
-      <div className="absolute inset-0 z-0 overflow-hidden bg-industrial-950" aria-hidden="true">
+      {/* Saf SSR Arka Plan Videosu */}
+      <div className="absolute inset-0 z-0 bg-industrial-950" aria-hidden="true">
         <video
           autoPlay
           muted
@@ -49,7 +56,7 @@ export default async function HeroSection() {
           playsInline
           preload="auto"
           poster={HERO_POSTER}
-          className="absolute inset-0 w-full h-full object-cover"
+          className="block absolute inset-0 w-full h-full object-cover"
           aria-hidden="true"
         >
           <source src="/videos/hero-bg-mobile.mp4" type="video/mp4" media="(max-width: 768px)" />
@@ -57,21 +64,21 @@ export default async function HeroSection() {
         </video>
       </div>
 
-      {/* Karanlık kontrast katmanları (sol metin alanı, üst menü ve alt bar için net okunabilirlik) */}
+      {/* Kontrast Maskeleri (Sağ tarafta videoyu ferah bırakan yumuşak geçiş) */}
       <div
-        className="absolute inset-0 z-[1] bg-gradient-to-r from-black/85 via-black/60 to-black/25 pointer-events-none"
+        className="absolute inset-0 z-[1] bg-gradient-to-r from-[#050811]/85 via-[#070b14]/55 to-black/20 pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute inset-x-0 top-0 h-28 z-[1] bg-gradient-to-b from-black/65 to-transparent pointer-events-none"
+        className="absolute inset-x-0 top-0 h-32 z-[1] bg-gradient-to-b from-black/65 to-transparent pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute inset-x-0 bottom-0 h-48 z-[1] bg-gradient-to-t from-black/85 to-transparent pointer-events-none"
+        className="absolute inset-x-0 bottom-0 h-36 z-[1] bg-gradient-to-t from-black/70 via-black/25 to-transparent pointer-events-none"
         aria-hidden="true"
       />
 
-      {/* İçerik */}
+      {/* Ana İçerik */}
       <div className="relative z-10 container-custom w-full my-auto pt-8 sm:pt-12 pb-6 sm:pb-8">
         <div className="max-w-3xl text-left">
           <h1 className="text-[clamp(1.85rem,1.1rem+3.5vw,3.75rem)] font-bold font-display leading-[1.12] tracking-tight drop-shadow-sm">
@@ -83,7 +90,7 @@ export default async function HeroSection() {
               <span className="text-brand-500">{t('line2Brand')}</span>
             </span>
             <span className="block animate-hero-line hero-delay-3">
-              <span className="text-brand-500">{t('line3Brand')}</span>
+              {t('line3Brand') && <span className="text-brand-500">{t('line3Brand')}</span>}
               <span className="text-white">{t('line3White')}</span>
             </span>
           </h1>
@@ -117,31 +124,22 @@ export default async function HeroSection() {
         </div>
       </div>
 
-      {/* Alt 4'lü Özellik Barı */}
+      {/* Alt 4 Resmi Logo — Kutu/Dikdörtgen Olmadan Doğrudan Videonun Üzerinde */}
       <div className="relative z-10 container-custom w-full pb-6 sm:pb-8 lg:pb-10 animate-hero-line hero-delay-6">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 rounded-2xl bg-industrial-950/80 lg:bg-black/55 lg:backdrop-blur-md border border-white/10 divide-y sm:divide-y-0 sm:divide-x divide-white/10 overflow-hidden shadow-2xl">
-          {heroPillars.map(({ title, subtitle, image }) => (
+        <div className="grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-6 sm:gap-10">
+          {PARTNER_LOGOS.map((logo) => (
             <div
-              key={title}
-              className="group flex items-center gap-3.5 sm:gap-4 px-4 sm:px-5 py-3.5 sm:py-4 lg:py-5 hover:bg-white/[0.06] transition-colors duration-200"
+              key={logo.name}
+              className="flex items-center justify-center sm:justify-start opacity-90 hover:opacity-100 transition-opacity duration-200 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]"
             >
-              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white flex items-center justify-center flex-shrink-0 shadow-sm p-1.5">
-                <Image
-                  src={image}
-                  alt={title}
-                  width={48}
-                  height={48}
-                  className="w-full h-full object-contain"
-                />
-              </div>
-              <div className="min-w-0">
-                <div className="text-xs sm:text-[13px] font-semibold uppercase tracking-wider text-white leading-snug">
-                  {title}
-                </div>
-                <div className="text-xs text-gray-300 mt-0.5 leading-snug">
-                  {subtitle}
-                </div>
-              </div>
+              <Image
+                src={logo.src}
+                alt={logo.name}
+                width={logo.width}
+                height={logo.height}
+                unoptimized
+                className={`block ${logo.sizeClass} object-contain`}
+              />
             </div>
           ))}
         </div>

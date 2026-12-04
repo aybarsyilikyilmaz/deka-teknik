@@ -1,6 +1,7 @@
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server'
 import HeroSection from '@/components/sections/HeroSection'
 import AboutSection from '@/components/sections/AboutSection'
+import DischargeVideoSection from '@/components/sections/DischargeVideoSection'
 import SystemsSection from '@/components/sections/SystemsSection'
 import ServicesSection from '@/components/sections/ServicesSection'
 import ReferencesSection from '@/components/sections/ReferencesSection'
@@ -78,6 +79,9 @@ export default async function HomePage({ params: { locale } }: Props) {
       />
       <HeroSection />
       <AboutSection />
+      <div className="cv-auto">
+        <DischargeVideoSection />
+      </div>
       <div className="cv-auto">
         <SystemsSection />
       </div>

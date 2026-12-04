@@ -25,25 +25,14 @@
   },
   "hero": {
     "ariaLabel": "Homepage Hero",
-    "badge": "Tyco/Fire&Security – TOTAL WALTHER (Germany) Official Turkey Distributor",
     "line1": "Turnkey Industrial",
     "line2White": "",
     "line2Brand": "Fire Suppression",
-    "line3Brand": "& Detection",
-    "line3White": " Engineering",
+    "line3Brand": "",
+    "line3White": "Systems Engineering",
     "subtitle": "With over 25 years of field engineering experience and joint design alongside TOTAL WALTHER's senior fire protection engineers, we deliver project design, installation, periodic maintenance, and live drill training.",
     "cta": "Request Survey / Quote",
-    "ctaSecondary": "Explore Systems",
-    "pillars": {
-      "waltherTitle": "TOTAL WALTHER",
-      "waltherSubtitle": "Official Distributor in Turkey",
-      "expTitle": "25+ YEARS EXPERIENCE",
-      "expSubtitle": "Turnkey fire engineering",
-      "stdTitle": "CODE COMPLIANT",
-      "stdSubtitle": "EN 15004, VdS, EN 54 & NFPA",
-      "serviceTitle": "MAINTENANCE & DRILLS",
-      "serviceSubtitle": "24/7 service & staff training"
-    }
+    "ctaSecondary": "Explore Systems"
   },
   "about": {
     "titlePrefix": "DEKA Teknik &",
@@ -63,12 +52,23 @@
       "p4Desc": "Practical operator and HSE emergency drill training during commissioning and scheduled maintenance."
     }
   },
+  "dischargeShowcase": {
+    "eyebrow": "Live Field Commissioning",
+    "titlePrefix": "Full-Scale",
+    "titleHighlight": "CO2 Discharge Test",
+    "titleSuffix": "on an Aluminum Rolling Mill",
+    "description": "Flammable rolling oils in high-speed aluminum rolling mills create severe, fast-spreading fire hazards. Engineered to TOTAL WALTHER hydraulic standards, our multi-zone CO2 nozzles simultaneously flood the mill stand, exhaust hood, and oil cellars—extinguishing fire within seconds with zero residue on precision equipment.",
+    "point1": "Simultaneous total-flooding of mill stand, exhaust hood, and oil cellars",
+    "point2": "Non-conductive, 100% residue-free clean extinguishing agent",
+    "point3": "Full-scale live discharge & release automation verification at commissioning",
+    "cta": "Explore Field Projects"
+  },
   "systemsSection": {
     "eyebrow": "Systems & Products",
-    "titlePrefix": "Industrial Fire Suppression &",
-    "titleHighlight": "Detection",
+    "titlePrefix": "Industrial",
+    "titleHighlight": "Fire Suppression",
     "titleSuffix": "Solutions",
-    "subtitle": "8 core fire protection system groups engineered to TOTAL WALTHER (Germany) standards.",
+    "subtitle": "6 core fire suppression system groups engineered to TOTAL WALTHER (Germany) standards.",
     "cta": "Request System Quote"
   },
   "servicesSection": {

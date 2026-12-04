@@ -8,8 +8,6 @@ import {
   Shield,
   Layers,
   Sparkles,
-  UtensilsCrossed,
-  BellRing,
   Check,
 } from 'lucide-react'
 import { getFireSystems } from '@/data/dekaData'
@@ -21,8 +19,6 @@ const systemIcons = [
   Shield,
   Layers,
   Sparkles,
-  UtensilsCrossed,
-  BellRing,
 ]
 
 export default async function SystemsSection() {
@@ -66,7 +62,7 @@ export default async function SystemsSection() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
           {fireSystems.map((sys, index) => {
             const Icon = systemIcons[index] ?? Shield
             const num = String(index + 1).padStart(2, '0')

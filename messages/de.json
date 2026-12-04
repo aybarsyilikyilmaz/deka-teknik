@@ -25,7 +25,6 @@
   },
   "hero": {
     "ariaLabel": "Startseite Hero",
-    "badge": "Tyco/Fire&Security – TOTAL WALTHER (Deutschland) Offizieller Türkei-Distributor",
     "line1": "Schlüsselfertige",
     "line2White": "Industrielle ",
     "line2Brand": "Brandschutz-",
@@ -33,17 +32,7 @@
     "line3White": " nach Maß",
     "subtitle": "Mit über 25 Jahren Ingenieurerfahrung und in enger Zusammenarbeit mit den erfahrenen Brandschutzingenieuren von TOTAL WALTHER realisieren wir Planung, Montage, Wartung und praxisnahe Löschübungen.",
     "cta": "Angebot anfordern",
-    "ctaSecondary": "Systeme entdecken",
-    "pillars": {
-      "waltherTitle": "TOTAL WALTHER",
-      "waltherSubtitle": "Offizieller Türkei-Distributor",
-      "expTitle": "25+ JAHRE ERFAHRUNG",
-      "expSubtitle": "Schlüsselfertiges Engineering",
-      "stdTitle": "NORMGERECHT",
-      "stdSubtitle": "EN 15004, VdS, EN 54 & NFPA",
-      "serviceTitle": "WARTUNG & ÜBUNGEN",
-      "serviceSubtitle": "24/7-Service & Personalschulung"
-    }
+    "ctaSecondary": "Systeme entdecken"
   },
   "about": {
     "titlePrefix": "DEKA Teknik &",
@@ -63,12 +52,23 @@
       "p4Desc": "Anwender- und Arbeitsschutzschulungen mit praktischen Übungen bei Inbetriebnahme und Wartung."
     }
   },
+  "dischargeShowcase": {
+    "eyebrow": "Live-Funktionsprüfung",
+    "titlePrefix": "Realer",
+    "titleHighlight": "CO2-Flutungstest",
+    "titleSuffix": "an einem Aluminium-Walzwerk",
+    "description": "Brennbare Walzöle in schnelllaufenden Aluminium-Walzwerken bergen ein hohes Brandrisiko. Nach TOTAL WALTHER Hydrauliknormen ausgelegte Mehrbereichs-CO2-Düsen fluten Walzgerüst, Dunstabzugshaube und Ölkeller gleichzeitig in Sekundenschnelle – völlig rückstandsfrei für empfindliche Anlagen.",
+    "point1": "Gleichzeitige Flutung von Walzgerüst, Haube und Ölkellern in Sekunden",
+    "point2": "Elektrisch nicht leitend und zu 100 % rückstandsfreie Löschwirkung",
+    "point3": "Reale Vollflutungs- und Steuerungsprüfung bei der Inbetriebnahme",
+    "cta": "Referenzprojekte ansehen"
+  },
   "systemsSection": {
     "eyebrow": "Systeme & Produkte",
-    "titlePrefix": "Industrielle Brandbekämpfungs- &",
-    "titleHighlight": "Brandmelde-",
+    "titlePrefix": "Industrielle",
+    "titleHighlight": "Brandbekämpfungs-",
     "titleSuffix": "Lösungen",
-    "subtitle": "8 zentrale Systemgruppen, projektiert nach den Engineering-Standards von TOTAL WALTHER (Deutschland).",
+    "subtitle": "6 zentrale Löschsystemgruppen, projektiert nach den Engineering-Standards von TOTAL WALTHER (Deutschland).",
     "cta": "Systemangebot anfordern"
   },
   "servicesSection": {
