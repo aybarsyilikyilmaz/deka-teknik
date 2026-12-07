@@ -35,7 +35,7 @@ export default async function ReferencesPage({ params: { locale } }: Props) {
         <div className="container-custom">
           <div className="flex flex-col items-center text-center px-4">
             <h1 className="text-[1.9rem] md:text-[2.5rem] font-bold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
-              {t('metaTitle')}
+              {t('pageTitle')}
             </h1>
             <div
               className="w-[60px] h-[4px] bg-industrial-950 rounded-[2px] mt-[1.1rem]"
