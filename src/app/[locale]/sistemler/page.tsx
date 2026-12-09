@@ -76,9 +76,9 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
         id: 'su-sisi',
         title: 'Su Sisi (Micro Drop®) Sistemleri',
         image: '/images/systems/water-mist.jpg',
-        imageAlt: 'Endüstriyel makine holünde yüksek basınçlı su sisi deşarjı',
+        imageAlt: 'Endüstriyel makine holünde düşük basınçlı su sisi deşarjı',
         description:
-          'Yüksek basınçla mikron seviyesinde damlacıklara ayrılan su, geniş yüzey alanı sayesinde ısıyı çok hızlı emer ve alevin çevresindeki oksijeni seyreltir. Klasik sistemlere göre çok daha az su kullanarak ekipmana ve binaya verilen su hasarını en aza indirir.',
+          'Düşük basınçta özel nozullarla ince damlacıklara ayrılan su, geniş yüzey alanı sayesinde ısıyı çok hızlı emer ve alevin çevresindeki oksijeni seyreltir. Klasik sistemlere göre çok daha az su kullanarak ekipmana ve binaya verilen su hasarını en aza indirir.',
         features: [
           'Minimum su tüketimi ile maksimum soğutma etkisi',
           'İnsanlı hacimlerde güvenle kullanılabilir',
@@ -188,9 +188,9 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
         id: 'su-sisi',
         title: 'Water Mist (Micro Drop®) Systems',
         image: '/images/systems/water-mist.jpg',
-        imageAlt: 'High-pressure water mist discharge inside an industrial machinery hall',
+        imageAlt: 'Low-pressure water mist discharge inside an industrial machinery hall',
         description:
-          'Atomized at high pressure into micron-scale droplets, Micro Drop® water mist maximizes heat-absorbing surface area and locally displaces oxygen at the flame front—minimizing collateral water damage compared with conventional sprinklers.',
+          'Atomized at low pressure through specialized nozzles into fine droplets, Micro Drop® water mist maximizes heat-absorbing surface area and locally displaces oxygen at the flame front—minimizing collateral water damage compared with conventional sprinklers.',
         features: [
           'Maximum cooling efficiency with minimal water consumption',
           'Safe for occupied machinery and technical spaces',
@@ -300,9 +300,9 @@ const CONTENT: Record<AppLocale, SystemsPageContent> = {
         id: 'su-sisi',
         title: 'Wassernebel-Löschanlagen (Micro Drop®)',
         image: '/images/systems/water-mist.jpg',
-        imageAlt: 'Hochdruck-Wassernebelflutung in einer Industriemaschinenhalle',
+        imageAlt: 'Niederdruck-Wassernebelflutung in einer Industriemaschinenhalle',
         description:
-          'Unter Hochdruck feinst zerstäubte Mikrotropfen entziehen der Flamme durch ihre große Oberfläche schlagartig Wärme und verdrängen lokal den Sauerstoff – bei minimalem Löschwassereinsatz.',
+          'Unter Niederdruck über Spezialdüsen fein zerstäubte Tropfen entziehen der Flamme durch ihre große Oberfläche schlagartig Wärme und verdrängen lokal den Sauerstoff – bei minimalem Löschwassereinsatz.',
         features: [
           'Maximale Kühlwirkung bei minimalem Wasserverbrauch',
           'Sicher einsetzbar in personengefährdeten Bereichen',

@@ -2,7 +2,7 @@
   "site": {
     "name": "DEKA Teknik",
     "fullName": "Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti.",
-    "description": "Tyco/Fire&Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü. 25 yılı aşkın deneyimle anahtar teslim endüstriyel yangın söndürme ve algılama mühendisliği.",
+    "description": "Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü. 25 yılı aşkın deneyimle anahtar teslim endüstriyel yangın söndürme ve algılama mühendisliği.",
     "url": "https://dekateknik.com"
   },
   "nav": {
@@ -38,7 +38,7 @@
     "titlePrefix": "DEKA Teknik &",
     "titleHighlight": "TOTAL WALTHER",
     "titleSuffix": "Ortak Mühendislik Gücü",
-    "description": "DEKA Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti.; Tyco/Fire&Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü olarak tüm özellikli yangın söndürme ve algılama çözümlerini TOTAL WALTHER’in deneyimli yangın ve sistem mühendisleri ile ortak çalışarak üretir.",
+    "description": "DEKA Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti.; Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü olarak tüm özellikli yangın söndürme ve algılama çözümlerini TOTAL WALTHER’in deneyimli yangın ve sistem mühendisleri ile ortak çalışarak üretir.",
     "descriptionSecondary": "25 yılı aşkın deneyimimizle mühendislik ağırlıklı, anahtar teslim kurulumlar gerçekleştiriyor; satış sonrası kontratlı periyodik bakım, servis ve kullanıcılara yönelik tatbikatlı eğitim hizmetleri sunuyoruz.",
     "profileCta": "Kurumsal Profilimizi İnceleyin",
     "pillars": {
@@ -57,11 +57,20 @@
     "titlePrefix": "Alüminyum Haddehane Tesisinde",
     "titleHighlight": "Canlı CO2 Boşaltma",
     "titleSuffix": "Uygulaması",
-    "description": "Yüksek hızlı alüminyum hadde hatlarında kullanılan yanıcı hadde yağları, saniyeler içinde büyüyebilen yüksek yangın riski oluşturur. TOTAL WALTHER mühendislik hesaplarıyla projelendirilen çok zonlu CO2 nozullarımız; kabin içini, emiş davlumbazını ve yağ mahzenlerini aynı anda sararak hassas merdanelere hiçbir kalıntı bırakmadan tam koruma sağlar.",
-    "point1": "Saniyeler içinde kabin içi, davlumbaz ve mahzen tam hacim koruması",
-    "point2": "Elektriksel iletkenliği olmayan, %100 kalıntısız temiz söndürme",
-    "point3": "Devreye alma aşamasında gerçek gaz boşaltma ve otomasyon doğrulaması",
+    "description": "Yüksek hızlı alüminyum hadde hatlarında kullanılan yanıcı hadde yağları, saniyeler içinde büyüyebilen yüksek yangın riski oluşturur. TOTAL WALTHER mühendislik standartlarına uygun olarak projelendirilen CO₂ yangın söndürme sistemlerimiz, haddeleme prosesinde yangın riskinin bulunduğu kritik bölgeleri koruma altına alır. Devreye alma aşamasında gerçekleştirilen gerçek CO₂ boşaltma uygulamasıyla sistemin söndürme performansı ve otomasyon fonksiyonları doğrulanır.",
+    "point1": "Hadde hattındaki kritik bölgelerde etkili CO₂ söndürme uygulaması",
+    "point2": "Kalıntı bırakmayan temiz söndürme ajanı",
+    "point3": "Gerçek gaz boşaltımıyla sistem fonksiyonlarının kontrolü",
     "cta": "Saha Projelerimizi İnceleyin",
+    "pressEyebrow": "Baskı & Ambalaj Koruması",
+    "pressTitlePrefix": "Rotogravür Baskı Hattında",
+    "pressTitleHighlight": "Canlı CO2",
+    "pressTitleSuffix": "Boşaltma Testi",
+    "pressDescription": "Solvent bazlı mürekkep ve kurutma fırınlarıyla çalışan yüksek hızlı rotogravür baskı makinelerinde yangın riski çok yüksektir. Tüm baskı ünitelerini ve emiş kanallarını aynı anda saran lokal CO2 sistemimiz, hassas silindirlere ve elektroniğe zarar vermeden yangını saniyeler içinde söndürür.",
+    "pressPoint1": "Tüm baskı istasyonları, mürekkep tekneleri ve kurutma tünellerinde eş zamanlı koruma",
+    "pressPoint2": "Merdane ve hassas otomasyon kartlarına sıfır kalıntı, hızlı üretime dönüş",
+    "pressPoint3": "Devreye alma aşamasında gerçek gaz boşaltma ve sistem doğrulaması",
+    "pressCta": "Tüm Saha Videolarını İzleyin",
     "pauseVideo": "Videoyu durdur",
     "playVideo": "Videoyu oynat"
   },
@@ -104,7 +113,27 @@
     "pageTitle": "Fotoğraflar ve Uygulama Örnekleri",
     "pageSubtitle": "Anahtar teslim olarak devreye aldığımız endüstriyel yangın söndürme sistemlerinden örnek uygulama başlıkları.",
     "metaTitle": "Uygulama Örnekleri ve Saha Fotoğrafları",
-    "metaDesc": "Boya deposu CO2, baskı makinesi koruması, KOTIKA düşük basınçlı tank, yönlendirme vanaları ve CO2 tüp bataryası kurulumlarından saha fotoğrafları."
+    "metaDesc": "Boya deposu CO2, baskı makinesi koruması, KOTIKA düşük basınçlı tank, yönlendirme vanaları ve CO2 tüp bataryası kurulumlarından saha fotoğrafları ve videoları."
+  },
+  "fieldVideos": {
+    "eyebrow": "Saha Videoları",
+    "titlePrefix": "Gerçek Tesislerden",
+    "titleHighlight": "Uygulama ve Test Kayıtları",
+    "subtitle": "Kurulumunu ve devreye almasını tamamladığımız endüstriyel tesislerden canlı CO2 boşaltma testleri, KOTIKA® tank odaları ve yüksek basınçlı kolektör sistemleri.",
+    "playLabel": "Videoyu oynat",
+    "pauseLabel": "Videoyu durdur",
+    "v1Category": "Canlı Boşaltma Testi",
+    "v1Title": "Windmöller & Hölscher Rotogravür Baskı Hattı CO2 Boşaltma Testi",
+    "v1Desc": "Yüksek hızlı çok üniteli rotogravür baskı hattında devreye alma sırasında gerçekleştirilen lokal makine koruması CO2 gaz boşaltma testi.",
+    "v2Category": "KOTIKA® Sistemi",
+    "v2Title": "Düşük Basınçlı Soğutmalı KOTIKA® CO2 Tankı ve Ana Vana İstasyonu",
+    "v2Desc": "Dijital seviye/tartım kontrol panosu, ana hat vanası ve çok zonlu üst yönlendirme vanalarıyla çalışan soğutmalı KOTIKA® tank odası.",
+    "v3Category": "Yüksek Basınçlı CO2",
+    "v3Title": "TOTAL WALTHER Yüksek Basınçlı CO2 Tüp Bataryası Odası",
+    "v3Desc": "Endüstriyel tesis koruması için sıralı manifoldlu, yüksek basınçlı TOTAL WALTHER / Johnson Controls CO2 tüp bataryası kurulumu.",
+    "v4Category": "Baskı & Ambalaj",
+    "v4Title": "Baskı & Laminasyon Hattı Üstü CO2 Dağıtım Borulaması ve Nozullar",
+    "v4Desc": "Üretim hattı boyunca projelendirilmiş kırmızı CO2 ana dağıtım borulaması, özel boşaltma nozulları ve görsel/sesli ikaz flaşörleri."
   },
   "blogSection": {
     "eyebrow": "Teknik Blog & Rehberler",

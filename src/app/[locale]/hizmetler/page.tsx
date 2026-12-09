@@ -88,13 +88,13 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
         imageBadge: 'Elektrik & Mekanik Montaj',
         title: 'Orijinal Ekipman Temini ve Anahtar Teslim Mekanik / Elektrik Montaj',
         description:
-          'Tyco/Fire&Security – TOTAL WALTHER Türkiye distribütörü olarak düşük basınçlı KOTIKA® CO2 tanklarından yüksek basınçlı tüp bataryalarına, Micro Drop® su sisi ünitelerinden özel boşaltma nozullarına kadar tüm sistem bileşenlerini orijinal sertifikalarıyla temin ediyoruz. Uzman saha ekiplerimiz, fabrikanızın üretim takvimini ve vardiya düzenini aksatmadan güvenli montaj gerçekleştirir.',
+          'Johnson Controls / Tyco Fire & Security – TOTAL WALTHER Türkiye distribütörü olarak düşük basınçlı KOTIKA® CO2 tanklarından yüksek basınçlı tüp bataryalarına, Micro Drop® su sisi ünitelerinden özel boşaltma nozullarına kadar tüm sistem bileşenlerini orijinal sertifikalarıyla temin ediyoruz. Uzman saha ekiplerimiz, fabrikanızın üretim takvimini ve vardiya düzenini aksatmadan güvenli montaj gerçekleştirir.',
         image: '/images/services/service-installation.jpg',
         imageAlt:
           'Endüstriyel tesis tavanında kırmızı yangın söndürme borulaması ve elektrik kablo tavası montajı',
         icon: Wrench,
         deliverables: [
-          'Tyco / TOTAL WALTHER onaylı vana grupları, nozullar, tank ve tüp bataryası tedariki',
+          'Johnson Controls / Tyco – TOTAL WALTHER onaylı vana grupları, nozullar, tank ve tüp bataryası tedariki',
           'Yüksek basınca dayanıklı dikişsiz çelik borulama, kolektör ve askılama imalatı',
           'Ex-proof / endüstriyel saha dedektörleri, siren-flaşör ve söndürme paneli montajı',
           'Üretim duruşlarını minimize eden planlı ve İSG mevzuatına tam uyumlu çalışma',
@@ -180,13 +180,13 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
         imageBadge: 'Electrical & Mechanical Installation',
         title: 'Certified OEM Equipment Supply & Turnkey Field Installation',
         description:
-          'As the official Turkey distributor of Tyco/Fire&Security – TOTAL WALTHER, we supply refrigerated KOTIKA® CO2 tanks, high-pressure cylinder batteries, Micro Drop® water mist skids, and calibrated discharge nozzles with full factory certificates—installed safely around your production schedule.',
+          'As the official Turkey distributor of Johnson Controls / Tyco Fire & Security – TOTAL WALTHER, we supply refrigerated KOTIKA® CO2 tanks, high-pressure cylinder batteries, Micro Drop® water mist skids, and calibrated discharge nozzles with full factory certificates—installed safely around your production schedule.',
         image: '/images/services/service-installation.jpg',
         imageAlt:
           'Overhead red fire suppression piping and electrical cable tray installation in an industrial plant',
         icon: Wrench,
         deliverables: [
-          'Genuine Tyco / TOTAL WALTHER valves, nozzles, bulk tanks & cylinder batteries',
+          'Genuine Johnson Controls / Tyco – TOTAL WALTHER valves, nozzles, bulk tanks & cylinder batteries',
           'High-pressure seamless steel piping, manifolds & seismic/industrial supports',
           'Ex-proof industrial flame/smoke detectors, sounder-beacons & release panels',
           'Shift-aligned execution strictly compliant with plant HSE regulations',
@@ -272,13 +272,13 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
         imageBadge: 'Elektro- & Mechanikmontage',
         title: 'Lieferung von Originalkomponenten & Schlüsselfertige Montage',
         description:
-          'Als offizieller Türkei-Distributor von Tyco/Fire&Security – TOTAL WALTHER liefern wir gekühlte KOTIKA®-CO2-Tanks, Hochdruck-Flaschenbatterien, Micro Drop®-Wassernebelaggregate und Spezialdüsen mit Werkszeugnissen und montieren diese abgestimmt auf Ihren Schichtbetrieb.',
+          'Als offizieller Türkei-Distributor von Johnson Controls / Tyco Fire & Security – TOTAL WALTHER liefern wir gekühlte KOTIKA®-CO2-Tanks, Hochdruck-Flaschenbatterien, Micro Drop®-Wassernebelaggregate und Spezialdüsen mit Werkszeugnissen und montieren diese abgestimmt auf Ihren Schichtbetrieb.',
         image: '/images/services/service-installation.jpg',
         imageAlt:
           'Montage von roten Löschrohrleitungen und Kabeltrassen in einer Industriehalle',
         icon: Wrench,
         deliverables: [
-          'Zertifizierte Tyco / TOTAL WALTHER Ventilgruppen, Düsen, Tanks & Flaschenbatterien',
+          'Zertifizierte Johnson Controls / Tyco – TOTAL WALTHER Ventilgruppen, Düsen, Tanks & Flaschenbatterien',
           'Hochdruckfeste nahtlose Stahlrohrleitungen, Sammler und Rohrbefestigungen',
           'Ex-geschützte Industriemelder, Signalgeber und elektronische Löschsteuerzentralen',
           'Tamingerechte Baustellenabwicklung unter strenger Einhaltung aller Arbeitsschutzregeln',

@@ -2,7 +2,7 @@
   "site": {
     "name": "DEKA Teknik",
     "fullName": "Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti.",
-    "description": "Tyco/Fire&Security – TOTAL WALTHER (Deutschland) Offizieller Türkei-Distributor. Schlüsselfertige industrielle Brandbekämpfungs- und Brandmeldetechnik mit über 25 Jahren Erfahrung.",
+    "description": "Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Deutschland) Offizieller Türkei-Distributor. Schlüsselfertige industrielle Brandbekämpfungs- und Brandmeldetechnik mit über 25 Jahren Erfahrung.",
     "url": "https://dekateknik.com"
   },
   "nav": {
@@ -38,7 +38,7 @@
     "titlePrefix": "DEKA Teknik &",
     "titleHighlight": "TOTAL WALTHER",
     "titleSuffix": "Gemeinsame Engineering-Kompetenz",
-    "description": "Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti. entwickelt als offizieller Türkei-Distributor von Tyco/Fire&Security – TOTAL WALTHER (Deutschland) spezialisierte Brandbekämpfungs- und Brandmeldelösungen gemeinsam mit den erfahrenen Systemingenieuren von TOTAL WALTHER.",
+    "description": "Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti. entwickelt als offizieller Türkei-Distributor von Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Deutschland) spezialisierte Brandbekämpfungs- und Brandmeldelösungen gemeinsam mit den erfahrenen Systemingenieuren von TOTAL WALTHER.",
     "descriptionSecondary": "Mit über 25 Jahren Projekterfahrung realisieren wir ingenieurgeführte, schlüsselfertige Löschanlagen sowie vertragliche periodische Wartung, Funktionsprüfungen und praxisorientierte Brandschutzübungen.",
     "profileCta": "Unternehmensprofil ansehen",
     "pillars": {
@@ -57,11 +57,20 @@
     "titlePrefix": "Realer",
     "titleHighlight": "CO2-Flutungstest",
     "titleSuffix": "an einem Aluminium-Walzwerk",
-    "description": "Brennbare Walzöle in schnelllaufenden Aluminium-Walzwerken bergen ein hohes Brandrisiko. Nach TOTAL WALTHER Hydrauliknormen ausgelegte Mehrbereichs-CO2-Düsen fluten Walzgerüst, Dunstabzugshaube und Ölkeller gleichzeitig in Sekundenschnelle – völlig rückstandsfrei für empfindliche Anlagen.",
-    "point1": "Gleichzeitige Flutung von Walzgerüst, Haube und Ölkellern in Sekunden",
-    "point2": "Elektrisch nicht leitend und zu 100 % rückstandsfreie Löschwirkung",
-    "point3": "Reale Vollflutungs- und Steuerungsprüfung bei der Inbetriebnahme",
+    "description": "Brennbare Walzöle in schnelllaufenden Aluminium-Walzwerken bergen hohe Brandrisiken, die sich innerhalb von Sekunden ausbreiten können. Unsere nach TOTAL WALTHER-Engineering-Standards projektierten CO₂-Feuerlöschanlagen schützen die brandgefährdeten kritischen Bereiche im Walzprozess. Durch eine reale CO₂-Flutung bei der Inbetriebnahme werden Löschleistung und Automatisierungsfunktionen zuverlässig überprüft.",
+    "point1": "Effektive CO₂-Löschanwendung in den kritischen Bereichen der Walzlinie",
+    "point2": "Rückstandsfreies, sauberes Löschmittel",
+    "point3": "Überprüfung der Systemfunktionen durch reale Gasflutung",
     "cta": "Referenzprojekte ansehen",
+    "pressEyebrow": "Druck- & Verpackungsschutz",
+    "pressTitlePrefix": "Tiefdruck-Anlage",
+    "pressTitleHighlight": "Live-CO2-Flutungs-",
+    "pressTitleSuffix": "Prüfung im Werk",
+    "pressDescription": "Schnelllaufende Tiefdruckmaschinen mit lösemittelhaltigen Farben und Trockenhauben bergen extreme Brandrisiken. Unsere CO2-Einrichtungsschutzanlage flutet alle Druckwerke und Abluftkanäle gleichzeitig in Sekundenschnelle – völlig rückstandsfrei ohne Schäden an Walzen oder Elektronik.",
+    "pressPoint1": "Gleichzeitiger Schutz aller Druckwerke, Farbwannen und Trockenkanäle",
+    "pressPoint2": "Rückstandsfreie Löschung für schnellen Produktionswiederanlauf",
+    "pressPoint3": "Reale Gasflutungs- und Systemprüfung bei der Inbetriebnahme",
+    "pressCta": "Alle Anlagenvideos ansehen",
     "pauseVideo": "Video anhalten",
     "playVideo": "Video abspielen"
   },
@@ -104,7 +113,27 @@
     "pageTitle": "Fotos & Ausgeführte Anlagenbeispiele",
     "pageSubtitle": "Ausgewählte schlüsselfertig errichtete industrielle Brandbekämpfungs- und Steuerungsanlagen.",
     "metaTitle": "Referenzprojekte und Anlagenfotos",
-    "metaDesc": "Anlagenfotos von CO2-Farblagern, Druckmaschinenschutz, KOTIKA-Niederdrucktank, Bereichsventilen und CO2-Flaschenbatterien aus der Praxis."
+    "metaDesc": "Anlagenfotos und Videos von CO2-Farblagern, Druckmaschinenschutz, KOTIKA-Niederdrucktank, Bereichsventilen und CO2-Flaschenbatterien aus der Praxis."
+  },
+  "fieldVideos": {
+    "eyebrow": "Anlagenvideos",
+    "titlePrefix": "Praxiseinblicke &",
+    "titleHighlight": "Inbetriebnahme-Videos",
+    "subtitle": "Reale CO2-Flutungstests, gekühlte KOTIKA®-Tankräume und Hochdruck-Flaschenbatterien aus erfolgreich in Betrieb genommenen Industriewerken.",
+    "playLabel": "Video abspielen",
+    "pauseLabel": "Video anhalten",
+    "v1Category": "Live-Flutungstest",
+    "v1Title": "Windmöller & Hölscher Tiefdruckanlage — CO2-Flutungstest",
+    "v1Desc": "Realer CO2-Einrichtungsschutz-Flutungstest während der Inbetriebnahme an einer mehrstationigen Tiefdruckmaschine.",
+    "v2Category": "KOTIKA®-System",
+    "v2Title": "Gekühlter KOTIKA®-Niederdruck-CO2-Tank & Hauptventilstation",
+    "v2Desc": "Rundgang durch einen KOTIKA®-Tankraum mit digitaler Wiegeelektronik, Hauptabsperrventil und pneumatischen Bereichsventilen.",
+    "v3Category": "Hochdruck-CO2",
+    "v3Title": "TOTAL WALTHER Hochdruck-CO2-Flaschenbatterieraum",
+    "v3Desc": "Hochdruck-CO2-Flaschenbatterieanlage von TOTAL WALTHER / Johnson Controls zum kontinuierlichen Schutz industrieller Anlagen.",
+    "v4Category": "Druck & Verpackung",
+    "v4Title": "CO2-Verteilerleitungen & Düsen an einer Druck- und Kaschierlinie",
+    "v4Desc": "Rote CO2-Hauptlöschleitungen, speziell ausgelegte Löschdüsen sowie optisch-akustische Warngeber entlang einer laufenden Verpackungslinie."
   },
   "blogSection": {
     "eyebrow": "Technischer Blog & Leitfäden",

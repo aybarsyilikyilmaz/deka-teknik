@@ -60,9 +60,6 @@ export default async function ProjectsGallerySection({
                   className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-70"
                   aria-hidden="true"
                 />
-                <span className="absolute top-3.5 left-3.5 inline-flex items-center bg-industrial-950/80 backdrop-blur-sm text-white text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full border border-white/15">
-                  {item.category}
-                </span>
               </div>
 
               <div className="p-6 flex-1 flex flex-col min-w-0">

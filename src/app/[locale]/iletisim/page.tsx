@@ -11,6 +11,7 @@ import {
   ShieldCheck,
 } from 'lucide-react'
 import ContactForm from '@/components/sections/ContactForm'
+import PageHeader from '@/components/ui/PageHeader'
 import { getCompanyInfo, normalizeLocale } from '@/data/dekaData'
 import { buildBreadcrumbSchema, buildPageMetadata, ROUTE_PATHS } from '@/lib/seo'
 
@@ -80,22 +81,14 @@ export default async function ContactPage({ params: { locale } }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }}
       />
 
-      <section className="py-14 md:py-[4.5rem] md:pb-24 bg-white">
-        <div className="container-custom">
-          {/* Ortalanmış Sayfa Başlığı */}
-          <div className="flex flex-col items-center text-center mb-10 md:mb-14 px-4">
-            <h1 className="text-[1.9rem] md:text-[2.5rem] font-bold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
-              {t('title')}
-            </h1>
-            <div
-              className="w-[60px] h-[4px] bg-industrial-950 rounded-[2px] mt-[1.1rem]"
-              aria-hidden="true"
-            />
-            <p className="text-[#666666] max-w-[680px] mx-auto mt-4 text-sm sm:text-base font-medium tracking-wide uppercase">
-              {companyInfo.fullName}
-            </p>
-          </div>
+      <PageHeader
+        eyebrow={t('subtitle')}
+        title={t('title')}
+        subtitle={companyInfo.fullName}
+      />
 
+      <section className="py-12 md:py-16 md:pb-24 bg-white">
+        <div className="container-custom">
           {/* İletişim Satırları + Harita */}
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-8 lg:gap-10 items-stretch">
             <ul className="bg-white border border-[#ececec] rounded-[14px] divide-y divide-[#f0f0f0] flex flex-col justify-between">

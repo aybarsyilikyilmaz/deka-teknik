@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { unstable_setRequestLocale } from 'next-intl/server'
 import CTASection from '@/components/sections/CTASection'
+import PageHeader from '@/components/ui/PageHeader'
 import { Link } from '@/i18n/routing'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { AppLocale, getCompanyInfo, normalizeLocale } from '@/data/dekaData'
@@ -87,8 +88,8 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
         anchor: 'co2-gazli',
       },
       {
-        name: 'Micro Drop® Yüksek Basınçlı Su Sisi',
-        spec: '80 – 200 bar paslanmaz hat / <100 µm mikron damlacık çapı',
+        name: 'Micro Drop® Düşük Basınçlı Su Sisi',
+        spec: 'Düşük basınçlı özel Micro Drop® nozulları ile ince su sisi',
         application: 'Makine holleri, kablo galerileri, jeneratör ve türbin kabinleri',
         anchor: 'su-sisi',
       },
@@ -237,8 +238,8 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
         anchor: 'co2-gazli',
       },
       {
-        name: 'Micro Drop® High-Pressure Water Mist',
-        spec: '80 – 200 bar stainless steel network / <100 µm micron droplet spectrum',
+        name: 'Micro Drop® Low-Pressure Water Mist',
+        spec: 'Low-pressure fine water mist via specialized Micro Drop® nozzles',
         application: 'Machinery halls, cable galleries, generator & gas turbine enclosures',
         anchor: 'su-sisi',
       },
@@ -387,8 +388,8 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
         anchor: 'co2-gazli',
       },
       {
-        name: 'Micro Drop® Hochdruck-Wassernebel',
-        spec: '80 – 200 bar Edelstahlrohrnetz / <100 µm Mikrotropfenspektrum',
+        name: 'Micro Drop® Niederdruck-Wassernebel',
+        spec: 'Niederdruck-Feinsprühnebel über spezielle Micro Drop®-Düsen',
         application: 'Maschinenhallen, Kabelkanäle, Generator- und Gasturbinenkapseln',
         anchor: 'su-sisi',
       },
@@ -528,37 +529,29 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <section className="py-14 md:py-[4.5rem] md:pb-24 bg-white">
-        <div className="container-custom">
-          {/* Sayfa Başlığı */}
-          <div className="flex flex-col items-center text-center mb-10 md:mb-14 px-4">
-            <h1 className="text-[1.9rem] md:text-[2.5rem] font-bold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
-              {c.pageTitle}
-            </h1>
-            <div
-              className="w-[60px] h-[4px] bg-industrial-950 rounded-[2px] mt-[1.1rem]"
-              aria-hidden="true"
-            />
-            <p className="text-[#666666] max-w-[680px] mx-auto mt-4 text-base md:text-[1.05rem] leading-relaxed">
-              {c.pageSubtitle}
-            </p>
-
-            {/* Hızlı Bölüm Geçiş Çubuğu — Mobilde Yatay Kaydırılabilir */}
-            <nav
-              aria-label={c.navAria}
-              className="mt-7 w-full max-w-full overflow-x-auto scrollbar-hide flex sm:flex-wrap justify-start sm:justify-center gap-2 px-1 py-1"
+      <PageHeader
+        eyebrow="DEKA TEKNİK"
+        title={c.pageTitle}
+        subtitle={c.pageSubtitle}
+      >
+        <nav
+          aria-label={c.navAria}
+          className="w-full max-w-full overflow-x-auto scrollbar-hide flex sm:flex-wrap justify-start sm:justify-center gap-2 py-1"
+        >
+          {c.navItems.map((nav) => (
+            <a
+              key={nav.href}
+              href={nav.href}
+              className="flex-shrink-0 inline-flex items-center text-xs font-semibold text-industrial-800 bg-white hover:bg-brand-600 hover:text-white border border-gray-200 hover:border-brand-600 px-3.5 py-2 rounded-full transition-colors whitespace-nowrap"
             >
-              {c.navItems.map((nav) => (
-                <a
-                  key={nav.href}
-                  href={nav.href}
-                  className="flex-shrink-0 inline-flex items-center text-xs font-semibold text-industrial-800 bg-industrial-50 hover:bg-brand-600 hover:text-white border border-gray-200 hover:border-brand-600 px-3.5 py-2 rounded-full transition-colors whitespace-nowrap"
-                >
-                  {nav.label}
-                </a>
-              ))}
-            </nav>
-          </div>
+              {nav.label}
+            </a>
+          ))}
+        </nav>
+      </PageHeader>
+
+      <section className="py-12 md:py-16 md:pb-24 bg-white">
+        <div className="container-custom">
 
           {/* Numaralı Teknik & Kurumsal Bölümler */}
           <div className="max-w-[1080px] mx-auto border-t border-[#ececec]">

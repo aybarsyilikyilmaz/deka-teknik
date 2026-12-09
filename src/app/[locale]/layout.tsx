@@ -119,7 +119,7 @@ const organizationSchema = {
     height: 259,
   },
   description:
-    'Tyco/Fire&Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü. Endüstriyel yangın söndürme ve algılama sistemleri mühendisliği.',
+    'Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü. Endüstriyel yangın söndürme ve algılama sistemleri mühendisliği.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Cumhuriyet Mah. Gümüş Sk. 5/24',

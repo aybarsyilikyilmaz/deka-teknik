@@ -75,7 +75,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
         'İnsan bulunan hacimler ve su hassasiyeti olan ekipmanlar için sıfır çevresel etkili INERGEN ile minimum su tüketimli Micro Drop karşılaştırması.',
       number: '02',
       category: 'Sistem Tasarımı',
-      title: 'Micro Drop® Yüksek Basınçlı Su Sisi ve INERGEN® Temiz Gaz Sistemleri Nerelerde Kullanılır?',
+      title: 'Micro Drop® Düşük Basınçlı Su Sisi ve INERGEN® Temiz Gaz Sistemleri Nerelerde Kullanılır?',
       excerpt:
         'İnsan bulunan hacimler ve su hassasiyeti taşıyan kritik ekipmanlar için sıfır çevresel etkili INERGEN® ile minimum su tüketimli Micro Drop® teknolojisinin karşılaştırması.',
       publishedAt: '2026-11-08',
@@ -85,7 +85,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       iconKey: 'droplets',
       keyTakeaways: [
         'INERGEN® (%52 Azot, %40 Argon, %8 CO2), ozon tüketme (ODP=0) ve küresel ısınma (GWP=0) potansiyeli sıfır olan, insan bulunan hacimlerde güvenle kullanılabilen doğal gaz karışımıdır.',
-        'Micro Drop® yüksek basınçlı su sisi sistemleri suyu mikron boyutunda atomize ederek geleneksel sprinklerlere kıyasla çok daha az suyla yüksek soğutma ve oksijen seyreltme etkisi üretir.',
+        'Micro Drop® düşük basınçlı su sisi sistemleri suyu özel nozullarla ince damlacıklara ayırarak geleneksel sprinklerlere kıyasla çok daha az suyla yüksek soğutma ve oksijen seyreltme etkisi üretir.',
         'Hacim sızdırmazlığı yüksek veri merkezleri ve elektrik odaları için INERGEN®, açık veya yarı açık makina daireleri ve kablo galerileri için Micro Drop® öne çıkar.',
       ],
       sections: [
@@ -97,9 +97,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
           ],
         },
         {
-          heading: 'Micro Drop® Yüksek Basınçlı Su Sisi Teknolojisi',
+          heading: 'Micro Drop® Düşük Basınçlı Su Sisi Teknolojisi',
           paragraphs: [
-            'Klasik sulu sprinkler sistemlerinin aşırı su hasarı riski oluşturduğu veya yeterli su rezervinin bulunmadığı tesislerde TOTAL WALTHER Micro Drop® yüksek basınçlı su sisi teknolojisi devreye girer. Su yüksek basınç altında özel nozullardan mikron ölçeğinde damlacıklar halinde püskürtülerek toplam yüzey alanı katlanarak artırılır.',
+            'Klasik sulu sprinkler sistemlerinin aşırı su hasarı riski oluşturduğu veya yeterli su rezervinin bulunmadığı tesislerde TOTAL WALTHER Micro Drop® düşük basınçlı su sisi teknolojisi devreye girer. Su düşük basınç altında özel nozullardan ince damlacıklar halinde püskürtülerek toplam yüzey alanı katlanarak artırılır.',
             'Bu çok ince damlacıklar alev bölgesindeki ısıyı anında emerek buharlaşır; hem hızlı bir soğutma sağlar hem de oluşan su buharı yangın kaynağındaki oksijeni lokal olarak seyreltir. NFPA 750 normları doğrultusunda türbin muhafazaları, trafo odaları, kablo tünelleri ve üretim hatları çok küçük çaplı paslanmaz borular ve düşük su tüketimiyle korunabilir.',
           ],
         },
@@ -206,12 +206,12 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       slug: 'micro-drop-su-sisi-ve-inergen-temiz-gaz-sistemleri-karsilastirmasi',
       metaTitle: 'Micro Drop Water Mist or INERGEN?',
       metaDesc:
-        'Comparing zero-environmental-impact INERGEN inert gas with minimal-water Micro Drop high-pressure mist for occupied and water-sensitive areas.',
+        'Comparing zero-environmental-impact INERGEN inert gas with minimal-water Micro Drop low-pressure mist for occupied and water-sensitive areas.',
       number: '02',
       category: 'System Design',
-      title: 'Where to Deploy Micro Drop® High-Pressure Water Mist vs. INERGEN® Clean Agent Systems?',
+      title: 'Where to Deploy Micro Drop® Low-Pressure Water Mist vs. INERGEN® Clean Agent Systems?',
       excerpt:
-        'Comparing zero-environmental-impact INERGEN® inert gas and minimal-water-usage Micro Drop® high-pressure water mist for occupied spaces and water-sensitive equipment.',
+        'Comparing zero-environmental-impact INERGEN® inert gas and minimal-water-usage Micro Drop® low-pressure water mist for occupied spaces and water-sensitive equipment.',
       publishedAt: '2026-11-08',
       dateLabel: 'November 8, 2026',
       readTime: '6 min read',
@@ -219,7 +219,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       iconKey: 'droplets',
       keyTakeaways: [
         'INERGEN® (52% Nitrogen, 40% Argon, 8% CO2) has zero ozone depletion (ODP=0) and zero global warming potential (GWP=0), making it safe for occupied rooms.',
-        'Micro Drop® high-pressure water mist atomizes water to micron-scale droplets, delivering intense cooling and local inerting with a fraction of conventional sprinkler water.',
+        'Micro Drop® low-pressure water mist atomizes water through specialized nozzles into fine droplets, delivering intense cooling and local inerting with a fraction of conventional sprinkler water.',
         'INERGEN® excels in tight enclosures like data centers and switchgear rooms, while Micro Drop® shines in machinery halls, turbine enclosures, and cable tunnels.',
       ],
       sections: [
@@ -231,9 +231,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
           ],
         },
         {
-          heading: 'Micro Drop® High-Pressure Water Mist Technology',
+          heading: 'Micro Drop® Low-Pressure Water Mist Technology',
           paragraphs: [
-            'Where conventional water sprinklers pose unacceptable water-damage risks or water supply storage is constrained, TOTAL WALTHER Micro Drop® high-pressure water mist offers an ideal solution. Specialized nozzles atomize water at high pressure into micron-sized droplets, multiplying total heat-absorbing surface area.',
+            'Where conventional water sprinklers pose unacceptable water-damage risks or water supply storage is constrained, TOTAL WALTHER Micro Drop® low-pressure water mist offers an ideal solution. Specialized nozzles atomize water at low pressure into fine droplets, multiplying total heat-absorbing surface area.',
             'These fine droplets flash to steam inside the flame zone, rapidly cooling the fire while locally displacing oxygen at the seat of combustion. Engineered to NFPA 750 and VdS guidelines, turbine enclosures, transformer rooms, cable galleries, and production lines are protected using small-bore stainless steel tubing and minimal water.',
           ],
         },
@@ -340,12 +340,12 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       slug: 'micro-drop-su-sisi-ve-inergen-temiz-gaz-sistemleri-karsilastirmasi',
       metaTitle: 'Micro Drop Wassernebel oder INERGEN?',
       metaDesc:
-        'Vergleich zwischen umweltneutralem INERGEN-Inertgas und wassersparender Micro Drop-Hochdruck-Wassernebeltechnik für Räume mit Personen und Anlagen.',
+        'Vergleich zwischen umweltneutralem INERGEN-Inertgas und wassersparender Micro Drop-Niederdruck-Wassernebeltechnik für Räume mit Personen und Anlagen.',
       number: '02',
       category: 'Anlagenplanung',
-      title: 'Einsatzbereiche von Micro Drop® Hochdruck-Wassernebel und INERGEN® Inertgas-Löschanlagen',
+      title: 'Einsatzbereiche von Micro Drop® Niederdruck-Wassernebel und INERGEN® Inertgas-Löschanlagen',
       excerpt:
-        'Vergleich zwischen umweltneutralem INERGEN®-Inertgas und wassersparender Micro Drop®-Hochdruck-Wassernebeltechnik für personengefährdete Räume und sensible Anlagen.',
+        'Vergleich zwischen umweltneutralem INERGEN®-Inertgas und wassersparender Micro Drop®-Niederdruck-Wassernebeltechnik für personengefährdete Räume und sensible Anlagen.',
       publishedAt: '2026-11-08',
       dateLabel: '8. November 2026',
       readTime: '6 Min. Lesezeit',
@@ -353,7 +353,7 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
       iconKey: 'droplets',
       keyTakeaways: [
         'INERGEN® (52 % Stickstoff, 40 % Argon, 8 % CO2) besitzt kein Ozonabbau- (ODP=0) oder Treibhauspotenzial (GWP=0) und eignet sich ideal für besetzte Technikräume.',
-        'Micro Drop® Hochdruck-Wassernebel zerstäubt Wasser im Mikrometerbereich und erzielt mit minimalem Wassereinsatz maximale Kühl- und Inertisierungswirkung.',
+        'Micro Drop® Niederdruck-Wassernebel zerstäubt Wasser über Spezialdüsen in feine Tropfen und erzielt mit minimalem Wassereinsatz maximale Kühl- und Inertisierungswirkung.',
         'INERGEN® empfiehlt sich für dichte Server- und Schalträume, während Micro Drop® in Maschinenhallen, Turbinenkapseln und Kabelkanälen überzeugt.',
       ],
       sections: [
@@ -365,9 +365,9 @@ const BLOG_POSTS_BY_LOCALE: Record<AppLocale, BlogPost[]> = {
           ],
         },
         {
-          heading: 'Micro Drop® Hochdruck-Wassernebeltechnologie',
+          heading: 'Micro Drop® Niederdruck-Wassernebeltechnologie',
           paragraphs: [
-            'Wo klassische Sprinkleranlagen hohe Wasserschäden verursachen könnten oder begrenzte Löschwasservorräte vorliegen, bietet TOTAL WALTHER Micro Drop® die optimale Lösung. Unter hohem Druck erzeugen Spezialdüsen feinste Mikrotropfen mit enorm vergrößerter Wärmeaustauschfläche.',
+            'Wo klassische Sprinkleranlagen hohe Wasserschäden verursachen könnten oder begrenzte Löschwasservorräte vorliegen, bietet TOTAL WALTHER Micro Drop® Niederdruck-Wassernebel die optimale Lösung. Unter Niederdruck erzeugen Spezialdüsen feine Tropfen mit enorm vergrößerter Wärmeaustauschfläche.',
             'Die feinen Tropfen verdampfen unmittelbar in der Flammenzone, entziehen dem Brandherd schlagartig Wärme und verdrängen lokal den Sauerstoff. Gemäß VdS- und NFPA-750-Richtlinien lassen sich Turbinen, Transformatoren, Kabeltunnel und Fertigungslinien mit dünnwandigen Edelstahlrohren zuverlässig schützen.',
           ],
         },

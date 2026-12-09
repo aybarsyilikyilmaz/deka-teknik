@@ -32,7 +32,7 @@ const COMPANY_INFO_BY_LOCALE: Record<AppLocale, CompanyInfo> = {
     gsm2Href: 'tel:+905325721261',
     email: 'deka@dekateknik.com',
     emailHref: 'mailto:deka@dekateknik.com',
-    distributor: 'Tyco/Fire&Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü',
+    distributor: 'Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Almanya) Türkiye Distribütörü',
     motto: 'Müşteri memnuniyeti ve üretime katkı esastır.',
     experienceYears: '25+',
     domain: 'https://dekateknik.com',
@@ -47,7 +47,7 @@ const COMPANY_INFO_BY_LOCALE: Record<AppLocale, CompanyInfo> = {
     gsm2Href: 'tel:+905325721261',
     email: 'deka@dekateknik.com',
     emailHref: 'mailto:deka@dekateknik.com',
-    distributor: 'Tyco/Fire&Security – TOTAL WALTHER (Germany) Official Turkey Distributor',
+    distributor: 'Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Germany) Official Turkey Distributor',
     motto: 'Customer satisfaction and contribution to uninterrupted production are paramount.',
     experienceYears: '25+',
     domain: 'https://dekateknik.com',
@@ -62,7 +62,7 @@ const COMPANY_INFO_BY_LOCALE: Record<AppLocale, CompanyInfo> = {
     gsm2Href: 'tel:+905325721261',
     email: 'deka@dekateknik.com',
     emailHref: 'mailto:deka@dekateknik.com',
-    distributor: 'Tyco/Fire&Security – TOTAL WALTHER (Deutschland) Offizieller Türkei-Distributor',
+    distributor: 'Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Deutschland) Offizieller Türkei-Distributor',
     motto: 'Kundenzufriedenheit und der Beitrag zu einer unterbrechungsfreien Produktion stehen an erster Stelle.',
     experienceYears: '25+',
     domain: 'https://dekateknik.com',
@@ -101,7 +101,7 @@ const FIRE_SYSTEMS_BY_LOCALE: Record<AppLocale, FireSystemItem[]> = {
       tag: 'Su Sisi Teknolojisi',
       title: 'Su Sisi (Micro Drop®) Sistemleri',
       summary:
-        'Minimum su tüketimi ile maksimum soğutma ve oksijen seyreltme etkisi sağlayan yüksek basınçlı su sisi söndürme teknolojisi.',
+        'Minimum su tüketimi ile maksimum soğutma ve oksijen seyreltme etkisi sağlayan düşük basınçlı su sisi söndürme teknolojisi.',
     },
     {
       id: 'inergen',
@@ -159,7 +159,7 @@ const FIRE_SYSTEMS_BY_LOCALE: Record<AppLocale, FireSystemItem[]> = {
       tag: 'Water Mist',
       title: 'Water Mist (Micro Drop®) Systems',
       summary:
-        'High-pressure fine water mist technology delivering maximum heat absorption and local oxygen displacement with minimal water usage.',
+        'Low-pressure fine water mist technology delivering maximum heat absorption and local oxygen displacement with minimal water usage.',
     },
     {
       id: 'inergen',
@@ -217,7 +217,7 @@ const FIRE_SYSTEMS_BY_LOCALE: Record<AppLocale, FireSystemItem[]> = {
       tag: 'Wassernebel',
       title: 'Wassernebel-Löschanlagen (Micro Drop®)',
       summary:
-        'Hochdruck-Feinsprüh- und Wassernebeltechnik für maximale Kühlwirkung und lokale Sauerstoffverdrängung bei minimalem Wassereinsatz.',
+        'Niederdruck-Feinsprüh- und Wassernebeltechnik für maximale Kühlwirkung und lokale Sauerstoffverdrängung bei minimalem Wassereinsatz.',
     },
     {
       id: 'inergen',
@@ -297,7 +297,7 @@ const SERVICE_STEPS_BY_LOCALE: Record<AppLocale, ServiceStepItem[]> = {
     {
       step: '05',
       title: 'Malzeme ve Yedek Parça Temini',
-      description: 'Tyco/Fire&Security – TOTAL WALTHER onaylı sistem ekipmanları ve orijinal yedek parça tedariki.',
+      description: 'Johnson Controls / Tyco – TOTAL WALTHER onaylı sistem ekipmanları ve orijinal yedek parça tedariki.',
     },
     {
       step: '06',
@@ -349,7 +349,7 @@ const SERVICE_STEPS_BY_LOCALE: Record<AppLocale, ServiceStepItem[]> = {
     {
       step: '05',
       title: 'Certified Equipment & OEM Spare Parts Supply',
-      description: 'Supply of genuine Tyco/Fire&Security – TOTAL WALTHER approved valves, tanks, nozzles, and OEM spare parts.',
+      description: 'Supply of genuine Johnson Controls / Tyco – TOTAL WALTHER approved valves, tanks, nozzles, and OEM spare parts.',
     },
     {
       step: '06',
@@ -401,7 +401,7 @@ const SERVICE_STEPS_BY_LOCALE: Record<AppLocale, ServiceStepItem[]> = {
     {
       step: '05',
       title: 'Lieferung von Originalkomponenten & Ersatzteilen',
-      description: 'Beschaffung zertifizierter Tyco/Fire&Security – TOTAL WALTHER Systembauteile sowie originaler Ersatzteile.',
+      description: 'Beschaffung zertifizierter Johnson Controls / Tyco – TOTAL WALTHER Systembauteile sowie originaler Ersatzteile.',
     },
     {
       step: '06',

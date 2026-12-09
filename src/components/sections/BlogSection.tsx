@@ -73,9 +73,6 @@ export default async function BlogSection({ hideHeader = false }: BlogSectionPro
                   className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"
                   aria-hidden="true"
                 />
-                <span className="absolute top-3.5 left-3.5 inline-flex items-center bg-industrial-950/80 backdrop-blur-sm text-white text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full border border-white/15">
-                  {post.category}
-                </span>
               </Link>
 
               <div className="p-6 flex-1 flex flex-col min-w-0">

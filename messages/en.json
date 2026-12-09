@@ -2,7 +2,7 @@
   "site": {
     "name": "DEKA Teknik",
     "fullName": "Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti.",
-    "description": "Tyco/Fire&Security – TOTAL WALTHER (Germany) Official Turkey Distributor. Turnkey industrial fire suppression and detection engineering with over 25 years of experience.",
+    "description": "Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Germany) Official Turkey Distributor. Turnkey industrial fire suppression and detection engineering with over 25 years of experience.",
     "url": "https://dekateknik.com"
   },
   "nav": {
@@ -38,7 +38,7 @@
     "titlePrefix": "DEKA Teknik &",
     "titleHighlight": "TOTAL WALTHER",
     "titleSuffix": "Joint Engineering Strength",
-    "description": "Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti., as the official Turkey Distributor of Tyco/Fire&Security – TOTAL WALTHER (Germany), engineers specialized fire suppression and detection solutions jointly with TOTAL WALTHER's experienced fire and system engineers.",
+    "description": "Deka Teknik Mekanik ve Elektronik Sistemleri Taahhüt Tic. ve San. Ltd. Şti., as the official Turkey Distributor of Johnson Controls / Tyco Fire & Security – TOTAL WALTHER (Germany), engineers specialized fire suppression and detection solutions jointly with TOTAL WALTHER's experienced fire and system engineers.",
     "descriptionSecondary": "Backed by over 25 years of industrial track record, we deliver turnkey installations, contracted periodic maintenance, function testing, after-sales technical support, and hands-on fire drill training.",
     "profileCta": "Explore Corporate Profile",
     "pillars": {
@@ -57,11 +57,20 @@
     "titlePrefix": "Full-Scale",
     "titleHighlight": "CO2 Discharge Test",
     "titleSuffix": "on an Aluminum Rolling Mill",
-    "description": "Flammable rolling oils in high-speed aluminum rolling mills create severe, fast-spreading fire hazards. Engineered to TOTAL WALTHER hydraulic standards, our multi-zone CO2 nozzles simultaneously flood the mill stand, exhaust hood, and oil cellars—extinguishing fire within seconds with zero residue on precision equipment.",
-    "point1": "Simultaneous total-flooding of mill stand, exhaust hood, and oil cellars",
-    "point2": "Non-conductive, 100% residue-free clean extinguishing agent",
-    "point3": "Full-scale live discharge & release automation verification at commissioning",
+    "description": "Flammable rolling oils used in high-speed aluminum rolling mills create severe fire risks that can escalate within seconds. Engineered to TOTAL WALTHER standards, our CO₂ fire suppression systems protect critical fire-risk zones across the rolling process. Through live CO₂ discharge testing during commissioning, both extinguishing performance and automation functions are verified.",
+    "point1": "Effective CO₂ suppression across critical zones of the rolling line",
+    "point2": "Clean, residue-free extinguishing agent",
+    "point3": "Verification of system functions through live gas discharge",
     "cta": "Explore Field Projects",
+    "pressEyebrow": "Printing & Packaging Protection",
+    "pressTitlePrefix": "Rotogravure Printing Line",
+    "pressTitleHighlight": "Live CO2",
+    "pressTitleSuffix": "Discharge Test",
+    "pressDescription": "High-speed rotogravure presses running solvent-based inks and drying hoods carry severe flash-fire hazards. Our local-application CO2 discharge network simultaneously blankets all printing units and exhaust ducts—extinguishing fire within seconds with zero damage to cylinders or electronics.",
+    "pressPoint1": "Simultaneous protection across printing decks, ink pans, and drying hoods",
+    "pressPoint2": "Zero residue on rollers and precision electronics for rapid restart",
+    "pressPoint3": "Live gas discharge & system verification during commissioning",
+    "pressCta": "Watch All Field Videos",
     "pauseVideo": "Pause video",
     "playVideo": "Play video"
   },
@@ -104,7 +113,27 @@
     "pageTitle": "Project Photos & Field Installations",
     "pageSubtitle": "Representative industrial fire suppression and control systems engineered and commissioned turnkey by DEKA Teknik.",
     "metaTitle": "Field Projects & Installation Photos",
-    "metaDesc": "Field photos from paint store CO2, printing press protection, KOTIKA low-pressure tank, selector valve and CO2 cylinder bank installations."
+    "metaDesc": "Field photos and videos from paint store CO2, printing press protection, KOTIKA low-pressure tank, selector valve and CO2 cylinder bank installations."
+  },
+  "fieldVideos": {
+    "eyebrow": "Field Videos",
+    "titlePrefix": "Live Commissioning &",
+    "titleHighlight": "Installation Footage",
+    "subtitle": "Authentic CO2 discharge tests, refrigerated KOTIKA® bulk tank rooms, and high-pressure cylinder batteries recorded across commissioned industrial plants.",
+    "playLabel": "Play video",
+    "pauseLabel": "Pause video",
+    "v1Category": "Live Discharge Test",
+    "v1Title": "Windmöller & Hölscher Rotogravure Press CO2 Discharge Test",
+    "v1Desc": "Live local-application CO2 gas discharge commissioning test protecting a multi-station high-speed rotogravure printing press.",
+    "v2Category": "KOTIKA® System",
+    "v2Title": "Low-Pressure Refrigerated KOTIKA® CO2 Tank & Main Valve Station",
+    "v2Desc": "Walkthrough of a refrigerated KOTIKA® bulk CO2 storage tank equipped with digital weighing electronics, main isolation valve, and overhead selector valves.",
+    "v3Category": "High-Pressure CO2",
+    "v3Title": "TOTAL WALTHER High-Pressure CO2 Cylinder Battery Room",
+    "v3Desc": "High-pressure TOTAL WALTHER / Johnson Controls CO2 cylinder manifold installation protecting continuous industrial operations.",
+    "v4Category": "Printing & Packaging",
+    "v4Title": "Printing & Laminating Line Overhead CO2 Piping & Discharge Nozzles",
+    "v4Desc": "Custom overhead red CO2 distribution headers, local discharge nozzles, and optical/acoustic warning beacons along a live packaging press."
   },
   "blogSection": {
     "eyebrow": "Technical Blog & Guides",

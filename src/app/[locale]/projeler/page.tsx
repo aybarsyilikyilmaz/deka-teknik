@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server'
 import ProjectsGallerySection from '@/components/sections/ProjectsGallerySection'
+import FieldVideosSection, { type FieldVideoCardItem } from '@/components/sections/FieldVideosSection'
 import CTASection from '@/components/sections/CTASection'
+import PageHeader from '@/components/ui/PageHeader'
 import { normalizeLocale } from '@/data/dekaData'
 import { buildBreadcrumbSchema, buildPageMetadata, ROUTE_PATHS } from '@/lib/seo'
 
@@ -21,9 +23,49 @@ export default async function ProjectsPage({ params: { locale } }: Props) {
   unstable_setRequestLocale(locale)
   const loc = normalizeLocale(locale)
   const t = await getTranslations({ locale, namespace: 'projectsSection' })
+  const tv = await getTranslations({ locale, namespace: 'fieldVideos' })
   const breadcrumbSchema = buildBreadcrumbSchema(loc, [
     { name: t('pageTitle'), path: ROUTE_PATHS.projects[loc] },
   ])
+
+  const fieldVideos: FieldVideoCardItem[] = [
+    {
+      id: 'press-discharge',
+      category: tv('v1Category'),
+      duration: '0:30',
+      title: tv('v1Title'),
+      description: tv('v1Desc'),
+      src: '/videos/field-press-discharge.mp4',
+      poster: '/images/videos/field-press-discharge.webp',
+    },
+    {
+      id: 'kotika-tank',
+      category: tv('v2Category'),
+      duration: '0:21',
+      title: tv('v2Title'),
+      description: tv('v2Desc'),
+      src: '/videos/field-kotika-tank.mp4',
+      poster: '/images/videos/field-kotika-tank.webp',
+    },
+    {
+      id: 'co2-battery',
+      category: tv('v3Category'),
+      duration: '0:15',
+      title: tv('v3Title'),
+      description: tv('v3Desc'),
+      src: '/videos/field-co2-battery.mp4',
+      poster: '/images/videos/field-co2-battery.webp',
+    },
+    {
+      id: 'press-piping',
+      category: tv('v4Category'),
+      duration: '0:21',
+      title: tv('v4Title'),
+      description: tv('v4Desc'),
+      src: '/videos/field-press-piping.mp4',
+      poster: '/images/videos/field-press-piping.webp',
+    },
+  ]
 
   return (
     <div className="bg-white pt-[75px]">
@@ -31,23 +73,23 @@ export default async function ProjectsPage({ params: { locale } }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <section className="pt-14 pb-10 md:pt-[4.5rem] md:pb-12 bg-white">
-        <div className="container-custom">
-          <div className="flex flex-col items-center text-center px-4">
-            <h1 className="text-[1.9rem] md:text-[2.5rem] font-bold font-display uppercase tracking-[-0.03em] text-brand-600 leading-[1.15]">
-              {t('pageTitle')}
-            </h1>
-            <div
-              className="w-[60px] h-[4px] bg-industrial-950 rounded-[2px] mt-[1.1rem]"
-              aria-hidden="true"
-            />
-            <p className="text-[#666666] max-w-[680px] mx-auto mt-4 text-base md:text-[1.05rem] leading-relaxed">
-              {t('pageSubtitle')}
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHeader
+        eyebrow={t('pageBadge')}
+        title={t('titlePrefix')}
+        titleHighlight={t('titleHighlight')}
+        subtitle={t('pageSubtitle')}
+      />
 
+      <FieldVideosSection
+        eyebrow={tv('eyebrow')}
+        titlePrefix={tv('titlePrefix')}
+        titleHighlight={tv('titleHighlight')}
+        subtitle={tv('subtitle')}
+        playLabel={tv('playLabel')}
+        pauseLabel={tv('pauseLabel')}
+        videos={fieldVideos}
+        hideHeader
+      />
       <ProjectsGallerySection hideHeader />
       <CTASection />
     </div>
