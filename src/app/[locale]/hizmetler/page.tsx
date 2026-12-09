@@ -81,7 +81,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
           'Uygulamaya esas 2D/3D mekanik borulama ve izometrik vana istasyonu projeleri',
           'Adresli algılama, acil durdurma (interlock) ve elektrik otomasyon senaryoları',
         ],
-        standards: ['TS EN 15004', 'NFPA 12 / 2001', 'VdS Normları', 'Yangın Yönetmeliği'],
+        standards: [],
       },
       {
         number: '02',
@@ -130,12 +130,12 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
           'Yangın algılama ve söndürme kontrol panelinde ölçüm cihazıyla periyodik bakım yapan uzman teknisyen',
         icon: ShieldCheck,
         deliverables: [
-          'Yıllık ve 3/6 aylık kontratlı periyodik bakım, kalibrasyon ve resmi test raporlaması',
+          'Yıllık ve 4/6 aylık kontratlı periyodik bakım, kalibrasyon ve resmi test raporlaması',
           'İşletme ve İSG ekiplerine yönelik teorik sistem eğitimi ve sahada tatbikatlı eğitim',
-          'Boşalan sistemler için hızlı CO2 / INERGEN® gaz dolumu ve orijinal yedek parça desteği',
+          'Orijinal yedek parça tedariki ve sistem bileşeni desteği',
           'Arıza ve acil durumlarda deneyimli mühendis kadromuzla hızlı saha servisi',
         ],
-        standards: ['Kontratlı Periyodik Bakım', 'Tatbikatlı Personel Eğitimi', 'Hızlı Gaz Dolumu', '7/24 Teknik Destek'],
+        standards: ['Kontratlı Periyodik Bakım', 'Tatbikatlı Personel Eğitimi', 'Orijinal Yedek Parça'],
       },
     ],
   },
@@ -173,7 +173,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
           '2D/3D isometric piping layouts and multi-zone selector valve station drawings',
           'Addressable detection, cross-zone logic & emergency process interlock matrices',
         ],
-        standards: ['EN 15004', 'NFPA 12 / 2001', 'VdS Guidelines', 'National Fire Code'],
+        standards: [],
       },
       {
         number: '02',
@@ -216,18 +216,18 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
         imageBadge: 'Periodic Maintenance & Drill Training',
         title: 'Contracted Periodic Maintenance, Live Drill Training & 24/7 Service',
         description:
-          'Split-second emergency readiness depends on disciplined preventive maintenance. Under contracted quarterly/semi-annual and annual schedules, we perform ultrasonic/load-cell cylinder checks, detector calibration, and selector valve servicing—paired with hands-on emergency drills for plant staff.',
+          'Split-second emergency readiness depends on disciplined preventive maintenance. Under contracted 4/6-month and annual schedules, we perform ultrasonic/load-cell cylinder checks, detector calibration, and selector valve servicing—paired with hands-on emergency drills for plant staff.',
         image: '/images/services/service-maintenance.jpg',
         imageAlt:
           'Specialist technician performing periodic maintenance on a fire detection and suppression panel',
         icon: ShieldCheck,
         deliverables: [
-          'Quarterly, semi-annual & annual contracted maintenance and certified test reports',
+          '4/6-month & annual contracted maintenance and certified test reports',
           'Theoretical operator training and live scenario fire drills for HSE & plant teams',
-          'Rapid CO2 / INERGEN® gas refilling and genuine OEM spare parts stock',
+          'Genuine OEM spare parts supply and system component support',
           '24/7 rapid field troubleshooting and emergency engineering support',
         ],
-        standards: ['Contracted Maintenance', 'Live Staff Drill Training', 'Rapid Gas Refilling', '24/7 Technical Support'],
+        standards: ['Contracted Maintenance', 'Live Staff Drill Training', 'Genuine OEM Parts'],
       },
     ],
   },
@@ -265,7 +265,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
           '2D/3D-Rohrleitungsisometrien und Detailpläne für Bereichsventilstationen',
           'Adressierbare Brandmeldekonzepte, Zweimelder-Logik & Prozessabschaltungen (Interlock)',
         ],
-        standards: ['DIN EN 15004', 'NFPA 12 / 2001', 'VdS-Richtlinien', 'Brandschutzvorschriften'],
+        standards: [],
       },
       {
         number: '02',
@@ -314,12 +314,12 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
           'Servicetechniker bei der periodischen Prüfung einer Brandmelde- und Löschsteuerzentrale',
         icon: ShieldCheck,
         deliverables: [
-          'Viertel-, halb- und ganzjährige Wartung inkl. Kalibrierung & Prüfprotokollen',
+          '4-/6-monatige und jährliche Wartung inkl. Kalibrierung & Prüfprotokollen',
           'Theoretische Einweisung und praktische Löschübungen für Betriebs- & HSE-Teams',
-          'Schnelle CO2- / INERGEN®-Wiederbefüllung sowie Original-Ersatzteilhaltung',
+          'Original-Ersatzteilversorgung und Systemkomponenten-Support',
           '24/7-Störungsdienst und kurzfristiger Vor-Ort-Einsatz durch erfahrene Ingenieure',
         ],
-        standards: ['Wartungsverträge', 'Praxisschulungen', 'Schnelle Gasfüllung', '24/7-Techniksupport'],
+        standards: ['Wartungsverträge', 'Praxisschulungen', 'Original-Ersatzteile'],
       },
     ],
   },
@@ -515,16 +515,18 @@ export default async function ServicesPage({ params: { locale: rawLocale } }: Pr
                       ))}
                     </ul>
 
-                    <div className="flex flex-wrap items-center gap-2 mt-7 pt-6 border-t border-gray-100">
-                      {pillar.standards.map((std) => (
-                        <span
-                          key={std}
-                          className="text-xs font-semibold text-industrial-700 bg-industrial-50 border border-gray-200/90 px-3 py-1.5 rounded-full"
-                        >
-                          {std}
-                        </span>
-                      ))}
-                    </div>
+                    {pillar.standards.length > 0 && (
+                      <div className="flex flex-wrap items-center gap-2 mt-7 pt-6 border-t border-gray-100">
+                        {pillar.standards.map((std) => (
+                          <span
+                            key={std}
+                            className="text-xs font-semibold text-industrial-700 bg-industrial-50 border border-gray-200/90 px-3 py-1.5 rounded-full"
+                          >
+                            {std}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </article>
               )

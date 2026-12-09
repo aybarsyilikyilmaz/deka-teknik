@@ -322,7 +322,7 @@ const SERVICE_STEPS_BY_LOCALE: Record<AppLocale, ServiceStepItem[]> = {
     {
       step: '10',
       title: 'Satış Sonrası Servis',
-      description: 'Kesintisiz teknik destek, acil müdahale, gaz dolumu ve uzun ömürlü sistem güvencesi.',
+      description: 'Kesintisiz teknik destek, acil müdahale, orijinal yedek parça ve uzun ömürlü sistem güvencesi.',
     },
   ],
   en: [
@@ -374,7 +374,7 @@ const SERVICE_STEPS_BY_LOCALE: Record<AppLocale, ServiceStepItem[]> = {
     {
       step: '10',
       title: '24/7 After-Sales Technical Service',
-      description: 'Continuous technical support, rapid emergency response, gas refilling, and long-term system lifecycle assurance.',
+      description: 'Continuous technical support, rapid emergency response, genuine OEM spare parts, and long-term system lifecycle assurance.',
     },
   ],
   de: [
@@ -426,7 +426,7 @@ const SERVICE_STEPS_BY_LOCALE: Record<AppLocale, ServiceStepItem[]> = {
     {
       step: '10',
       title: 'Technischer Kundendienst & After-Sales-Service',
-      description: 'Zuverlässiger technischer Support, Störungsdienst, schnelle Gaswiederbefüllung und langfristige Betriebssicherheit.',
+      description: 'Zuverlässiger technischer Support, Störungsdienst, Original-Ersatzteile und langfristige Betriebssicherheit.',
     },
   ],
 }
@@ -486,7 +486,7 @@ export const REFERENCES: ReferenceItem[] = [
   { company: 'Eczacıbaşı Yapı Gereçleri / Vitra Küvet', location: 'Şekerpınar / Gebze', sector: 'Yapı Gereçleri' },
   { company: 'İspak Esnek Ambalaj San. A.Ş.', location: 'İzmit', sector: 'Ambalaj & Baskı' },
   { company: 'Assan Alüminyum A.Ş.', location: 'Dilovası / Gebze', sector: 'Alüminyum & Metal' },
-  { company: 'Lidersan Sağlık ve Gıda Ürünleri A.Ş.', location: 'Gaziantep', sector: 'Sağlık & Gıda' },
+  { company: 'Lidersan Ambalaj (Lider Flexible)', location: 'Gaziantep', sector: 'Ambalaj & Baskı' },
   { company: 'Almesan Alüminyum A.Ş.', location: 'Kartepe / İzmit', sector: 'Alüminyum & Metal' },
   { company: 'Ecoplast Plastik Ambalaj A.Ş.', location: 'Mustafakemalpaşa / Bursa', sector: 'Ambalaj & Plastik' },
   { company: 'Saray Alüminyum A.Ş.', location: 'Çerkezköy / Tekirdağ', sector: 'Alüminyum & Metal' },

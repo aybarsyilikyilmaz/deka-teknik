@@ -234,7 +234,7 @@ export default function FieldVideosSection({
         </div>
 
         {/* Alt Bölüm Seçici Şerit */}
-        <div className="mt-5 grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
+        <div className="mt-5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4">
           {videos.map((item, idx) => {
             const isSelected = idx === activeIndex
             return (
@@ -253,9 +253,9 @@ export default function FieldVideosSection({
                   />
                 </div>
 
-                <div className="flex flex-col sm:flex-row items-start gap-2 sm:gap-3">
+                <div className="flex flex-col items-start gap-2">
                   <div
-                    className={`relative w-full sm:w-24 aspect-video shrink-0 rounded-lg overflow-hidden bg-industrial-900 transition-opacity duration-200 ${
+                    className={`relative w-full aspect-video shrink-0 rounded-lg overflow-hidden bg-industrial-900 transition-opacity duration-200 ${
                       isSelected ? 'opacity-100 shadow-md' : 'opacity-65 group-hover:opacity-100'
                     }`}
                   >
@@ -268,7 +268,7 @@ export default function FieldVideosSection({
                     />
                   </div>
 
-                  <div className="min-w-0 flex-1 w-full">
+                  <div className="min-w-0 w-full">
                     <span
                       className={`block text-[11px] font-mono font-semibold mb-0.5 ${
                         isSelected ? 'text-brand-600' : 'text-gray-400'

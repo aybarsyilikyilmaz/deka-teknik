@@ -30,6 +30,15 @@ export default async function ProjectsPage({ params: { locale } }: Props) {
 
   const fieldVideos: FieldVideoCardItem[] = [
     {
+      id: 'aluminum-rolling-mill',
+      category: tv('v0Category'),
+      duration: '0:39',
+      title: tv('v0Title'),
+      description: tv('v0Desc'),
+      src: '/videos/sondurme-test.mp4',
+      poster: '/images/sondurme-poster.webp',
+    },
+    {
       id: 'press-discharge',
       category: tv('v1Category'),
       duration: '0:30',

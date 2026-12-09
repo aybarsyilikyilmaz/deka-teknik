@@ -6,7 +6,6 @@ import SystemsSection from '@/components/sections/SystemsSection'
 import ServicesSection from '@/components/sections/ServicesSection'
 import ReferencesSection from '@/components/sections/ReferencesSection'
 import ProjectsGallerySection from '@/components/sections/ProjectsGallerySection'
-import BlogSection from '@/components/sections/BlogSection'
 import CTASection from '@/components/sections/CTASection'
 import type { Metadata } from 'next'
 import { getCompanyInfo, getFireSystems } from '@/data/dekaData'
@@ -93,9 +92,6 @@ export default async function HomePage({ params: { locale } }: Props) {
       </div>
       <div className="cv-auto">
         <ProjectsGallerySection />
-      </div>
-      <div className="cv-auto">
-        <BlogSection />
       </div>
       <CTASection />
     </>

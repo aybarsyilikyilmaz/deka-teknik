@@ -27,7 +27,7 @@ const FEATURED_LOGOS = [
   { name: 'BSH Ev Aletleri A.Ş.', src: '/images/references/bsh.svg?v=2', sizeClass: 'h-[28px] max-w-[125px]' },
   { name: 'Bufer-Legrand Elektrik A.Ş.', src: '/images/references/legrand.svg?v=2', sizeClass: 'h-[26px] max-w-[125px]' },
   { name: 'Eczacıbaşı / VitrA', src: '/images/references/vitra.svg?v=2', sizeClass: 'h-[24px] max-w-[115px]' },
-  { name: 'Lidersan Sağlık ve Gıda Ürünleri A.Ş.', src: '/images/references/lidersan.png?v=2', sizeClass: 'h-[26px] max-w-[135px]' },
+  { name: 'Lider Flexible Ambalaj', src: '/images/references/lidersan.png?v=3', sizeClass: 'h-12 sm:h-14 max-w-[140px]' },
   { name: 'Saray Alüminyum A.Ş.', src: '/images/references/saray.svg?v=2', sizeClass: 'h-[22px] max-w-[130px]' },
 ]
 
@@ -85,7 +85,7 @@ export default async function ReferencesSection({
                 height={48}
                 loading="lazy"
                 decoding="async"
-                className={`${logo.sizeClass} max-w-full w-auto object-contain transition-transform duration-300 group-hover:scale-105`}
+                className={`${logo.sizeClass} max-h-full max-w-full w-auto object-contain transition-transform duration-300 group-hover:scale-105`}
               />
             </div>
           ))}

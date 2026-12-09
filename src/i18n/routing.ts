@@ -32,16 +32,6 @@ export const routing = defineRouting({
       en: '/projects',
       de: '/projekte',
     },
-    '/blog': {
-      tr: '/blog',
-      en: '/blog',
-      de: '/blog',
-    },
-    '/blog/[slug]': {
-      tr: '/blog/[slug]',
-      en: '/blog/[slug]',
-      de: '/blog/[slug]',
-    },
     '/iletisim': {
       tr: '/iletisim',
       en: '/contact',

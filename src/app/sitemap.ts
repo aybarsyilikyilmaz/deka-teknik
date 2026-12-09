@@ -1,5 +1,4 @@
 import { MetadataRoute } from 'next'
-import { BLOG_POSTS } from '@/data/blogData'
 
 interface LocalizedRoute {
   tr: string
@@ -21,14 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { tr: '/hizmetler', en: '/en/services', de: '/de/leistungen', priority: 0.9, changeFrequency: 'weekly' },
     { tr: '/referanslar', en: '/en/references', de: '/de/referenzen', priority: 0.8, changeFrequency: 'monthly' },
     { tr: '/projeler', en: '/en/projects', de: '/de/projekte', priority: 0.8, changeFrequency: 'monthly' },
-    { tr: '/blog', en: '/en/blog', de: '/de/blog', priority: 0.8, changeFrequency: 'weekly' },
-    ...BLOG_POSTS.map((post) => ({
-      tr: `/blog/${post.slug}`,
-      en: `/en/blog/${post.slug}`,
-      de: `/de/blog/${post.slug}`,
-      priority: 0.7,
-      changeFrequency: 'monthly' as const,
-    })),
     { tr: '/iletisim', en: '/en/contact', de: '/de/kontakt', priority: 0.7, changeFrequency: 'monthly' },
   ]
 

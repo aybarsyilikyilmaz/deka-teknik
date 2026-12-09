@@ -10,7 +10,6 @@ export const ROUTE_PATHS = {
   services: { tr: '/hizmetler', en: '/en/services', de: '/de/leistungen' },
   references: { tr: '/referanslar', en: '/en/references', de: '/de/referenzen' },
   projects: { tr: '/projeler', en: '/en/projects', de: '/de/projekte' },
-  blog: { tr: '/blog', en: '/en/blog', de: '/de/blog' },
   contact: { tr: '/iletisim', en: '/en/contact', de: '/de/kontakt' },
 } as const
 

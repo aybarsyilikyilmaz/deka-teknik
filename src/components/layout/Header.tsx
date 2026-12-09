@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect, useRef } from 'react'
-import { useParams, usePathname as useNextPathname } from 'next/navigation'
+import { usePathname as useNextPathname } from 'next/navigation'
 import { useTranslations, useLocale } from 'next-intl'
 import { Link, usePathname } from '@/i18n/routing'
 import { Menu, X, ChevronDown, ArrowRight, Check } from 'lucide-react'
@@ -70,7 +70,6 @@ type NavHref =
   | '/hizmetler'
   | '/referanslar'
   | '/projeler'
-  | '/blog'
   | '/iletisim'
 
 type NavLink = { href: NavHref; label: string }
@@ -116,13 +115,7 @@ export default function Header() {
   const locale = useLocale() as 'tr' | 'en' | 'de'
   const pathname = usePathname()
   const rawPathname = useNextPathname() || ''
-  const params = useParams()
-  const langHref =
-    pathname === '/blog/[slug]'
-      ? typeof params?.slug === 'string'
-        ? { pathname: '/blog/[slug]' as const, params: { slug: params.slug } }
-        : ('/blog' as const)
-      : pathname
+  const langHref = pathname
 
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
@@ -209,7 +202,6 @@ export default function Header() {
         { href: '/hakkimizda', label: t('about') },
         { href: '/referanslar', label: t('references') },
         { href: '/projeler', label: t('projects') },
-        { href: '/blog', label: t('blog') },
       ],
     },
   ]
@@ -227,9 +219,7 @@ export default function Header() {
     pathname === '/hizmetler' ||
     normalizedRaw === '/hizmetler' ||
     normalizedRaw === '/services' ||
-    normalizedRaw === '/leistungen' ||
-    pathname === '/blog/[slug]' ||
-    normalizedRaw.startsWith('/blog/')
+    normalizedRaw === '/leistungen'
 
   const isSolid = isScrolled || isMenuOpen || !hasDarkHero
   const logoSize = isSolid ? 'h-9 sm:h-10 lg:h-[44px]' : 'h-10 sm:h-11 lg:h-[52px]'

@@ -30,7 +30,6 @@ export default async function Footer() {
     { label: t('nav.services'), href: '/hizmetler' as const },
     { label: t('nav.references'), href: '/referanslar' as const },
     { label: t('nav.projects'), href: '/projeler' as const },
-    { label: 'Blog', href: '/blog' as const },
     { label: t('nav.contact'), href: '/iletisim' as const },
   ]
 
