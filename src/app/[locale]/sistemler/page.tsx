@@ -571,22 +571,6 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
                     ))}
                   </ul>
 
-                  <div className="mt-7 pt-6 border-t border-gray-200">
-                    <p className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">
-                      {c.areasHeading}
-                    </p>
-                    <div className="flex flex-wrap gap-2">
-                      {sys.areas.map((area) => (
-                        <span
-                          key={area}
-                          className="text-xs font-semibold text-industrial-700 bg-white border border-gray-200 px-3 py-1.5 rounded-full"
-                        >
-                          {area}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-
                   <Link
                     href={{ pathname: '/iletisim', query: { system: sys.id }, hash: 'teklif-formu' }}
                     className="group inline-flex items-center gap-2 mt-7 text-sm font-semibold text-brand-600 hover:text-brand-700"

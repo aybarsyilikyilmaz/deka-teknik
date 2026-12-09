@@ -655,10 +655,6 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                         <div className="text-xs sm:text-sm font-medium text-brand-700">
                           {row.spec}
                         </div>
-                        <div className="text-xs sm:text-sm text-[#555555]">
-                          <span className="font-semibold text-gray-600">{c.applicationLabel}</span>{' '}
-                          {row.application}
-                        </div>
                       </div>
 
                       <Link
