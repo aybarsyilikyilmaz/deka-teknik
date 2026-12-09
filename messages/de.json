@@ -79,7 +79,7 @@
     "titleHighlight": "Engineering- & Wartungs-",
     "titleSuffix": "Prozess",
     "subtitle": "Von der Vor-Ort-Brandrisikoanalyse über die Inbetriebnahme und Löschübungen bis zum technischen Kundendienst steuern wir alle Phasen unter einem Dach.",
-    "cta": "Begehung & Planung anfragen",
+    "cta": "Projekt & Angebot anfragen",
     "phase1": "PHASE 01 — RISIKOANALYSE & PROJEKTIERUNG",
     "phase2": "PHASE 02 — MONTAGE, SCHULUNG & SERVICE"
   },
@@ -162,7 +162,7 @@
     "areaPlaceholder": "z. B. Lackierkabine, Druckmaschine, Trafo-/Schaltraum, ca. m² oder m³",
     "message": "Projekt- / Anlagendetails",
     "messagePlaceholder": "Kurze Angaben zum Standort, den zu schützenden Anlagen/Räumen oder Ihrem Wartungswunsch...",
-    "send": "Besichtigungs- / Angebotsanfrage senden",
+    "send": "Angebotsanfrage senden",
     "sending": "Wird gespeichert...",
     "errName": "Bitte geben Sie Ihren Vor- und Nachnamen ein.",
     "errEmail": "Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.",
@@ -184,8 +184,8 @@
     "newRequestBtn": "Neue Anfrage",
     "waIntro": "Guten Tag an das DEKA Teknik Ingenieurteam,\n\nnachfolgend meine über die Website erstellte Projekt-/Angebotsanfrage:",
     "mailSubjectPrefix": "Projekt- & Angebotsanfrage",
-    "metaTitle": "Kontakt — Besichtigung und Angebot",
-    "metaDesc": "Brandrisikoanalyse, Besichtigung oder Angebot anfragen. Adresse von DEKA Teknik in Çayırova/Kocaeli, Projekt-Telefonnummern und E-Mail."
+    "metaTitle": "Kontakt — Projekt- & Angebotsanfrage",
+    "metaDesc": "Brandrisikoanalyse oder schlüsselfertiges Angebot anfragen. Adresse von DEKA Teknik in Çayırova/Kocaeli, Projekt-Telefonnummern und E-Mail."
   },
   "footer": {
     "systemsHeading": "Systeme / Produkte",
@@ -194,7 +194,7 @@
     "developedBy": "entwickelt von"
   },
   "cta": {
-    "eyebrow": "Vor-Ort-Begehung & Engineering",
+    "eyebrow": "Projekt- & Engineering-Support",
     "titlePrefix": "Planen Sie normgerechten",
     "titleHighlight": "Brandschutz",
     "titleSuffix": "für Ihr Werk",

@@ -148,7 +148,7 @@
 
   .hero-viewport {
     min-height: 100vh;
-    min-height: 100dvh;
+    min-height: 100lvh;
   }
 
   /* Minimal ve akıcı hero açılış animasyonları (yalnızca hareket izni açıkken) */

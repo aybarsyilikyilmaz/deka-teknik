@@ -58,7 +58,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
     heroTitleSuffix: 'Yangın Söndürme Hizmetleri',
     heroSubtitle:
       '25 yılı aşkın saha deneyimimiz ve TOTAL WALTHER (Almanya) Türkiye distribütörlüğümüzle; risk analizinden hidrolik hesaba, montajdan kontratlı periyodik bakıma kadar tüm süreçleri tek merkezden yönetiyoruz.',
-    heroCta: 'Ücretsiz Keşif & Teklif Al',
+    heroCta: 'Teklif Al',
     introTitlePrefix: 'Üretiminizi Kesintiye Uğratmayan',
     introTitleHighlight: 'Bütüncül Mühendislik',
     introTitleSuffix: 'Hizmetleri',
@@ -67,7 +67,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
     pillars: [
       {
         number: '01',
-        imageBadge: 'Saha Keşfi & Hidrolik Hesap',
+        imageBadge: 'Risk Analizi & Hidrolik Hesap',
         title: 'Sahada Yangın Risk Analizi, Hidrolik Hesap ve Projelendirme',
         description:
           'Her endüstriyel tesisin yanıcı yükü, üretim hızı ve mimari hacmi birbirinden farklıdır. Mühendislik ekibimiz sahada yerinde risk analizi gerçekleştirerek boya kabinleri, baskı hatları, haddehaneler, solvent depoları ve elektrik odaları için en doğru söndürme ajanını belirler; TOTAL WALTHER (Almanya) normlarında bilgisayar destekli gaz/su hidrolik hesaplarını ve uygulama projelerini hazırlar.',
@@ -150,7 +150,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
     heroTitleSuffix: 'Services for Your Facility',
     heroSubtitle:
       'With over 25 years of industrial field experience and our official TOTAL WALTHER (Germany) Turkey distributorship, we manage risk analysis, hydraulic calculation, turnkey installation, and periodic maintenance from a single hub.',
-    heroCta: 'Request Free Survey & Quote',
+    heroCta: 'Request Quote',
     introTitlePrefix: 'Integrated Engineering Services Built for',
     introTitleHighlight: 'Zero Unplanned Downtime',
     introTitleSuffix: '',
@@ -159,7 +159,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
     pillars: [
       {
         number: '01',
-        imageBadge: 'Site Survey & Hydraulic Modeling',
+        imageBadge: 'Risk Analysis & Hydraulic Modeling',
         title: 'On-Site Fire Risk Analysis, Hydraulic Calculation & CAD Design',
         description:
           'Every industrial plant presents unique fire loads, web speeds, and enclosure geometries. Our engineers inspect hazards on-site across paint booths, printing lines, rolling mills, solvent stores, and switchgear rooms—selecting the optimal agent and producing TOTAL WALTHER computer-aided hydraulic models and fabrication drawings.',
@@ -168,7 +168,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
           'Industrial electrical and automation room with overhead red fire suppression piping and hydraulic schematics',
         icon: ClipboardCheck,
         deliverables: [
-          'Fire load, flashpoint, ventilation, and hazard classification survey',
+          'Fire load, flashpoint, ventilation, and hazard classification analysis',
           'Computer-aided two-phase CO2, INERGEN®, water mist & foam flow calculations',
           '2D/3D isometric piping layouts and multi-zone selector valve station drawings',
           'Addressable detection, cross-zone logic & emergency process interlock matrices',
@@ -242,7 +242,7 @@ const CONTENT: Record<AppLocale, ServicesPageContent> = {
     heroTitleSuffix: 'für Ihr Werk',
     heroSubtitle:
       'Mit über 25 Jahren Praxiserfahrung und als offizieller Türkei-Distributor von TOTAL WALTHER (Deutschland) steuern wir Risikoanalyse, Hydraulikberechnung, Montage und vertragliche Wartung zentral aus einer Hand.',
-    heroCta: 'Kostenlose Begehung & Angebot',
+    heroCta: 'Angebot anfordern',
     introTitlePrefix: 'Durchgängiges Engineering ohne',
     introTitleHighlight: 'ungeplante Produktionsstillstände',
     introTitleSuffix: '',

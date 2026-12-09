@@ -194,7 +194,7 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
     labelDistributorship: 'Distribütörlük',
     labelAddress: 'Merkez Adres',
     openInMaps: 'Haritada Aç',
-    labelHotlines: 'Proje & Keşif Hatları',
+    labelHotlines: 'Proje & Teklif Hatları',
     whatsappLine: 'WhatsApp Hattı',
     labelEmail: 'Kurumsal E-posta',
   },
@@ -218,7 +218,7 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
     s01Para1End:
       'custom-designed fixed fire suppression and detection systems for high-hazard industrial manufacturing facilities.',
     s01Para2:
-      'All specialized suppression systems are co-engineered directly alongside TOTAL WALTHER fire and system engineers in Germany. With over 25 years of industrial field execution, we assume full turnkey accountability—from risk survey and two-phase hydraulic calculations to OEM equipment supply, site supervision, and contracted periodic maintenance.',
+      'All specialized suppression systems are co-engineered directly alongside TOTAL WALTHER fire and system engineers in Germany. With over 25 years of industrial field execution, we assume full turnkey accountability—from risk analysis and two-phase hydraulic calculations to OEM equipment supply, site supervision, and contracted periodic maintenance.',
     s02Title: 'System Selection & Technical Parameter Matrix',
     s02Sub: 'Operating pressures, agents, and primary industrial hazard applications.',
     applicationLabel: 'Application:',
@@ -288,7 +288,7 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
       },
     ],
     s03LinkProcess: 'Explore our 10-step turnkey workflow',
-    s03LinkRisk: 'Request an on-site fire risk survey',
+    s03LinkRisk: 'Request a fire risk analysis & quote',
     s04Title: 'Design Codes & International Standards',
     s04Intro:
       'We engineer every installation in strict accordance with international standards recognized by industrial property insurers, third-party auditors, and regulatory authorities:',
@@ -344,7 +344,7 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
     labelDistributorship: 'Authorized Distributorship',
     labelAddress: 'Headquarters Address',
     openInMaps: 'Open in Maps',
-    labelHotlines: 'Project & Survey Hotlines',
+    labelHotlines: 'Project & Quote Hotlines',
     whatsappLine: 'WhatsApp Line',
     labelEmail: 'Corporate Email',
   },

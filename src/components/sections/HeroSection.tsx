@@ -125,7 +125,7 @@ export default async function HeroSection() {
       </div>
 
       {/* Alt 4 Resmi Logo — Kutu/Dikdörtgen Olmadan Doğrudan Videonun Üzerinde */}
-      <div className="relative z-10 container-custom w-full pb-6 sm:pb-8 lg:pb-10 animate-hero-line hero-delay-6">
+      <div className="relative z-10 container-custom w-full pb-24 sm:pb-8 lg:pb-10 animate-hero-line hero-delay-6">
         <div className="grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-6 sm:gap-10">
           {PARTNER_LOGOS.map((logo) => (
             <div
