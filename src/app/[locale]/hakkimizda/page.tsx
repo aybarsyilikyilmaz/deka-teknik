@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { unstable_setRequestLocale } from 'next-intl/server'
 import CTASection from '@/components/sections/CTASection'
 import PageHeader from '@/components/ui/PageHeader'
+import SmoothScrollButton from '@/components/ui/SmoothScrollButton'
 import { Link } from '@/i18n/routing'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { AppLocale, getCompanyInfo, normalizeLocale } from '@/data/dekaData'
@@ -539,13 +540,13 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
           className="w-full max-w-full overflow-x-auto scrollbar-hide flex sm:flex-wrap justify-start sm:justify-center gap-2 py-1"
         >
           {c.navItems.map((nav) => (
-            <a
+            <SmoothScrollButton
               key={nav.href}
-              href={nav.href}
+              targetId={nav.href.replace(/^#/, '')}
               className="flex-shrink-0 inline-flex items-center text-xs font-semibold text-industrial-800 bg-white hover:bg-brand-600 hover:text-white border border-gray-200 hover:border-brand-600 px-3.5 py-2 rounded-full transition-colors whitespace-nowrap"
             >
               {nav.label}
-            </a>
+            </SmoothScrollButton>
           ))}
         </nav>
       </PageHeader>
@@ -651,7 +652,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                       </div>
 
                       <Link
-                        href={{ pathname: '/sistemler', hash: row.anchor }}
+                        href="/sistemler"
                         className="self-start sm:self-center inline-flex items-center gap-1 text-xs font-semibold text-industrial-900 hover:text-brand-600 border border-[#e5e5e5] hover:border-brand-600 px-3 py-1.5 rounded-full whitespace-nowrap transition-colors"
                       >
                         <span>{c.inspectBtn}</span>
@@ -712,7 +713,7 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
                   </Link>
                   <span className="text-gray-300" aria-hidden="true">|</span>
                   <Link
-                    href={{ pathname: '/iletisim', query: { type: 'risk' }, hash: 'teklif-formu' }}
+                    href={{ pathname: '/iletisim', query: { type: 'risk' } }}
                     className="group inline-flex items-center gap-1.5 text-sm font-semibold text-industrial-900 hover:text-brand-600"
                   >
                     <span>{c.s03LinkRisk}</span>

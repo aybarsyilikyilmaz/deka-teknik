@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import { unstable_setRequestLocale } from 'next-intl/server'
 import CTASection from '@/components/sections/CTASection'
+import SmoothScrollButton from '@/components/ui/SmoothScrollButton'
 import { Link } from '@/i18n/routing'
 import { ArrowRight, CheckCircle2, Phone } from 'lucide-react'
 import { AppLocale, getCompanyInfo, normalizeLocale } from '@/data/dekaData'
@@ -499,10 +500,10 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
             {c.systems.map((sys) => (
-              <a
+              <SmoothScrollButton
                 key={sys.id}
-                href={`#${sys.id}`}
-                className="group relative block aspect-[16/10] sm:aspect-[4/3] rounded-2xl overflow-hidden bg-industrial-100 shadow-sm hover:shadow-xl transition-shadow duration-300"
+                targetId={sys.id}
+                className="group relative block w-full text-left aspect-[16/10] sm:aspect-[4/3] rounded-2xl overflow-hidden bg-industrial-100 shadow-sm hover:shadow-xl transition-shadow duration-300"
               >
                 <Image
                   src={sys.image}
@@ -523,7 +524,7 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
                     {c.cardDetails} <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </span>
                 </div>
-              </a>
+              </SmoothScrollButton>
             ))}
           </div>
         </div>
@@ -572,7 +573,7 @@ export default async function SystemsPage({ params: { locale: rawLocale } }: Pro
                   </ul>
 
                   <Link
-                    href={{ pathname: '/iletisim', query: { system: sys.id }, hash: 'teklif-formu' }}
+                    href={{ pathname: '/iletisim', query: { system: sys.id } }}
                     className="group inline-flex items-center gap-2 mt-7 text-sm font-semibold text-brand-600 hover:text-brand-700"
                   >
                     <span>{c.systemQuoteCta}</span>

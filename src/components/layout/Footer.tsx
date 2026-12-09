@@ -76,7 +76,7 @@ export default async function Footer() {
               {fireSystems.slice(0, 6).map((item) => (
                 <li key={item.id}>
                   <Link
-                    href={{ pathname: '/sistemler', hash: item.id }}
+                    href="/sistemler"
                     className="text-sm text-gray-400 hover:text-white transition-colors leading-snug inline-block"
                   >
                     {item.title}

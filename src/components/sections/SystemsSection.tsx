@@ -69,7 +69,7 @@ export default async function SystemsSection() {
             return (
               <Link
                 key={sys.id}
-                href={{ pathname: '/sistemler', hash: sys.id }}
+                href="/sistemler"
                 className="group relative bg-white rounded-2xl border border-gray-200/90 hover:border-brand-300 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 p-6 flex flex-col overflow-hidden cursor-pointer"
               >
                 <div className="absolute inset-x-0 top-0 h-1 bg-brand-600 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
