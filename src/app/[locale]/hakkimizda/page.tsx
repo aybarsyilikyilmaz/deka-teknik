@@ -53,17 +53,16 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
   tr: {
     metaTitle: 'Hakkımızda — 25 Yılı Aşkın Mühendislik',
     metaDesc:
-      'TOTAL WALTHER Türkiye distribütörü DEKA Teknik’in mühendislik kapasitesi ve NFPA 12, NFPA 2001, NFPA 750, TS EN 15004 ile ISO 14520 tasarım standartları.',
+      'Johnson Controls / Tyco Fire & Security – TOTAL WALTHER Türkiye distribütörü DEKA Teknik’in mühendislik kapasitesi, sistem çözümleri ve korunan endüstriyel prosesler.',
     pageTitle: 'Hakkımızda',
-    pageSubtitle: 'Kurumsal Mühendislik Kapasitemiz, Sistem Parametrelerimiz ve Uygulama Standartlarımız.',
+    pageSubtitle: 'Kurumsal Mühendislik Kapasitemiz, Sistem Parametrelerimiz ve Proje Yaklaşımımız.',
     navAria: 'Sayfa içi bölümler',
     navItems: [
       { href: '#kurumsal-yapi', label: '01 Kurumsal Yapı' },
       { href: '#sistem-matrisi', label: '02 Sistem Matrisi' },
       { href: '#muhendislik-ciktilari', label: '03 Proje Çıktıları' },
-      { href: '#standartlar', label: '04 Standartlar' },
-      { href: '#korunan-prosesler', label: '05 Korunan Prosesler' },
-      { href: '#kunye', label: '06 Kurumsal Künye' },
+      { href: '#korunan-prosesler', label: '04 Korunan Prosesler' },
+      { href: '#kunye', label: '05 Kurumsal Künye' },
     ],
     s01Title: 'Kurumsal Mühendislik Yapısı',
     s01RoleWord: 'olarak',
@@ -203,17 +202,16 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
   en: {
     metaTitle: 'About Us — 25+ Years of Fire Engineering',
     metaDesc:
-      'DEKA Teknik’s engineering capability as TOTAL WALTHER Turkey distributor, and the NFPA 12, NFPA 2001, NFPA 750, EN 15004 and ISO 14520 design codes.',
+      'DEKA Teknik’s engineering capability as Johnson Controls / Tyco Fire & Security – TOTAL WALTHER Turkey distributor, system solutions, and protected industrial processes.',
     pageTitle: 'About Us',
-    pageSubtitle: 'Corporate Engineering Capability, Technical System Parameters & Design Codes.',
+    pageSubtitle: 'Corporate Engineering Capability, Technical System Parameters & Project Approach.',
     navAria: 'On-page sections',
     navItems: [
       { href: '#kurumsal-yapi', label: '01 Corporate Structure' },
       { href: '#sistem-matrisi', label: '02 System Matrix' },
       { href: '#muhendislik-ciktilari', label: '03 Deliverables' },
-      { href: '#standartlar', label: '04 Design Codes' },
-      { href: '#korunan-prosesler', label: '05 Protected Processes' },
-      { href: '#kunye', label: '06 Corporate Directory' },
+      { href: '#korunan-prosesler', label: '04 Protected Processes' },
+      { href: '#kunye', label: '05 Corporate Directory' },
     ],
     s01Title: 'Corporate Engineering Structure',
     s01RoleWord: 'engineers and installs',
@@ -353,17 +351,16 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
   de: {
     metaTitle: 'Über uns — 25+ Jahre Brandschutz-Engineering',
     metaDesc:
-      'Engineering-Kompetenz von DEKA Teknik als TOTAL WALTHER Türkei-Distributor sowie die Normen NFPA 12, NFPA 2001, NFPA 750, EN 15004 und ISO 14520.',
+      'Engineering-Kompetenz von DEKA Teknik als Johnson Controls / Tyco Fire & Security – TOTAL WALTHER Türkei-Distributor, Systemlösungen und geschützte Industrieprozesse.',
     pageTitle: 'Über uns',
-    pageSubtitle: 'Unsere Engineering-Kompetenz, Technische Systemparameter und Auslegungsnormen.',
+    pageSubtitle: 'Unsere Engineering-Kompetenz, Technische Systemparameter und Projektmethodik.',
     navAria: 'Seitenabschnitte',
     navItems: [
       { href: '#kurumsal-yapi', label: '01 Unternehmensstruktur' },
       { href: '#sistem-matrisi', label: '02 Systemmatrix' },
       { href: '#muhendislik-ciktilari', label: '03 Projektdokumentation' },
-      { href: '#standartlar', label: '04 Normen & Richtlinien' },
-      { href: '#korunan-prosesler', label: '05 Industrieprozesse' },
-      { href: '#kunye', label: '06 Unternehmensdaten' },
+      { href: '#korunan-prosesler', label: '04 Industrieprozesse' },
+      { href: '#kunye', label: '05 Unternehmensdaten' },
     ],
     s01Title: 'Ingenieurtechnische Unternehmensstruktur',
     s01RoleWord: 'projektiert und errichtet als',
@@ -723,47 +720,14 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               </div>
             </section>
 
-            {/* 04 — Tasarım Normları & Standart Uyumluluğu */}
-            <section
-              id="standartlar"
-              className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
-            >
-              <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  04
-                </span>
-                <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
-                  {c.s04Title}
-                </h2>
-              </div>
-
-              <div className="max-w-[46rem] space-y-5">
-                <p className="text-[#4a4a4a] text-base md:text-[1.05rem] leading-[1.8]">
-                  {c.s04Intro}
-                </p>
-
-                <div className="divide-y divide-[#ececec] border-y border-[#ececec]">
-                  {c.standards.map((item) => (
-                    <div
-                      key={item.code}
-                      className="py-3.5 grid grid-cols-1 sm:grid-cols-[225px_1fr] gap-1 sm:gap-6"
-                    >
-                      <span className="text-sm font-semibold text-industrial-950">{item.code}</span>
-                      <span className="text-sm text-[#4a4a4a] leading-relaxed">{item.desc}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </section>
-
-            {/* 05 — Korunan Endüstriyel Prosesler */}
+            {/* 04 — Korunan Endüstriyel Prosesler */}
             <section
               id="korunan-prosesler"
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
                 <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  05
+                  04
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
                   {c.s06Title}
@@ -804,14 +768,14 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               </div>
             </section>
 
-            {/* 06 — Kurumsal Künye & Doğrudan Erişim */}
+            {/* 05 — Kurumsal Künye & Doğrudan Erişim */}
             <section
               id="kunye"
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
                 <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  06
+                  05
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
                   {c.s07Title}
