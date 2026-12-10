@@ -70,7 +70,7 @@ export default async function ReferencesSection({
         )}
 
         {/* Gerçek Marka Logoları Şeridi */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-3.5 mb-10">
+        <div className={`grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-3.5 ${showAll ? 'mb-10' : ''}`}>
           {FEATURED_LOGOS.map((logo) => (
             <div
               key={logo.name}
@@ -91,37 +91,39 @@ export default async function ReferencesSection({
           ))}
         </div>
 
-        {/* Tesis, Sektör & Lokasyon Listesi */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {items.map((ref, index) => {
-            const num = String(index + 1).padStart(2, '0')
-            return (
-              <div
-                key={`${ref.company}-${ref.location}`}
-                className="group relative p-5 rounded-2xl bg-white border border-gray-200/90 shadow-sm hover:shadow-lg hover:border-brand-300 hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between gap-3"
-              >
-                <div className="flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2 min-w-0">
-                    <span className="font-display text-xs font-semibold text-brand-600 tracking-wider">
-                      {num}
-                    </span>
-                    <span className="text-[11px] font-semibold text-industrial-700 bg-industrial-50 border border-gray-200/80 px-2.5 py-0.5 rounded-full truncate">
-                      {ref.sector}
-                    </span>
+        {/* Tesis, Sektör & Lokasyon Listesi — yalnızca /referanslar sayfasında */}
+        {showAll && (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {items.map((ref, index) => {
+              const num = String(index + 1).padStart(2, '0')
+              return (
+                <div
+                  key={`${ref.company}-${ref.location}`}
+                  className="group relative p-5 rounded-2xl bg-white border border-gray-200/90 shadow-sm hover:shadow-lg hover:border-brand-300 hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between gap-3"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2 min-w-0">
+                      <span className="font-display text-xs font-semibold text-brand-600 tracking-wider">
+                        {num}
+                      </span>
+                      <span className="text-[11px] font-semibold text-industrial-700 bg-industrial-50 border border-gray-200/80 px-2.5 py-0.5 rounded-full truncate">
+                        {ref.sector}
+                      </span>
+                    </div>
+                    <div className="inline-flex items-center gap-1 text-xs text-gray-500 flex-shrink-0">
+                      <MapPin className="w-3 h-3 text-brand-600 flex-shrink-0" aria-hidden="true" />
+                      <span>{ref.location}</span>
+                    </div>
                   </div>
-                  <div className="inline-flex items-center gap-1 text-xs text-gray-500 flex-shrink-0">
-                    <MapPin className="w-3 h-3 text-brand-600 flex-shrink-0" aria-hidden="true" />
-                    <span>{ref.location}</span>
-                  </div>
-                </div>
 
-                <h3 className="text-[15px] font-semibold text-industrial-950 leading-snug group-hover:text-brand-700 transition-colors">
-                  {ref.company}
-                </h3>
-              </div>
-            )
-          })}
-        </div>
+                  <h3 className="text-[15px] font-semibold text-industrial-950 leading-snug group-hover:text-brand-700 transition-colors">
+                    {ref.company}
+                  </h3>
+                </div>
+              )
+            })}
+          </div>
+        )}
 
         {!showAll && allReferences.length > 12 && (
           <div className="mt-10 flex justify-center">
