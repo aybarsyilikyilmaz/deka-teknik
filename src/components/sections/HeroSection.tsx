@@ -15,13 +15,6 @@ const PARTNER_LOGOS = [
     sizeClass: 'h-8 sm:h-10 w-auto',
   },
   {
-    name: 'Tyco',
-    src: '/images/partners/tyco-white.png',
-    width: 492,
-    height: 152,
-    sizeClass: 'h-5 sm:h-7 w-auto',
-  },
-  {
     name: 'Tyco Fire & Security',
     src: '/images/partners/tyco-fire-security-white.png',
     width: 588,
@@ -124,9 +117,9 @@ export default async function HeroSection() {
         </div>
       </div>
 
-      {/* Alt 4 Resmi Logo — Kutu/Dikdörtgen Olmadan Doğrudan Videonun Üzerinde */}
+      {/* Alt 3 Resmi Logo — Kutu/Dikdörtgen Olmadan Doğrudan Videonun Üzerinde */}
       <div className="relative z-10 container-custom w-full pb-24 sm:pb-8 lg:pb-10 animate-hero-line hero-delay-6">
-        <div className="grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-6 sm:gap-10">
+        <div className="grid grid-cols-3 sm:flex sm:items-center sm:justify-between gap-4 sm:gap-10">
           {PARTNER_LOGOS.map((logo) => (
             <div
               key={logo.name}
