@@ -4,7 +4,7 @@ import { Link } from '@/i18n/routing'
 import { ArrowRight } from 'lucide-react'
 import Image from 'next/image'
 
-const HERO_POSTER = '/images/hero-poster.webp?v=3'
+const HERO_POSTER = '/images/hero-poster.webp?v=4'
 
 const PARTNER_LOGOS = [
   {
@@ -52,8 +52,8 @@ export default async function HeroSection() {
           className="block absolute inset-0 w-full h-full object-cover"
           aria-hidden="true"
         >
-          <source src="/videos/hero-bg-mobile.mp4?v=3" type="video/mp4" media="(max-width: 768px)" />
-          <source src="/videos/hero-bg.mp4?v=3" type="video/mp4" />
+          <source src="/videos/hero-bg-mobile.mp4?v=4" type="video/mp4" media="(max-width: 768px)" />
+          <source src="/videos/hero-bg.mp4?v=4" type="video/mp4" />
         </video>
       </div>
 
