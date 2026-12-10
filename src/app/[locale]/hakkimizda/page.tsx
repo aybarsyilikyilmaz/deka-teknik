@@ -3,8 +3,7 @@ import { unstable_setRequestLocale } from 'next-intl/server'
 import CTASection from '@/components/sections/CTASection'
 import PageHeader from '@/components/ui/PageHeader'
 import SmoothScrollButton from '@/components/ui/SmoothScrollButton'
-import { Link } from '@/i18n/routing'
-import { ArrowRight, ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import { AppLocale, getCompanyInfo, normalizeLocale } from '@/data/dekaData'
 import { buildBreadcrumbSchema, buildPageMetadata, ROUTE_PATHS } from '@/lib/seo'
 
@@ -55,14 +54,11 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
     metaDesc:
       'Johnson Controls / Tyco Fire & Security – TOTAL WALTHER Türkiye distribütörü DEKA Teknik’in mühendislik kapasitesi, sistem çözümleri ve korunan endüstriyel prosesler.',
     pageTitle: 'Hakkımızda',
-    pageSubtitle: 'Kurumsal Mühendislik Kapasitemiz, Sistem Parametrelerimiz ve Proje Yaklaşımımız.',
+    pageSubtitle: 'Kurumsal Mühendislik Yapımız ve Doğrudan İletişim Bilgilerimiz.',
     navAria: 'Sayfa içi bölümler',
     navItems: [
       { href: '#kurumsal-yapi', label: '01 Kurumsal Yapı' },
-      { href: '#sistem-matrisi', label: '02 Sistem Matrisi' },
-      { href: '#muhendislik-ciktilari', label: '03 Proje Çıktıları' },
-      { href: '#korunan-prosesler', label: '04 Korunan Prosesler' },
-      { href: '#kunye', label: '05 Kurumsal Künye' },
+      { href: '#kunye', label: '02 Kurumsal Künye' },
     ],
     s01Title: 'Kurumsal Mühendislik Yapısı',
     s01RoleWord: 'olarak',
@@ -204,14 +200,11 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
     metaDesc:
       'DEKA Teknik’s engineering capability as Johnson Controls / Tyco Fire & Security – TOTAL WALTHER Turkey distributor, system solutions, and protected industrial processes.',
     pageTitle: 'About Us',
-    pageSubtitle: 'Corporate Engineering Capability, Technical System Parameters & Project Approach.',
+    pageSubtitle: 'Corporate Engineering Structure & Direct Company Directory.',
     navAria: 'On-page sections',
     navItems: [
       { href: '#kurumsal-yapi', label: '01 Corporate Structure' },
-      { href: '#sistem-matrisi', label: '02 System Matrix' },
-      { href: '#muhendislik-ciktilari', label: '03 Deliverables' },
-      { href: '#korunan-prosesler', label: '04 Protected Processes' },
-      { href: '#kunye', label: '05 Corporate Directory' },
+      { href: '#kunye', label: '02 Corporate Directory' },
     ],
     s01Title: 'Corporate Engineering Structure',
     s01RoleWord: 'engineers and installs',
@@ -353,14 +346,11 @@ const CONTENT: Record<AppLocale, AboutPageContent> = {
     metaDesc:
       'Engineering-Kompetenz von DEKA Teknik als Johnson Controls / Tyco Fire & Security – TOTAL WALTHER Türkei-Distributor, Systemlösungen und geschützte Industrieprozesse.',
     pageTitle: 'Über uns',
-    pageSubtitle: 'Unsere Engineering-Kompetenz, Technische Systemparameter und Projektmethodik.',
+    pageSubtitle: 'Unsere Engineering-Struktur und Unternehmensdaten.',
     navAria: 'Seitenabschnitte',
     navItems: [
       { href: '#kurumsal-yapi', label: '01 Unternehmensstruktur' },
-      { href: '#sistem-matrisi', label: '02 Systemmatrix' },
-      { href: '#muhendislik-ciktilari', label: '03 Projektdokumentation' },
-      { href: '#korunan-prosesler', label: '04 Industrieprozesse' },
-      { href: '#kunye', label: '05 Unternehmensdaten' },
+      { href: '#kunye', label: '02 Unternehmensdaten' },
     ],
     s01Title: 'Ingenieurtechnische Unternehmensstruktur',
     s01RoleWord: 'projektiert und errichtet als',
@@ -615,167 +605,14 @@ export default async function AboutPage({ params: { locale: rawLocale } }: Props
               </div>
             </section>
 
-            {/* 02 — Teknik Sistem Seçim Matrisi */}
-            <section
-              id="sistem-matrisi"
-              className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
-            >
-              <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  02
-                </span>
-                <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
-                  {c.s02Title}
-                </h2>
-                <p className="text-xs text-gray-500 mt-2 leading-relaxed">
-                  {c.s02Sub}
-                </p>
-              </div>
-
-              <div className="max-w-[46rem]">
-                <div className="border border-[#ececec] rounded-xl overflow-hidden divide-y divide-[#ececec]">
-                  {c.systemMatrix.map((row) => (
-                    <div
-                      key={row.name}
-                      className="p-4 sm:p-5 hover:bg-industrial-50/60 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3"
-                    >
-                      <div className="space-y-1">
-                        <div className="text-sm md:text-[0.98rem] font-semibold text-industrial-950">
-                          {row.name}
-                        </div>
-                        <div className="text-xs sm:text-sm font-medium text-brand-700">
-                          {row.spec}
-                        </div>
-                      </div>
-
-                      <Link
-                        href="/sistemler"
-                        className="self-start sm:self-center inline-flex items-center gap-1 text-xs font-semibold text-industrial-900 hover:text-brand-600 border border-[#e5e5e5] hover:border-brand-600 px-3 py-1.5 rounded-full whitespace-nowrap transition-colors"
-                      >
-                        <span>{c.inspectBtn}</span>
-                        <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-                      </Link>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </section>
-
-            {/* 03 — Mühendislik Hesaplama & Proje Teslimat Çıktıları */}
-            <section
-              id="muhendislik-ciktilari"
-              className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
-            >
-              <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  03
-                </span>
-                <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
-                  {c.s03Title}
-                </h2>
-              </div>
-
-              <div className="max-w-[46rem] space-y-6">
-                <p className="text-[#4a4a4a] text-base md:text-[1.05rem] leading-[1.8]">
-                  {c.s03Intro}
-                </p>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {c.deliverables.map((item, idx) => (
-                    <div
-                      key={item.title}
-                      className="p-5 rounded-xl border border-[#ececec] bg-industrial-50/40"
-                    >
-                      <span className="text-[11px] font-semibold font-mono text-brand-600">
-                        {c.stepPrefix}
-                        {idx + 1}
-                      </span>
-                      <h3 className="text-sm md:text-[0.95rem] font-semibold text-industrial-950 mt-1">
-                        {item.title}
-                      </h3>
-                      <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mt-1.5">
-                        {item.detail}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="flex flex-wrap items-center gap-4 pt-1">
-                  <Link
-                    href="/hizmetler"
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700"
-                  >
-                    <span>{c.s03LinkProcess}</span>
-                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-                  <span className="text-gray-300" aria-hidden="true">|</span>
-                  <Link
-                    href={{ pathname: '/iletisim', query: { type: 'risk' } }}
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-industrial-900 hover:text-brand-600"
-                  >
-                    <span>{c.s03LinkRisk}</span>
-                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-                </div>
-              </div>
-            </section>
-
-            {/* 04 — Korunan Endüstriyel Prosesler */}
-            <section
-              id="korunan-prosesler"
-              className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
-            >
-              <div className="self-start lg:sticky lg:top-24">
-                <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  04
-                </span>
-                <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
-                  {c.s06Title}
-                </h2>
-              </div>
-
-              <div className="max-w-[46rem]">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5">
-                  {c.sectors.map((sector) => (
-                    <div key={sector.name} className="border-l-2 border-gray-200 pl-4">
-                      <h3 className="text-sm md:text-[0.95rem] font-semibold text-industrial-950">
-                        {sector.name}
-                      </h3>
-                      <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mt-1">
-                        {sector.detail}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="flex flex-wrap items-center gap-4 mt-7">
-                  <Link
-                    href="/referanslar"
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700"
-                  >
-                    <span>{c.s06LinkRefs}</span>
-                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-                  <span className="text-gray-300" aria-hidden="true">|</span>
-                  <Link
-                    href="/projeler"
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-industrial-900 hover:text-brand-600"
-                  >
-                    <span>{c.s06LinkPhotos}</span>
-                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-                </div>
-              </div>
-            </section>
-
-            {/* 05 — Kurumsal Künye & Doğrudan Erişim */}
+            {/* 02 — Kurumsal Künye & Doğrudan Erişim */}
             <section
               id="kunye"
               className="scroll-mt-24 border-b border-[#ececec] py-10 md:py-12 grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-4 lg:gap-12"
             >
               <div className="self-start lg:sticky lg:top-24">
                 <span className="block text-brand-600 text-[0.85rem] font-semibold tracking-[1px] mb-2.5">
-                  05
+                  02
                 </span>
                 <h2 className="text-industrial-950 text-[1.35rem] md:text-[1.6rem] font-bold font-display leading-[1.25] tracking-[-0.01em]">
                   {c.s07Title}
