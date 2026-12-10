@@ -553,27 +553,6 @@ const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
       description: 'Çoklu koruma zonlarını besleyen yüksek basınçlı pompa ünitesi ve paralel galvanizli dağıtım kolektörleri.',
       slotName: 'project-pump-manifold',
     },
-    {
-      id: 'fast2000-boya',
-      title: 'Boya Tesisi & Hazırlama Odası Tyco FAST 2000® Kontrol Paneli',
-      category: 'Boyahane Otomasyonu',
-      description: 'Boya tesisi ve solvent hazırlama odası CO2 söndürme sistemini yöneten Tyco FAST 2000® kontrol paneli.',
-      slotName: 'project-fast2000-boya',
-    },
-    {
-      id: 'exper-pac-baski',
-      title: 'EXPER-PAC Baskı Makinası CO2 Gaz Boşaltma Ana Hatları',
-      category: 'Baskı & Ambalaj',
-      description: 'Yüksek hızlı rotogravür ve flekso baskı hatlarına özel lokal ve kabin içi CO2 boşaltma manifoldları.',
-      slotName: 'project-exper-pac-co2',
-    },
-    {
-      id: 'co2-bataryasi-26',
-      title: '26 Ana / 26 Yedek Tüplü CO2 Bataryası',
-      category: 'Yüksek Basınçlı CO2',
-      description: 'Kesintisiz koruma sağlayan ana ve yedek manifoldlu yüksek basınçlı CO2 tüp bataryası istasyonu.',
-      slotName: 'project-co2-batarya-26',
-    },
   ],
   en: [
     {
@@ -618,27 +597,6 @@ const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
       description: 'Heavy-duty high-pressure pump skid feeding five parallel galvanized zone risers and deluge control valves.',
       slotName: 'project-pump-manifold',
     },
-    {
-      id: 'fast2000-boya',
-      title: 'Paint Shop & Mixing Room Tyco FAST 2000® Control Panel',
-      category: 'Paint Shop Automation',
-      description: 'Tyco FAST 2000® fire extinguishing control panel protecting paint booths and flammable solvent mixing rooms.',
-      slotName: 'project-fast2000-boya',
-    },
-    {
-      id: 'exper-pac-baski',
-      title: 'EXPER-PAC Printing Press Main CO2 Discharge Piping',
-      category: 'Printing & Packaging',
-      description: 'Custom local-application and in-hood CO2 discharge manifolds engineered for high-speed rotogravure and flexographic presses.',
-      slotName: 'project-exper-pac-co2',
-    },
-    {
-      id: 'co2-bataryasi-26',
-      title: '26 Main / 26 Reserve Cylinder High-Pressure CO2 Battery',
-      category: 'High-Pressure CO2',
-      description: 'High-pressure CO2 cylinder bank station with main and 100% reserve manifold for uninterrupted plant protection.',
-      slotName: 'project-co2-batarya-26',
-    },
   ],
   de: [
     {
@@ -682,27 +640,6 @@ const PROJECT_GALLERY_BY_LOCALE: Record<AppLocale, ProjectGalleryItem[]> = {
       category: 'Pumpen & Verteiler',
       description: 'Hochdruck-Pumpenaggregat zur Versorgung von fünf parallelen verzinkten Steigleitungen und Bereichsventilen.',
       slotName: 'project-pump-manifold',
-    },
-    {
-      id: 'fast2000-boya',
-      title: 'Lackieranlage & Mischraum Tyco FAST 2000® Löschsteuerzentrale',
-      category: 'Lackieranlagen-Steuerung',
-      description: 'Tyco FAST 2000® Brandmelde- und Löschsteuerzentrale zum Schutz von Lackierkabinen und Lösemittelräumen.',
-      slotName: 'project-fast2000-boya',
-    },
-    {
-      id: 'exper-pac-baski',
-      title: 'CO2-Hauptlöschleitungen an einer EXPER-PAC Druckmaschine',
-      category: 'Druck & Verpackung',
-      description: 'Spezifisch ausgelegte Lokal- und Kabinen-CO2-Verteilerleitungen für schnelllaufende Tiefdruck- und Flexodruckanlagen.',
-      slotName: 'project-exper-pac-co2',
-    },
-    {
-      id: 'co2-bataryasi-26',
-      title: 'CO2-Flaschenbatterie mit 26 Haupt- und 26 Reserveflaschen',
-      category: 'Hochdruck-CO2',
-      description: 'Hochdruck-CO2-Flaschenbatterieanlage mit Haupt- und Reservebatterie für unterbrechungsfreien Brandschutz.',
-      slotName: 'project-co2-batarya-26',
     },
   ],
 }
