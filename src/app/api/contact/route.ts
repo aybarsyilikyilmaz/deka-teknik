@@ -1,6 +1,9 @@
 import { NextResponse } from 'next/server'
 import { promises as fs } from 'fs'
 import path from 'path'
+import nodemailer from 'nodemailer'
+
+export const runtime = 'nodejs'
 
 interface QuotePayload {
   locale?: string
@@ -45,6 +48,112 @@ const API_MESSAGES = {
     serverError: 'Bei der Verarbeitung Ihrer Anfrage ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.',
   },
 } as const
+
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+}
+
+async function sendNotificationEmail(record: {
+  refCode: string
+  locale: 'tr' | 'en' | 'de'
+  createdAt: string
+  name: string
+  company: string
+  email: string
+  phone: string
+  requestType: string
+  system: string
+  areaInfo: string
+  message: string
+}): Promise<boolean> {
+  const user = process.env.SMTP_USER?.trim()
+  const pass = process.env.SMTP_PASS?.trim()
+  if (!user || !pass) {
+    return false
+  }
+
+  const host = process.env.SMTP_HOST?.trim() || 'srv14.aysima.net'
+  const port = Number(process.env.SMTP_PORT || '465')
+  const secure = process.env.SMTP_SECURE
+    ? process.env.SMTP_SECURE === 'true'
+    : port === 465
+  const toEmail = process.env.CONTACT_TO_EMAIL?.trim() || user
+
+  const transporter = nodemailer.createTransport({
+    host,
+    port,
+    secure,
+    auth: { user, pass },
+    connectionTimeout: 10000,
+    greetingTimeout: 10000,
+    socketTimeout: 15000,
+  })
+
+  const companyLabel = record.company ? `${record.name} — ${record.company}` : record.name
+  const subject = `[${record.refCode}] Yeni Web Teklif Talebi — ${companyLabel}`
+
+  const text = [
+    `DEKA Teknik — Yeni Web Teklif Talebi`,
+    `Talep No: ${record.refCode}`,
+    `Tarih: ${record.createdAt}`,
+    `Dil: ${record.locale.toUpperCase()}`,
+    ``,
+    `Ad Soyad: ${record.name}`,
+    `Firma: ${record.company || '-'}`,
+    `E-posta: ${record.email}`,
+    `Telefon: ${record.phone}`,
+    `Talep Türü: ${record.requestType}`,
+    `Sistem Grubu: ${record.system}`,
+    `Alan / Hacim: ${record.areaInfo}`,
+    ``,
+    `Mesaj:`,
+    record.message,
+  ].join('\n')
+
+  const html = `
+    <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #111827; max-width: 620px; margin: 0 auto; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;">
+      <div style="background: #111318; color: #ffffff; padding: 20px 24px;">
+        <div style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #f87171; font-weight: 600;">DEKA TEKNİK • WEB TEKLİF TALEBİ</div>
+        <h2 style="margin: 6px 0 0; font-size: 20px; font-weight: 700;">Talep No: ${escapeHtml(record.refCode)}</h2>
+      </div>
+      <div style="padding: 24px; background: #ffffff;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
+          <tr><td style="padding: 8px 0; color: #6b7280; width: 140px;">Ad Soyad</td><td style="padding: 8px 0; font-weight: 600;">${escapeHtml(record.name)}</td></tr>
+          <tr><td style="padding: 8px 0; color: #6b7280;">Firma</td><td style="padding: 8px 0; font-weight: 600;">${escapeHtml(record.company || '-')}</td></tr>
+          <tr><td style="padding: 8px 0; color: #6b7280;">Telefon</td><td style="padding: 8px 0;"><a href="tel:${escapeHtml(record.phone)}" style="color: #dc2626; text-decoration: none; font-weight: 600;">${escapeHtml(record.phone)}</a></td></tr>
+          <tr><td style="padding: 8px 0; color: #6b7280;">E-posta</td><td style="padding: 8px 0;"><a href="mailto:${escapeHtml(record.email)}" style="color: #dc2626; text-decoration: none; font-weight: 600;">${escapeHtml(record.email)}</a></td></tr>
+          <tr><td style="padding: 8px 0; color: #6b7280;">Talep Türü</td><td style="padding: 8px 0;">${escapeHtml(record.requestType)}</td></tr>
+          <tr><td style="padding: 8px 0; color: #6b7280;">Sistem Grubu</td><td style="padding: 8px 0;">${escapeHtml(record.system)}</td></tr>
+          <tr><td style="padding: 8px 0; color: #6b7280;">Alan / Hacim</td><td style="padding: 8px 0;">${escapeHtml(record.areaInfo)}</td></tr>
+          <tr><td style="padding: 8px 0; color: #6b7280;">Site Dili</td><td style="padding: 8px 0;">${escapeHtml(record.locale.toUpperCase())}</td></tr>
+        </table>
+        <div style="margin-top: 18px; padding: 16px; background: #f9fafb; border-left: 3px solid #dc2626; border-radius: 6px;">
+          <div style="font-size: 12px; font-weight: 600; color: #6b7280; margin-bottom: 6px;">PROJE / MESAJ DETAYI</div>
+          <div style="font-size: 14px; line-height: 1.6; white-space: pre-wrap;">${escapeHtml(record.message)}</div>
+        </div>
+      </div>
+      <div style="background: #f3f4f6; padding: 12px 24px; font-size: 12px; color: #6b7280;">
+        Bu mesaj dekateknik.com iletişim formundan otomatik iletilmiştir. Doğrudan "Yanıtla" diyerek müşteriye cevap verebilirsiniz.
+      </div>
+    </div>
+  `
+
+  await transporter.sendMail({
+    from: `"DEKA Teknik Web Formu" <${user}>`,
+    to: toEmail,
+    replyTo: record.email,
+    subject,
+    text,
+    html,
+  })
+
+  return true
+}
 
 export async function POST(request: Request) {
   let loc: 'tr' | 'en' | 'de' = 'tr'
@@ -98,6 +207,13 @@ export async function POST(request: Request) {
       message,
     }
 
+    let mailSent = false
+    try {
+      mailSent = await sendNotificationEmail(record)
+    } catch (err) {
+      console.error('[contact/route] SMTP send failed:', err)
+    }
+
     try {
       const dataDir = path.join(process.cwd(), 'data')
       await fs.mkdir(dataDir, { recursive: true })
@@ -119,6 +235,7 @@ export async function POST(request: Request) {
     return NextResponse.json({
       ok: true,
       refCode,
+      mailSent,
       record,
     })
   } catch {
